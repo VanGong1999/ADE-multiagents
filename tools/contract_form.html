@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>合同独立标注 · OmniOCR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:32px auto;max-width:960px;padding:0 22px;background:#f3f7f6;color:#173733;font:16px/1.6 system-ui}
+h1{font-size:28px;margin:6px 0}p{margin:6px 0 18px}small{color:#486762}
+header,footer,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,nav{justify-content:space-between}
+section{background:white;border:1px solid #cedfdc;border-radius:16px;padding:22px 26px;margin:16px 0}
+label{display:grid;grid-template-columns:110px 148px 1fr 105px;gap:12px;align-items:center;margin-top:16px}
+input,select,button,a{font:inherit;padding:8px 12px;border:1px solid #aabeba;border-radius:7px;min-width:0}
+input:disabled{background:#f3f6f6;border-color:#e0e9e8}
+input[type=file]{max-width:290px}
+button,a{background:white;color:#065951;cursor:pointer;font-weight:600;text-decoration:none}
+a,button[type=submit]{background:#08665b;color:white;border-color:#08665b}
+button:hover,a:hover{box-shadow:0 0 0 2px #88c7bb}
+progress{accent-color:#087769;width:160px}
+footer{position:sticky;bottom:0;padding:15px 0;background:#f3f7f6;border-top:1px solid #c5d8d4}
+output{margin-right:auto;font-weight:600}#notice{color:#943912}section[hidden]{display:none}
+</style>
+<header><div><small>OmniOCR　/　离线评估</small><h1>合同独立标注</h1></div>
+<div>恢复草稿　<input id="restore" aria-label="恢复草稿" type="file" accept=".json"></div></header>
+<p>仅对照原件填写。总额单位为元，日期用 YYYY-MM-DD，物理页码从 1 开始。无法确定唯一值时选「冲突」。本页不联网，关闭前请保存草稿。文件含本机路径或合同信息，请妥善保管。</p>
+<form novalidate autocomplete="off">
+<nav><select id="picker" aria-label="切换合同"></select><button type="button" id="next">下一处待标注</button></nav>
+<main></main>
+<div id="notice" role="alert"></div>
+<footer><progress></progress><output></output><button type="button" id="draft">保存草稿</button><button type="submit">导出标注</button></footer>
+</form>
+<script>
+"use strict";
+const docs=__DOCUMENTS__;
+const names={contract_no:"合同编号",party_a:"甲方",party_b:"乙方",amount:"合同总额",sign_date:"签订日期",signer:"签字人"};
+const $=s=>document.querySelector(s), rows=[], sections=[], picker=$("#picker"), form=$("form");
+const statuses={"":"待标注",value:"有值",absent:"缺失",unreadable:"无法辨认",conflict:"冲突"};
+let dirty=false;
+function show(i){
+  picker.selectedIndex=i;
+  sections.forEach((sec,j)=>sec.hidden=i!==j);
+}
+function valid({s,v,p}){
+  return s.value!=="" && (s.value!=="value" || (v.value.trim()!=="" && p.validity.valid));
+}
+function update(){
+  const count=rows.filter(valid).length;
+  $("progress").max=rows.length;
+  $("progress").value=count;
+  $("output").textContent="已填写 "+count+" / "+rows.length;
+  const totals=Array(docs.length).fill(0);
+  rows.forEach(row=>{if(valid(row))totals[row.i]++});
+  totals.forEach((n,i)=>picker.options[i].text="合同 "+(i+1)+"　"+n+" / "+Object.keys(names).length);
+}
+function sync({s,v,p}){
+  v.disabled=p.disabled=s.value!=="value";
+  if(v.disabled)v.value=p.value="";
+}
+docs.forEach(({url,pages},i)=>{
+  picker.add(new Option("",String(i)));
+  const sec=document.createElement("section");
+  sections.push(sec);
+  $("main").append(sec);
+  const a=document.createElement("a");
+  a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+  a.textContent="打开原件 "+(i+1)+" ↗";
+  const hint=document.createElement("span");
+  hint.textContent="　共 "+pages+" 页";
+  sec.append(a,hint);
+  for(const [key,name] of Object.entries(names)){
+    const el=document.createElement("label");
+    el.innerHTML='<strong></strong><select></select><input placeholder="标准值" required><input type="number" min="1" placeholder="页码" required>';
+    el.firstChild.textContent=name;
+    const s=el.querySelector("select"),[v,p]=el.querySelectorAll("input");
+    Object.entries(statuses).forEach(([k,text])=>s.add(new Option(text,k)));
+    p.max=pages;
+    [s,v,p].forEach((x,j)=>x.setAttribute("aria-label",name+["状态","标准值","页码"][j]));
+    const row={i,key,s,v,p};
+    s.onchange=()=>{sync(row);update()};
+    rows.push(row);sync(row);sec.append(el);
+  }
+});
+show(0);update();
+picker.onchange=()=>show(picker.selectedIndex);
+form.oninput=e=>{if(e.target!==picker){dirty=true;$("#notice").textContent="";update()}};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}};
+function next(){
+  const row=rows.find(r=>r.i>=picker.selectedIndex&&!valid(r))||rows.find(r=>!valid(r));
+  if(!row){$("#notice").textContent="全部字段已填写，可导出标注。";return}
+  show(row.i);
+  const {s,v,p}=row;
+  (!s.value?s:!v.value.trim()?v:p).focus();
+  $("#notice").textContent=names[row.key]+"尚未完成，请检查状态、标准值和页码。";
+}
+$("#next").onclick=next;
+function save(draft){
+  if(!draft&&!rows.every(valid))return next();
+  const bad=rows.find(r=>r.s.value==="value"&&(r.p.value||r.p.validity.badInput)&&!r.p.validity.valid);
+  if(bad){show(bad.i);bad.p.focus();$("#notice").textContent="保存前请修正超出原件范围的页码或留空。";return}
+  const data=docs.map(({sha,pages})=>({sha,pages,fields:{}}));
+  for(const {i,key,s,v,p} of rows){
+    data[i].fields[key]={status:s.value,...(s.value==="value"?{value:v.value.trim(),page:p.value?Number(p.value):null}:{})};
+  }
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:"application/json"}));
+  a.download=draft?"draft.json":"annotations.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+  dirty=false;$("#notice").textContent="已请求下载，请确认文件保存成功。";
+}
+form.onsubmit=e=>{e.preventDefault();save(false)};
+$("#draft").onclick=()=>save(true);
+$("#restore").onchange=async e=>{
+  const file=e.target.files[0];e.target.value="";
+  if(!file)return;
+  try{
+    const data=JSON.parse(await file.text());
+    if(!Array.isArray(data)||data.length!==docs.length)throw Error();
+    const byId=new Map(data.map(d=>[d.sha,d]));
+    const saved=rows.map(({i,key})=>{
+      const d=byId.get(docs[i].sha),f=d.fields[key];
+      if(d.pages!==docs[i].pages||Object.keys(d.fields).length!==Object.keys(names).length||
+        typeof f.status!=="string"||!Object.hasOwn(statuses,f.status))throw Error();
+      if(f.status==="value"&&(typeof f.value!=="string"||
+        (f.page!==null&&(!Number.isInteger(f.page)||f.page<1||f.page>d.pages))))throw Error();
+      return f;
+    });
+    if(dirty&&!confirm("恢复草稿会替换当前未保存内容，继续吗？"))return;
+    rows.forEach((r,j)=>{
+      const f=saved[j];r.s.value=f.status;sync(r);
+      if(f.status==="value"){r.v.value=f.value;r.p.value=f.page??""}
+    });
+    update();show(rows.find(r=>!valid(r))?.i??0);dirty=false;$("#notice").textContent="已恢复标注。";
+  }catch{$("#notice").textContent="草稿格式、原件摘要或页码不匹配，当前填写内容已保留。"}
+};
+</script>
+</html>

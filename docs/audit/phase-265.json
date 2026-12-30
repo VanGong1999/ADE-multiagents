@@ -1,0 +1,30 @@
+{
+  "phase": 265,
+  "mock": "PASS",
+  "offline_real": "MAC_E04_SYNTHETIC_PASS",
+  "authorized_live": "NOT_RUN",
+  "linux": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest": 74,
+  "frontend": 156,
+  "normal_batch": {
+    "pdf": 4,
+    "jpeg": 4,
+    "succeeded": 8,
+    "identical_candidates": 24,
+    "identical_amounts": 8,
+    "match": 6,
+    "conflicts": 2,
+    "needs_review": 8
+  },
+  "simulated_limit": {
+    "first_page_limit_bytes": 1,
+    "worker_calls": 2,
+    "exit_code": 3,
+    "first": "ENGINE_MEMORY_LIMIT",
+    "second": "succeeded"
+  },
+  "reports": [
+    "evidence/phase-265/package.json"
+  ]
+}

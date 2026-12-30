@@ -1,0 +1,11 @@
+{
+  "phase": 196,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_INSTALLED_CPU_E09_AND_MAC_CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "tests": {"targeted_python": 26, "manifest_verified": 4, "startup_callback_http": 200, "xlsx_fields_matched": 2, "offline_jobs_preserved": 1},
+  "package": "evidence/phase-196/package.json",
+  "finder": "NOT_RUN",
+  "uncached_download": "NOT_RUN",
+  "release": "BLOCKED"
+}

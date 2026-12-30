@@ -1,0 +1,667 @@
+{
+  "series": "confirmation",
+  "scope": "synthetic paired CPU scans, native text disabled, 250 DPI PDF render, 12 files per batch",
+  "version": "tesseract 4.1.1",
+  "method": "latin-shapes-v1",
+  "start": 7601,
+  "rows": [
+    {
+      "script": "chi_sim",
+      "format": "pdf",
+      "conflict": false,
+      "expected": 7,
+      "source": "f3582be177ccc640122138aa8c3bfc84d6da16e70ff425b040a80f49790ac8f0",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 143,
+          "wide": 38,
+          "votes": 17,
+          "distinct": 7,
+          "bands": 9,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "pdf",
+      "conflict": false,
+      "expected": 7,
+      "source": "fe6db5a9a9c6e4ad32f68a911ac5442d149038b50cfb6390d48418959546ce6d",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "wrong",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 190,
+          "wide": 11,
+          "votes": 78,
+          "distinct": 27,
+          "bands": 12,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    },
+    {
+      "script": "chi_sim",
+      "format": "pdf",
+      "conflict": false,
+      "expected": 7,
+      "source": "ce7b8cb23a2932109436561ba066c901f8896829bb64d061a865c714d568b07c",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 143,
+          "wide": 38,
+          "votes": 19,
+          "distinct": 7,
+          "bands": 9,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "pdf",
+      "conflict": false,
+      "expected": 7,
+      "source": "de62bf6a2e3b66b7fa626c1f7dbbc849b213dc341505703d9cf262f90363fdb7",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "wrong",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 190,
+          "wide": 11,
+          "votes": 78,
+          "distinct": 27,
+          "bands": 12,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    },
+    {
+      "script": "chi_sim",
+      "format": "png",
+      "conflict": false,
+      "expected": 7,
+      "source": "c2926f3e116f7f557703b60ea9df20a9280b4f1ad438f797e0a97af2178131ce",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 156,
+          "wide": 40,
+          "votes": 16,
+          "distinct": 7,
+          "bands": 8,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "png",
+      "conflict": false,
+      "expected": 7,
+      "source": "ebe9ec24b0e7a41fd2a8b1e15b4d78816fa2792074082953b4cd3449a748ac09",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "wrong",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 209,
+          "wide": 11,
+          "votes": 81,
+          "distinct": 27,
+          "bands": 13,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    },
+    {
+      "script": "chi_sim",
+      "format": "png",
+      "conflict": true,
+      "expected": 7,
+      "source": "6a164f0d2fe99de7287cf425d7dac1a754739f991ef93eb4467d7b41bc99d22e",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 143,
+          "wide": 38,
+          "votes": 16,
+          "distinct": 7,
+          "bands": 9,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "png",
+      "conflict": true,
+      "expected": 7,
+      "source": "fae457b101ea1af470e561f2181c2a97663cfbb32504cebbc19cae45f6dc4ba6",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "wrong",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 190,
+          "wide": 11,
+          "votes": 79,
+          "distinct": 27,
+          "bands": 12,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    },
+    {
+      "script": "chi_sim",
+      "format": "jpeg",
+      "conflict": false,
+      "expected": 6,
+      "source": "8a606b25561e949a555cc0353b96e191c0b258a8392d935e97275361185048e4",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "absent",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "absent",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 136,
+          "wide": 36,
+          "votes": 16,
+          "distinct": 7,
+          "bands": 8,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "jpeg",
+      "conflict": false,
+      "expected": 6,
+      "source": "c8ddcfaa4199e2b42e2cb1b5450d9300a9dacac2cc6711dca8198ca4709753ae",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "absent",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "absent",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 180,
+          "wide": 9,
+          "votes": 76,
+          "distinct": 28,
+          "bands": 11,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    },
+    {
+      "script": "chi_sim",
+      "format": "jpeg",
+      "conflict": false,
+      "expected": 7,
+      "source": "efed374e3c42e246ad572b21bfa7f43ca9878564fd504d39d17a24507daec886",
+      "chi_sim": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 155,
+          "wide": 41,
+          "votes": 23,
+          "distinct": 7,
+          "bands": 10,
+          "language": "chi_sim",
+          "reason": "insufficient"
+        }
+      }
+    },
+    {
+      "script": "eng",
+      "format": "jpeg",
+      "conflict": false,
+      "expected": 7,
+      "source": "18e397c1bbabd81ba391cba2ebe1c5b106e1cf097372d9db1050aac5345cf75b",
+      "chi_sim": {
+        "fields": {
+          "merchant": "wrong",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "wrong",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": false,
+        "total_held": true,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "chi_sim",
+        "analysis": null
+      },
+      "auto": {
+        "fields": {
+          "merchant": "exact",
+          "receipt_no": "exact",
+          "address": "exact",
+          "subtotal": "exact",
+          "tax_rate": "exact",
+          "tax_amount": "exact",
+          "total": "exact"
+        },
+        "classified": true,
+        "normalized_total": true,
+        "total_held": false,
+        "total_accepted": false,
+        "status": "succeeded",
+        "language": "eng",
+        "analysis": {
+          "method": "latin-shapes-v1",
+          "components": 210,
+          "wide": 11,
+          "votes": 89,
+          "distinct": 28,
+          "bands": 13,
+          "language": "eng",
+          "reason": "latin"
+        }
+      }
+    }
+  ],
+  "totals": {
+    "chi_sim": {
+      "pages": 12,
+      "classified": 12,
+      "expected": 82,
+      "exact": 71,
+      "wrong": 11,
+      "missing": 0,
+      "unlocated": 0,
+      "false_fills": 0,
+      "language_match": 6,
+      "clean_totals": 6,
+      "clean": 10,
+      "conflict_held": 2,
+      "conflicts": 2,
+      "auto_accepted": 0
+    },
+    "auto": {
+      "pages": 12,
+      "classified": 12,
+      "expected": 82,
+      "exact": 82,
+      "wrong": 0,
+      "missing": 0,
+      "unlocated": 0,
+      "false_fills": 0,
+      "language_match": 12,
+      "clean_totals": 10,
+      "clean": 10,
+      "conflict_held": 2,
+      "conflicts": 2,
+      "auto_accepted": 0
+    }
+  }
+}

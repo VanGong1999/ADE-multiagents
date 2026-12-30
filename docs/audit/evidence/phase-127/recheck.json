@@ -1,0 +1,13 @@
+{
+  "scope": "private_development",
+  "raw_replay_documents": 2,
+  "raw_matching_readings": 14,
+  "live_documents": 1,
+  "live_pages": 4,
+  "before": 0,
+  "after": 10,
+  "body_unchanged": true,
+  "geometry_unchanged": true,
+  "hidden_stamp_atoms": 0,
+  "crosscheck_counts_unchanged": true
+}

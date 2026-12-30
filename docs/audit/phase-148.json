@@ -1,0 +1,19 @@
+{
+  "phase": 148,
+  "code": ["5322ae5"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_INSTALLED_CHROME_DEVELOPMENT_REVISIONS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest_passed": 33,
+  "postgres_skipped": 10,
+  "chrome_synthetic": 1,
+  "chrome_local": {
+    "documents": 2,
+    "line_selections": 4,
+    "agree": 1,
+    "unreadable": 1,
+    "review_writes": 0
+  },
+  "package": "evidence/phase-148/package.json"
+}

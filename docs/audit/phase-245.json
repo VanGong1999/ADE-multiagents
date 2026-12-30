@@ -1,0 +1,10 @@
+{
+  "phase":245,
+  "mock":"PASS_NUMBER_CUES_AND_CHROME_NAVIGATION",
+  "offline_real":"PASS_MAC_CPU_PUBLIC_FORMS_BATCH_FILTERS",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"backend":189,"frontend":153,"chrome_spec":2,"public_forms":3},
+  "reports":["evidence/phase-245/review.json"],
+  "package":"evidence/phase-245/package.json"
+}

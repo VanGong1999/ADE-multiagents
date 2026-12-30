@@ -1,0 +1,27 @@
+{
+  "files": 3,
+  "identical_candidates": 354,
+  "changes": {
+    "contract-0.jpg sign_date": {
+      "source_match": true,
+      "disposition": "provisional",
+      "atom": "needs_review"
+    },
+    "invoice-1.jpg issue_date": {
+      "source_match": true,
+      "disposition": "provisional",
+      "atom": "needs_review"
+    },
+    "invoice-3.jpg line_items[0].quantity": {
+      "source_match": true,
+      "disposition": "needs_review",
+      "atom": "provisional"
+    },
+    "invoice-3.jpg line_items[1].quantity": {
+      "source_match": true,
+      "disposition": "needs_review",
+      "atom": "provisional"
+    }
+  },
+  "workbook_languages": 2
+}

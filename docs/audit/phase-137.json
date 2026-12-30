@@ -1,0 +1,17 @@
+{
+  "phase": 137,
+  "code": [
+    "61bcdd8",
+    "7290416"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 83,
+  "chrome_targeted": 4,
+  "pytest_targeted": 32,
+  "postgres_skipped": 2,
+  "package": "evidence/phase-137/package.json",
+  "downloads": "evidence/phase-137/downloads.json"
+}

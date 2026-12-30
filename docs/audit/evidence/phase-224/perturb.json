@@ -1,0 +1,42 @@
+{
+  "contract-0.pdf": {
+    "trials": 14,
+    "spread": {
+      "digit": 6,
+      "currency": 2,
+      "scale": 2,
+      "basis": 2,
+      "sign": 2
+    },
+    "detected": 14,
+    "exact": 14,
+    "aligned": 14,
+    "locatable": 14
+  },
+  "receipt-2.pdf": {
+    "trials": 30,
+    "spread": {
+      "digit": 28,
+      "rate": 2
+    },
+    "detected": 30,
+    "exact": 30,
+    "aligned": 12,
+    "locatable": 30
+  },
+  "invoice-1.pdf": {
+    "trials": 60,
+    "spread": {
+      "digit": 34,
+      "currency": 6,
+      "scale": 6,
+      "basis": 6,
+      "sign": 6,
+      "rate": 2
+    },
+    "detected": 60,
+    "exact": 60,
+    "aligned": 44,
+    "locatable": 60
+  }
+}

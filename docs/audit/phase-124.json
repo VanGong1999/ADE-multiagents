@@ -1,0 +1,89 @@
+{
+  "phase": 124,
+  "code": [
+    "ab607a5",
+    "afacc0d"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_cny_crop.py",
+      "exit_code": 2,
+      "result": "before implementation: missing crop selector"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{cny_crop,service_clause,cny_review}.py tests/test_{paddle_mobile,document_brackets}.py",
+      "exit_code": 0,
+      "result": "43 passed on local-8"
+    },
+    {
+      "command": "python var/phase124/page.py",
+      "exit_code": 0,
+      "result": "local-8 real page 34 lines, 4 changes only"
+    },
+    {
+      "command": "bash var/phase124/buildverify.sh",
+      "exit_code": 0,
+      "result": "local-8 wheel, install, assets and HTTP 200"
+    },
+    {
+      "command": "bash var/phase124/live.sh",
+      "exit_code": 0,
+      "result": "installed local-8 rerun of four-page development contract and Chrome v2/v3 comparison"
+    },
+    {
+      "command": "python var/phase124/verify_live.py",
+      "exit_code": 0,
+      "result": "74 positions unchanged, 4 visual rereads selected"
+    },
+    {
+      "command": "python var/phase124/synthetic.py",
+      "exit_code": 0,
+      "result": "local-8 synthetic baseline 0/8 and 2/8 exact lines"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_cny_crop.py",
+      "exit_code": 1,
+      "result": "before prefix selection: 5 failed, 10 passed"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{cny_crop,service_clause,cny_review}.py tests/test_{paddle_mobile,document_brackets}.py",
+      "exit_code": 0,
+      "result": "48 passed on local-9"
+    },
+    {
+      "command": "ruff check src tests tools examples && ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "558 formatted"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "316 sources"
+    },
+    {
+      "command": "bash var/phase124/finaltest.sh",
+      "exit_code": 0,
+      "result": "3 integration tests including 16 synthetic exact lines, real page 34 lines"
+    },
+    {
+      "command": "python var/phase124/comparepages.py",
+      "exit_code": 1,
+      "result": "reconciled transcription compared with raw output, replaced by same-stage baseline"
+    },
+    {
+      "command": "bash var/phase124b/buildverify.sh",
+      "exit_code": 0,
+      "result": "local-9 wheel, clean installation, source and web equality, HTTP 200"
+    },
+    {
+      "command": "bash var/phase124/compare.sh",
+      "exit_code": 0,
+      "result": "local-7 and local-9 on identical original rendered pages"
+    }
+  ]
+}

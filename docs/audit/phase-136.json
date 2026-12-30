@@ -1,0 +1,21 @@
+{
+  "phase": 136,
+  "code": [
+    "80e916d"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 83,
+  "chrome_targeted": 4,
+  "pytest_targeted": 30,
+  "postgres_skipped": 2,
+  "physical_pages": 3,
+  "dual_ocr_pages": 1,
+  "native_only": [
+    2,
+    3
+  ],
+  "package": "evidence/phase-136/package.json"
+}

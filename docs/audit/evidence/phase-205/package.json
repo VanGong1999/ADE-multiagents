@@ -1,0 +1,154 @@
+{
+  "web_licences_sha256": "e3005cf7afa9fc8322c689e480cc2cb42f5f7dbdb122e296ee8712972daeea3d",
+  "wheel": "omniocr-0.1.0.dev0-py3-none-any.whl",
+  "wheel_sha256": "a84e1b5a4cfd3405b44ba2338983759e0894603b263230db489957c093499547",
+  "sdist": "omniocr-0.1.0.dev0.tar.gz",
+  "sdist_sha256": "f51b3f0a406e013d0d7d4a9c0fe85d1f5ecae82baf6ba2b861376d68328bda73",
+  "guide_resources_verified": 226,
+  "reproducible_wheel": true,
+  "isolated_import": true,
+  "web_bundle": true,
+  "web_files_verified": 141,
+  "combined_sha256": "64ef7bb93f2b7203eb6f917c9754c3c018c60c3e94353de115e8247db11391c9",
+  "augment12_sha256": "f260edeef514de616c494a8838893886b8cddd21cf621848f8816d97424826ac",
+  "study_sha256": "0a8ed2340402da2cd8645adc202374cc3becc78dbae14a6ffc9976e0c0f196e1",
+  "historical_model_only_samples": 20,
+  "retry_measurements": {
+    "control": {
+      "received": 10,
+      "located": 8,
+      "attempts": 16,
+      "units": 168
+    },
+    "scoped_retry": {
+      "received": 14,
+      "located": 12,
+      "attempts": 21,
+      "units": 193
+    }
+  },
+  "orientation_pairs": 18,
+  "local_workspace_signin": true,
+  "installed_batch_comparison_inputs": true,
+  "installed_mock_cli_parse": true,
+  "installed_cli_verify_export": true,
+  "test_dependencies": "existing pinned Python environment",
+  "outputs": [
+    "export.zip",
+    "result.json"
+  ],
+  "installed_cpu_batch": {
+    "scope": "installed wheel, local CPU, synthetic only, native text disabled",
+    "files": [
+      {
+        "file": "\u91c7\u8d2d\u5408\u540c.pdf",
+        "receipts": {
+          "stages": 9,
+          "raster_inputs_verified": 2,
+          "cache_reads": 0,
+          "roi_inputs": 0,
+          "snapshots": 46,
+          "ocr_calls": 2
+        },
+        "requested_language": "auto",
+        "resolved_language": "chi_sim",
+        "pages": 2,
+        "identity_matches_truth": true,
+        "evidence_refs": 1
+      },
+      {
+        "file": "\u53d1\u7968.pdf",
+        "receipts": {
+          "stages": 9,
+          "raster_inputs_verified": 3,
+          "cache_reads": 0,
+          "roi_inputs": 2,
+          "snapshots": 51,
+          "ocr_calls": 3
+        },
+        "requested_language": "chi_sim+eng",
+        "resolved_language": "chi_sim+eng",
+        "pages": 1,
+        "identity_matches_truth": true,
+        "evidence_refs": 1
+      },
+      {
+        "file": "\u5c0f\u5b57\u5408\u540c.pdf",
+        "receipts": {
+          "stages": 9,
+          "raster_inputs_verified": 2,
+          "cache_reads": 0,
+          "roi_inputs": 1,
+          "snapshots": 44,
+          "ocr_calls": 2
+        },
+        "requested_language": "auto",
+        "resolved_language": "chi_sim",
+        "pages": 1,
+        "amount_held_in_export": true,
+        "review_only_proposal_matches_truth": true,
+        "evidence_refs": 1
+      }
+    ],
+    "cancelled_contract_recovered_once": true,
+    "batch_latest_and_history_verified": true,
+    "batch_amount_filter_verified": true,
+    "batch_workbook_verified": true,
+    "batch_steps_verified": true,
+    "mixed_receipts": {
+      "source": {
+        "stages": 9,
+        "raster_inputs_verified": 10,
+        "cache_reads": 0,
+        "roi_inputs": 6,
+        "snapshots": 74,
+        "ocr_calls": 10
+      },
+      "split": {
+        "stages": 3,
+        "raster_inputs_verified": 0,
+        "cache_reads": 0,
+        "roi_inputs": 0,
+        "snapshots": 8,
+        "ocr_calls": 0
+      }
+    },
+    "automatic_direction": {
+      "applied_turn": 270,
+      "method": "cv01-numeric-v1",
+      "original_preserved": true,
+      "total_matched_with_citation": true
+    },
+    "confirmed_direction": {
+      "original_preserved": true,
+      "applied_turn": 270,
+      "repeated_submission_reused": true,
+      "total_matched_with_citation": true
+    },
+    "prefix_review": {
+      "source_sha256": "4bad2b375004672c2954655710cfba4a3e551e31a6b7d0273324daba3684d4bc",
+      "split_pages": 4,
+      "source_pages_reused": true,
+      "proposal_matches_truth": true,
+      "normalized_held": true,
+      "pending_in_workbook": true,
+      "auto_accepted": false
+    },
+    "split_workbook": {
+      "source_pages_reused": true,
+      "records": 2,
+      "rows": 6,
+      "stale_export_refused": true,
+      "matched_scalars": 10,
+      "matched_item_cells": 24
+    },
+    "sha256": "9acb8a788152b4b03db9f61ebc8a4d81d8fd3797f2a51e45414f516ceed701a8",
+    "fixture_fonts": {
+      "DejaVuSans.ttf": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322",
+      "DroidSansFallbackFull.ttf": "acb6440a713d880a13a21b468ba7cd43f5a2b2934972e51be791c880730777b8"
+    }
+  },
+  "macos_zip": "omniocr-0.1.0.dev0-macos.zip",
+  "macos_sha256": "3b78692a2fb140dea6f31089a8e9c9f4396b14032dfcbb41085b7d527886bff6",
+  "manifest_sha256": "c3f64f503e1e08be6d0b7f285f8bf6f876235930864cee35caac5bdaab6b2309"
+}

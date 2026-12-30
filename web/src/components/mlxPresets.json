@@ -1,0 +1,32 @@
+[
+  {
+    "model": "mlx-community/GLM-OCR-4bit",
+    "preset": "glm",
+    "name": "GLM-OCR · MLX 4-bit",
+    "alias": "mlx_glm",
+    "version": "v1-97f587506984",
+    "timeout_s": 120,
+    "max_tokens": 2048,
+    "port": 19090
+  },
+  {
+    "model": "mlx-community/PaddleOCR-VL-4bit",
+    "preset": "paddle",
+    "name": "PaddleOCR-VL · MLX 4-bit",
+    "alias": "mlx_paddle",
+    "version": "v1-7bdffc598cde",
+    "timeout_s": 120,
+    "max_tokens": 2048,
+    "port": 19090
+  },
+  {
+    "model": "hadeseus/HunyuanOCR-mlx-4bit",
+    "preset": "hunyuan",
+    "name": "HunyuanOCR · MLX 4-bit",
+    "alias": "mlx_hunyuan",
+    "version": "v1-796ce6de67d0",
+    "timeout_s": 120,
+    "max_tokens": 2048,
+    "port": 19090
+  }
+]

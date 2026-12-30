@@ -1,0 +1,230 @@
+{
+  "series": "development",
+  "mode": "deskew",
+  "upright": false,
+  "version": "tesseract 4.1.1",
+  "scope": "synthetic CPU scans, fixed templates, 250 DPI, no native text",
+  "rows": [
+    {
+      "seed": 600231,
+      "format": "png",
+      "label": "purchase_contract",
+      "source": "8f6b6527d670127dcefb1c43d95e53a8b514df996a4f541058e36a0e04cc33ea",
+      "skew": 1.5,
+      "template": true,
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "reason": "corrected",
+      "correction": -1.35,
+      "original": "d9b1d04e6c0a9f3b51600aa198ae674e29027171378039882b12355a67d5f6a4",
+      "render": "9dc563875259aa78f781b74bfca1d3c67b7362869dfc8251f6b2c636e8cf747c",
+      "accepted": 0
+    },
+    {
+      "seed": 600232,
+      "format": "png",
+      "label": "vat_invoice",
+      "source": "9fc46bf330029433cf62011af594aea1a0044569d5704349b975fad5b9df819d",
+      "skew": -3.2,
+      "template": true,
+      "fields": {
+        "invoice_no": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": 3.2,
+      "original": "13e8037e2a647faabe694ee39c2fafbe38c6d6111e8c0ddb7615f8196b2cc2bf",
+      "render": "8923e1a9141a5d3edee1f607933c8562e32458ed78733b322865fdbd94439337",
+      "accepted": 0
+    },
+    {
+      "seed": 600233,
+      "format": "png",
+      "label": "purchase_receipt",
+      "source": "3d3fd1497a74e825e78bbbbfe5cf103a4da79dc769c03b2a619a10437125d920",
+      "skew": 5.8,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": -5.8,
+      "original": "b02e9512592d15f3bd775a4d45c9d7891710e8dd2ae40151521519950c662d27",
+      "render": "49963c77c7a572325ea3f5d4f4398c2df43a9180bc8229cfdf4bb64e4fa7b331",
+      "accepted": 0
+    },
+    {
+      "seed": 600234,
+      "format": "png",
+      "label": "purchase_receipt",
+      "source": "e7cd87779f901f5b3b0eddd910b74e109f6b3d13c327ac4852a5e1b398305a89",
+      "skew": -7.0,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": 7.0,
+      "original": "93a4fff5a69334cc027c21dfb9f636db3ff0e24f5084f380140d19e7b1aa136e",
+      "render": "fb1327adf1da03f14ffe4e5f9f1f67db0a49c083473c3829f381cb2e753c1217",
+      "accepted": 0
+    },
+    {
+      "seed": 600235,
+      "format": "jpeg",
+      "label": "purchase_contract",
+      "source": "b2fef669a951db078e501578cfe0c75653a8abff7bdd8656b29ec63688eab328",
+      "skew": -4.5,
+      "template": true,
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "reason": "corrected",
+      "correction": 4.45,
+      "original": "9b6467db9cf3834d5376e0a81d2d0306058b80250016926a67907e8f13f31e62",
+      "render": "371d21224e39a122b79835ee36956ab29418637e074996a89a10f50cd7de2cf9",
+      "accepted": 0
+    },
+    {
+      "seed": 600236,
+      "format": "jpeg",
+      "label": "vat_invoice",
+      "source": "11a661693c06d9e77ebf23723fddf1f667f008fde3e8e5b15143fd113233d1aa",
+      "skew": 2.3,
+      "template": true,
+      "fields": {
+        "invoice_no": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": -2.3,
+      "original": "4cd18938543871e8946466350aa5e2480d6e8e4af7ecdd0db964764a22a16659",
+      "render": "ebc68455625eec1481b40011e269adbf844bb0523068dc7b522439be7d3b7aae",
+      "accepted": 0
+    },
+    {
+      "seed": 600237,
+      "format": "jpeg",
+      "label": "purchase_receipt",
+      "source": "9e3c044b26ed936b49a44831e01b153837903dfd3ae3dc9522e9ff84abfb8f98",
+      "skew": -6.1,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": 6.15,
+      "original": "0050193b08fb974c108deadc69ac2d5d4f8f4e203b5e917d6ccbb0e823b5873e",
+      "render": "954aa1aab83abb200743fcccbe6312ba9adea2cd84bb5028df77ab069ebf29ac",
+      "accepted": 0
+    },
+    {
+      "seed": 600238,
+      "format": "jpeg",
+      "label": "purchase_receipt",
+      "source": "715549735128e8c384ec311b6edd29bfcd0f738f157433030137214da4731c07",
+      "skew": 3.5,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": -3.5,
+      "original": "11a35c77da59bf4d53f8198958067017f90a3ad973a397e51e64435264d8e933",
+      "render": "49725bb384a6a2d94bd79884d0def822e46948946dfdf690e462b31b546e5ed7",
+      "accepted": 0
+    },
+    {
+      "seed": 600239,
+      "format": "pdf",
+      "label": "purchase_contract",
+      "source": "835d82e677ce9e5822d02421029518a9d7b9b3743dbd3ce761d0329079ce0976",
+      "skew": 8.0,
+      "template": true,
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "reason": "corrected",
+      "correction": -8.0,
+      "original": "edc63d93b039ea7ee01328fa672c910bb41a3a5b99f417df1aaac64eecbf0b34",
+      "render": "406776f9297d52c1a06bf93b5ae918f6102ca7ee4ea8d05f671bc38b363a7cd6",
+      "accepted": 0
+    },
+    {
+      "seed": 600240,
+      "format": "pdf",
+      "label": "vat_invoice",
+      "source": "5aff2f8a06537857425710de93bb0ed12a589050d485696ca6700f37af3392e3",
+      "skew": -2.2,
+      "template": true,
+      "fields": {
+        "invoice_no": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": 2.2,
+      "original": "a24742cda7ab864215924762cf8c761d3a1038d3cb6f5e9b50cd10bf07665dba",
+      "render": "a07c3560d0a3c43a1824fbc6196ebdacf1f0a2f6dbcc1a28b7f38fed97e7024b",
+      "accepted": 0
+    },
+    {
+      "seed": 600241,
+      "format": "pdf",
+      "label": "purchase_receipt",
+      "source": "eb356af6eca396d62c65fe16eae3aea39389a2722b3060a9ae9a1c944472a06c",
+      "skew": -4.1,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": 4.1,
+      "original": "d65522ae3376d2975450476faa57c7be3d7136b8f3e639a2f5624258613a9e4d",
+      "render": "9d0a2d23e151f1454e3e25c6038b37e546c14e4cf02c9d42c3061f26938fd5d1",
+      "accepted": 0
+    },
+    {
+      "seed": 600242,
+      "format": "pdf",
+      "label": "purchase_receipt",
+      "source": "acb51a6da29a20d25ed8361338d1c0966d00fe573971f897c6d9dc3f122e790e",
+      "skew": 5.0,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "exact",
+        "total": "exact"
+      },
+      "reason": "corrected",
+      "correction": -5.0,
+      "original": "37b7978e2ae0eed3e91f7467a87346deb699f03d6151d21a7866ccd6fd4fb2c9",
+      "render": "6e184030e6ffa0eb35890fa539731753ebfa1faab59baf33a9e5fc7e37ed931b",
+      "accepted": 0
+    }
+  ],
+  "totals": {
+    "samples": 12,
+    "templates": 12,
+    "targets": 30,
+    "exact": 30,
+    "wrong": 0,
+    "unlocated": 0,
+    "held": 0,
+    "corrected": 12,
+    "accepted": 0
+  }
+}

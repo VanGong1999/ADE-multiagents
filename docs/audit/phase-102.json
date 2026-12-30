@@ -1,0 +1,142 @@
+{
+  "phase": 102,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "known_failures": "phase-101.json",
+  "commands": [
+    {
+      "command": "npm --prefix web run build",
+      "exit": 2,
+      "scope": "initial translation key type check"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "npm --prefix web run typecheck",
+      "exit": 0
+    },
+    {
+      "command": "OMNIOCR_E2E_CHROME=1 npm run e2e -- --grep-invert 'four reference viewports'",
+      "exit": 0,
+      "passed": 63,
+      "failed": 0,
+      "scope": "isolated copy with fresh web/dist"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit": 0,
+      "passed": 65,
+      "failed": 0
+    },
+    {
+      "command": "OMNIOCR_E2E_CPU=1 OMNIOCR_E2E_CHROME=1 npm --prefix web run e2e -- template-preview.cpu.ts",
+      "exit": 0,
+      "passed": 3,
+      "failed": 0,
+      "scope": "local Tesseract"
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase102-preview --report docs/audit/evidence/phase-102/package.json",
+      "exit": 0,
+      "report": "evidence/phase-102/package.json"
+    },
+    {
+      "command": "uv pip check --python var/phase102-env/bin/python",
+      "exit": 0,
+      "packages": 39
+    },
+    {
+      "command": "python var/phase102/verify.py",
+      "exit": 0,
+      "wheel_files": 404
+    },
+    {
+      "command": "python var/phase102/launcher.py",
+      "exit": 0,
+      "http": 200,
+      "default_engine": "E04",
+      "active_jobs": 0,
+      "termination": "SIGTERM after health check"
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase102/real.py",
+      "exit": 0,
+      "report": "evidence/phase-102/mixed-browser.json"
+    },
+    {
+      "command": "omniocr parse --profile cpu --engine E04 --var E04/work --out E04/out --template vat_invoice --native-text off --languages auto --dpi 200 blank.pdf",
+      "exit": 0,
+      "report": "evidence/phase-102/blank.json"
+    },
+    {
+      "command": "omniocr parse --profile cpu --engine E01 --var E01/work --out E01/out --template vat_invoice --native-text off --languages auto --dpi 200 blank.pdf",
+      "exit": 0,
+      "report": "evidence/phase-102/blank.json"
+    },
+    {
+      "command": "python var/phase102/check_blank.py",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase102/report.py",
+      "exit": 0
+    },
+    {
+      "command": "node var/phase102/browser.cjs",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase102/portable.py",
+      "exit": 0
+    },
+    {
+      "command": "node var/phase102/portable.cjs",
+      "exit": 0
+    },
+    {
+      "command": "git -c core.whitespace=cr-at-eol diff --check",
+      "exit": 0
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit": 0
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit": 0
+    },
+    {
+      "command": "mypy",
+      "exit": 0
+    },
+    {
+      "command": "uv lock --check",
+      "exit": 0
+    },
+    {
+      "command": "python tools/sbom.py --check",
+      "exit": 0
+    },
+    {
+      "command": "python tools/check_traceability.py",
+      "exit": 0
+    },
+    {
+      "command": "python tools/secret_scan.py",
+      "exit": 0
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/integration/test_{local_reread,local_scan_models,mineru4_cpu,mobile_cpu,notice_brackets}.py tests/unit/test_procurement_clause.py",
+      "exit": 0,
+      "passed": 30,
+      "skipped": 1,
+      "failed": 0,
+      "scope": "macOS, local SSD E01 and E04, Tesseract. No PostgreSQL DSN."
+    }
+  ],
+  "local_demo_sha256": "5955b8ff1057f78faef9248363201ad25e6e9c5a771739339dbac81404546e4d"
+}

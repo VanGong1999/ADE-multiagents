@@ -1,0 +1,1012 @@
+{
+  "scope": "offline_real",
+  "engine": "E09",
+  "dataset": "synthetic-development",
+  "tile": 1536,
+  "overlap": 0.15,
+  "pages": [
+    {
+      "text": "采购合同\n合同编号:HT-2026-3782\n合同金额:90000.00\n金额大写:伍万元整",
+      "regions": [
+        {
+          "box": [
+            0,
+            0,
+            1536,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "aa949105f414e90ad0a9da8a458839c815c58cf1c605083efa9ba15d8637c66e"
+        },
+        {
+          "box": [
+            944,
+            0,
+            2480,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "a789bb056768f25d5f6edbda8e8a7797cb95fc2e6c4e3af95ab12eda14b35b45"
+        },
+        {
+          "box": [
+            0,
+            1305,
+            1536,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1305,
+            2480,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1971,
+            1536,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1971,
+            2480,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        }
+      ],
+      "candidates": [
+        {
+          "box": [
+            303,
+            286,
+            528,
+            339
+          ],
+          "text": "采购合同",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            473,
+            1004,
+            527
+          ],
+          "text": "合同编号:HT-2026-3782",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            661,
+            866,
+            714
+          ],
+          "text": "合同金额:90000.00",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            849,
+            822,
+            901
+          ],
+          "text": "金额大写:伍万元整",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            944,
+            478,
+            1004,
+            522
+          ],
+          "text": "2",
+          "tile": 1,
+          "clipped": true
+        }
+      ],
+      "duplicates": 1,
+      "uncertain": 0,
+      "calls": 2,
+      "failed": 0,
+      "id": 1,
+      "status": "ok",
+      "ms": 863,
+      "source": "6f58da014d6cd6439415980b68b6e306d0a1a7e1b31e16ec282fb8fe3b09237d",
+      "words": 4,
+      "word_errors": 3,
+      "wer": 0.75,
+      "n": 46,
+      "sub": 3,
+      "delete": 0,
+      "insert": 0,
+      "cer": 0.06521739130434782,
+      "numeric": {
+        "tp": 3,
+        "predicted": 3,
+        "truth": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "missing": [],
+      "extra": []
+    },
+    {
+      "text": "采购合同 Purchase\n合同编号:HT-2026-1234\n金额:后135,788.40",
+      "regions": [
+        {
+          "box": [
+            0,
+            0,
+            1536,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "7ebc8314b9b3de785c54f373f7f6ca3826544914dd17591424f2f6530eecc790"
+        },
+        {
+          "box": [
+            944,
+            0,
+            2480,
+            1536
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1305,
+            1536,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1305,
+            2480,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1971,
+            1536,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1971,
+            2480,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        }
+      ],
+      "candidates": [
+        {
+          "box": [
+            302,
+            302,
+            630,
+            337
+          ],
+          "text": "采购合同 Purchase",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            302,
+            502,
+            755,
+            537
+          ],
+          "text": "合同编号:HT-2026-1234",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            302,
+            703,
+            648,
+            737
+          ],
+          "text": "金额:后135,788.40",
+          "tile": 0,
+          "clipped": false
+        }
+      ],
+      "duplicates": 0,
+      "uncertain": 0,
+      "calls": 1,
+      "failed": 0,
+      "id": 2,
+      "status": "ok",
+      "ms": 537,
+      "source": "d310c530f72d5cff3e79f180829085f94e27a87df3fe4ed78ccea7e1886b34f9",
+      "words": 4,
+      "word_errors": 2,
+      "wer": 0.5,
+      "n": 46,
+      "sub": 3,
+      "delete": 0,
+      "insert": 0,
+      "cer": 0.06521739130434782,
+      "numeric": {
+        "tp": 3,
+        "predicted": 3,
+        "truth": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "missing": [],
+      "extra": []
+    },
+    {
+      "text": "采购合同 Purchase Contract\n合同编号:HT-2023-3642\n甲方:Acme Analytics Ltd\n乙方:Acme Analytics Ltd\n项目:物流运输\n金额:939,303.51\n签订日期:2024-05-27\n签字人:张伟",
+      "regions": [
+        {
+          "box": [
+            0,
+            0,
+            1536,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "6eadcf04d8ad5ff02d9f9212174def766a9152d03ccc7de061cf461ee61a0737"
+        },
+        {
+          "box": [
+            944,
+            0,
+            2480,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "9440b6c207f5086aa45c778fe504d28e11c58439c1866d28fcdc71b307046b43"
+        },
+        {
+          "box": [
+            0,
+            1305,
+            1536,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1305,
+            2480,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1971,
+            1536,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1971,
+            2480,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        }
+      ],
+      "candidates": [
+        {
+          "box": [
+            303,
+            252,
+            1084,
+            306
+          ],
+          "text": "采购合同 Purchase Contract",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            369,
+            1004,
+            422
+          ],
+          "text": "合同编号:HT-2023-3642",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            308,
+            486,
+            1047,
+            546
+          ],
+          "text": "甲方:Acme Analytics Ltd",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            306,
+            603,
+            1047,
+            662
+          ],
+          "text": "乙方:Acme Analytics Ltd",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            719,
+            706,
+            772
+          ],
+          "text": "项目:物流运输",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            836,
+            841,
+            890
+          ],
+          "text": "金额:939,303.51",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            953,
+            926,
+            1005
+          ],
+          "text": "签订日期:2024-05-27",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            1069,
+            645,
+            1122
+          ],
+          "text": "签字人:张伟",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            949,
+            259,
+            1084,
+            301
+          ],
+          "text": "tract",
+          "tile": 1,
+          "clipped": false
+        },
+        {
+          "box": [
+            944,
+            373,
+            1004,
+            417
+          ],
+          "text": "42",
+          "tile": 1,
+          "clipped": true
+        },
+        {
+          "box": [
+            947,
+            489,
+            1047,
+            534
+          ],
+          "text": "Ltd.",
+          "tile": 1,
+          "clipped": true
+        },
+        {
+          "box": [
+            947,
+            606,
+            1047,
+            651
+          ],
+          "text": "Ltd.",
+          "tile": 1,
+          "clipped": true
+        }
+      ],
+      "duplicates": 1,
+      "uncertain": 3,
+      "calls": 2,
+      "failed": 0,
+      "id": 3,
+      "status": "ok",
+      "ms": 672,
+      "source": "8d4ebe7aaa31e716f9bb079d611200c8c30d77a0eb0a3d020cc296f5e43e162e",
+      "words": 14,
+      "word_errors": 9,
+      "wer": 0.6428571428571429,
+      "n": 132,
+      "sub": 7,
+      "delete": 3,
+      "insert": 0,
+      "cer": 0.07575757575757576,
+      "numeric": {
+        "tp": 6,
+        "predicted": 6,
+        "truth": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "missing": [],
+      "extra": []
+    },
+    {
+      "text": "电子发票(普通发票)Synthetic Invoice\n票代码:092159946061\n发票号码:31463883\n开票日期:2021年12月01日\n购买方名称:Blue River Trading Co.\n销售方名称:南山物流集团\n序号\n”货物或应税劳务、服务名称\n数量\n金额(元)\n不含税\n税额\n1\n数据标注\n28\n4,874.76\n633.72\n2\n数据标注\n16\n4,105.28\n533.69\n合计金额:闻8,980.04\n合计税额:半1,167.41\n税率:139%\n价税合计〈小写):半10,147.45",
+      "regions": [
+        {
+          "box": [
+            0,
+            0,
+            1536,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "d694f8b9b7a6c8e6ef382bc39fe54c9c2a63f267e64e028629fff7aba2ffa93e"
+        },
+        {
+          "box": [
+            944,
+            0,
+            2480,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "338e65e977d432f5b625b878e38d0d90d502e079db2013f00e7004c9134888ce"
+        },
+        {
+          "box": [
+            0,
+            1305,
+            1536,
+            2841
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "54cafcfd3b89b2cf2cf073cd4b01bbb1cf9d18c8cbd7ba0ea7be7c5173527d25"
+        },
+        {
+          "box": [
+            944,
+            1305,
+            2480,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1971,
+            1536,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            944,
+            1971,
+            2480,
+            3507
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            197,
+            856,
+            2280,
+            1243
+          ],
+          "mode": "table",
+          "status": "ok",
+          "rules_removed": true,
+          "input_sha256": "1787d2498e12f88bef1efd3927d3a7530222d3b2a2aa14d6c6bf052c77c5ee32",
+          "cells": 16,
+          "unowned": 0,
+          "unread": 0
+        }
+      ],
+      "candidates": [
+        {
+          "box": [
+            213,
+            231,
+            1071,
+            277
+          ],
+          "text": "电子发票(普通发票)Synthetic Invoice",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            238,
+            331,
+            783,
+            372
+          ],
+          "text": "票代码:092159946061",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            210,
+            431,
+            667,
+            472
+          ],
+          "text": "发票号码:31463883",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            530,
+            800,
+            572
+          ],
+          "text": "开票日期:2021年12月01日",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            631,
+            991,
+            677
+          ],
+          "text": "购买方名称:Blue River Trading Co.",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            210,
+            731,
+            754,
+            773
+          ],
+          "text": "销售方名称:南山物流集团",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            1306,
+            668,
+            1348
+          ],
+          "text": "合计金额:闻8,980.04",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            1398,
+            666,
+            1440
+          ],
+          "text": "合计税额:半1,167.41",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            1490,
+            445,
+            1531
+          ],
+          "text": "税率:139%",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            944,
+            233,
+            1071,
+            269
+          ],
+          "text": "Voice",
+          "tile": 1,
+          "clipped": true
+        },
+        {
+          "box": [
+            211,
+            1306,
+            668,
+            1348
+          ],
+          "text": "合计金谷:站8,980.04",
+          "tile": 2,
+          "clipped": true
+        },
+        {
+          "box": [
+            211,
+            1398,
+            666,
+            1440
+          ],
+          "text": "合计税额:半1,167.41",
+          "tile": 2,
+          "clipped": false
+        },
+        {
+          "box": [
+            211,
+            1490,
+            445,
+            1531
+          ],
+          "text": "税率:139%",
+          "tile": 2,
+          "clipped": false
+        },
+        {
+          "box": [
+            210,
+            1581,
+            879,
+            1625
+          ],
+          "text": "价税合计〈小写):半10,147.45",
+          "tile": 2,
+          "clipped": false
+        },
+        {
+          "box": [
+            207,
+            866,
+            2270,
+            1233
+          ],
+          "text": "序号\n”货物或应税劳务、服务名称\n数量\n金额(元)\n不含税\n税额\n1\n数据标注\n28\n4,874.76\n633.72\n2\n数据标注\n16\n4,105.28\n533.69",
+          "tile": 6,
+          "clipped": false
+        }
+      ],
+      "duplicates": 2,
+      "uncertain": 2,
+      "calls": 4,
+      "failed": 0,
+      "id": 4,
+      "status": "ok",
+      "ms": 1152,
+      "source": "79dfc919253bbab83a3cdae015671444051361f64e5df5d8e1517226327d4b64",
+      "words": 31,
+      "word_errors": 13,
+      "wer": 0.41935483870967744,
+      "n": 260,
+      "sub": 18,
+      "delete": 2,
+      "insert": 2,
+      "cer": 0.08461538461538462,
+      "numeric": {
+        "tp": 16,
+        "predicted": 17,
+        "truth": 17,
+        "precision": 0.9411764705882353,
+        "recall": 0.9411764705882353,
+        "f1": 0.9411764705882353
+      },
+      "missing": [
+        "13"
+      ],
+      "extra": [
+        "139"
+      ]
+    },
+    {
+      "text": "采购合同 Purchase Contract\n合同编号:HT-2023-6837\n甲方:北辰数据科技有限公司\n乙方:青禾生物医药股份有限公司\n项目:数据标注\n金额:半758,852.92\n签订日期:2020-12-14\n签字人:Alice Chen",
+      "regions": [
+        {
+          "box": [
+            0,
+            0,
+            1536,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "9a41c5954ef1791a978cd2f328e97876fb92f78857f325f9036f652ddd7dda9a"
+        },
+        {
+          "box": [
+            945,
+            0,
+            2481,
+            1536
+          ],
+          "mode": "tile",
+          "status": "ok",
+          "input_sha256": "36e9cd011f3b3f311856d0365f0a80baba4f53a55706d262d2dda90b6a8111bb"
+        },
+        {
+          "box": [
+            0,
+            1305,
+            1536,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            945,
+            1305,
+            2481,
+            2841
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            0,
+            1972,
+            1536,
+            3508
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        },
+        {
+          "box": [
+            945,
+            1972,
+            2481,
+            3508
+          ],
+          "mode": "tile",
+          "status": "skipped"
+        }
+      ],
+      "candidates": [
+        {
+          "box": [
+            303,
+            259,
+            972,
+            305
+          ],
+          "text": "采购合同 Purchase Contract",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            302,
+            359,
+            904,
+            405
+          ],
+          "text": "合同编号:HT-2023-6837",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            307,
+            460,
+            945,
+            505
+          ],
+          "text": "甲方:北辰数据科技有限公司",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            305,
+            559,
+            1045,
+            605
+          ],
+          "text": "乙方:青禾生物医药股份有限公司",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            660,
+            648,
+            705
+          ],
+          "text": "项目:数据标注",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            760,
+            763,
+            806
+          ],
+          "text": "金额:半758,852.92",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            859,
+            838,
+            905
+          ],
+          "text": "签订日期:2020-12-14",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            303,
+            959,
+            761,
+            1005
+          ],
+          "text": "签字人:Alice Chen",
+          "tile": 0,
+          "clipped": false
+        },
+        {
+          "box": [
+            945,
+            561,
+            1045,
+            605
+          ],
+          "text": "公司",
+          "tile": 1,
+          "clipped": true
+        }
+      ],
+      "duplicates": 1,
+      "uncertain": 0,
+      "calls": 2,
+      "failed": 0,
+      "id": 5,
+      "status": "ok",
+      "ms": 1050,
+      "source": "5e32982f7d73a594ca5a351d818c6906ccc8c2ec68a8faa64d3172a6128191b8",
+      "words": 11,
+      "word_errors": 7,
+      "wer": 0.6363636363636364,
+      "n": 124,
+      "sub": 8,
+      "delete": 0,
+      "insert": 0,
+      "cer": 0.06451612903225806,
+      "numeric": {
+        "tp": 6,
+        "predicted": 6,
+        "truth": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "summary": {
+    "attempts": 5,
+    "wer": 0.53125,
+    "p99": 1152,
+    "pages_s": 1.169864295741694,
+    "success_rate": 1.0,
+    "timeout_rate": 0.0,
+    "ok": 5,
+    "failed": 0,
+    "timeouts": 0,
+    "timed": 5,
+    "p50": 863,
+    "p95": 1152,
+    "cer": 0.0756578947368421,
+    "errors": 46,
+    "n": 608,
+    "numeric": {
+      "tp": 34,
+      "predicted": 35,
+      "truth": 35,
+      "precision": 0.9714285714285714,
+      "recall": 0.9714285714285714,
+      "f1": 0.9714285714285714
+    }
+  }
+}

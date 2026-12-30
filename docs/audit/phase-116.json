@@ -1,0 +1,65 @@
+{
+  "phase": 116,
+  "code": "c6c26d8",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "pytest -q -m \"not pg\" tests/integration/test_review_handoff.py -k wrapped_digits",
+      "exit_code": 1,
+      "result": "before query filter, wrong review"
+    },
+    {
+      "command": "pytest -q -m \"not pg and not live\" tests/integration/test_review_handoff.py tests/integration/test_amount_digit_alert.py -k \"wrapped_digits or split_amount or digit_alert\"",
+      "exit_code": 0,
+      "result": "3 passed, 6 skipped, 25 deselected"
+    },
+    {
+      "command": "pytest -q -m \"not pg and not live\" tests/integration/test_amount_digit_alert.py",
+      "exit_code": 0,
+      "result": "project Tesseract configured, 9 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "bash var/phase116/check.sh",
+      "exit_code": 0,
+      "result": "mixed batch and field review Chrome passed"
+    },
+    {
+      "command": "bash var/phase116/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated install and HTTP 200"
+    },
+    {
+      "command": "bash var/phase116/runlive.sh",
+      "exit_code": 0,
+      "result": "private contract review, two source locations, both locales, no draft"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "551 files"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "313 files"
+    }
+  ]
+}

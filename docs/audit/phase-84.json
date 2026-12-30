@@ -1,0 +1,20 @@
+{
+  "phase": 84,
+  "mock": "PASS",
+  "offline_real": "CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {"command":"npm --prefix web test", "exit":0,"passed":51},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"pytest -q tests/integration/test_local_scan_models.py -k E04","exit":1,"note":"Initial recorded replay rejected by the provider guard"},
+    {"command":"pytest -q tests/integration/test_local_scan_models.py","exit":0,"passed":2},
+    {"command":"pytest -q tests/integration/test_deskew.py tests/integration/test_auto_orientation.py tests/integration/test_scan_recovery.py tests/integration/test_page_turns.py","exit":1,"failed":2,"note":"macOS synthetic fonts changed the ambiguous examples"},
+    {"command":"OMNIOCR_SYNTH_FONT_DIR=$PWD/var/phase84/fonts/usr/share/fonts/truetype pytest -q -rs tests/integration/test_deskew.py tests/integration/test_auto_orientation.py tests/integration/test_scan_recovery.py tests/integration/test_page_turns.py","exit":0,"passed":18,"skipped":1,"note":"No PostgreSQL DSN"},
+    {"command":"pytest -q tests/cv/test_input_boundaries.py tests/cv/test_number_orientation.py tests/cv/test_ruled_tables.py","exit":0,"passed":26},
+    {"command":"python -m tools.check_scan_batch --engine E01 --cli $PWD/var/phase84-env/bin/omniocr","exit":0,"grounded":93,"expected":93},
+    {"command":"python -m tools.check_scan_batch --engine E04 --cli $PWD/var/phase84-env/bin/omniocr","exit":0,"grounded":93,"expected":93},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase84-final --report docs/audit/evidence/phase-84/final-package.json","exit":0},
+    {"command":"python var/phase84/check.py","exit":0,"http":200},
+    {"command":"python -m tools.check_mixed_batch --cli $PWD/var/phase84-final-env/bin/omniocr","exit":0,"files":9,"pages":12}
+  ]
+}

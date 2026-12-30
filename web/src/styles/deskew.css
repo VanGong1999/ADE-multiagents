@@ -1,0 +1,49 @@
+.scan-compare {
+  border: 1px solid var(--divider);
+  border-radius: 12px;
+  padding: 0;
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 20px 70px #06252538;
+  max-width: 94vw;
+  width: min(600px,94vw);
+}
+.scan-compare:has(.scan-pair) {width:min(1180px,94vw)}
+.scan-compare::backdrop {background:#10212499}
+.scan-compare :is(header,footer,.scan-controls) {display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}
+.scan-compare header {border-bottom:1px solid var(--divider)}
+.scan-compare :is(header,footer) button {margin-left:auto}
+.scan-compare header strong {font-size:17px}
+.scan-compare header b {color:var(--ok);background:var(--ok-bg);padding:3px 9px;border-radius:6px}
+.scan-compare span,.scan-compare p {font-size:13px;color:var(--text-2)}
+.scan-compare p {margin:12px 18px}
+.scan-controls select {flex:1;min-width:10em;font:13px var(--mono)}
+.scan-pair {background:var(--backdrop);display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:12px 18px 18px}
+.scan-pair figure {margin:0;min-width:0}
+.scan-pair figcaption {display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px}
+.scan-pair figcaption span {font:12px var(--mono)}
+.scan-pair svg {display:block;width:100%;height:clamp(250px,58vh,680px);background:white;border:1px solid var(--divider);border-radius:4px}
+.scan-pair polygon {fill:#ffbd2340;stroke:#b56000;stroke-width:2px}
+.scan-pair figure+figure polygon {fill:#0cc5a534;stroke:var(--action)}
+.scan-compare footer {border-top:1px solid var(--divider)}
+.scan-compare footer span {flex:1;min-width:15em}
+.recovery-status {display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--muted-bg);padding:10px 18px}
+.recovery-status strong {color:var(--action-hover)}
+.recovery-status span:last-child {margin-left:auto}
+.scan-compare .scan-recover {color:var(--action-hover)}
+.scan-compare:has(.scan-reference) {width:min(1180px,94vw)}
+.scan-tools {display:flex;flex-wrap:wrap;align-items:center}
+.scan-reference {display:flex;align-items:center;gap:5px;padding:10px 18px}
+.scan-reference span {margin-right:6px}
+.scan-reference button[aria-pressed=true] {color:white;background:var(--action);border-color:var(--action)}
+.scan-tools .scan-controls {flex:1;min-width:280px}
+.scan-tools .scan-controls select {max-width:100%;width:14em}
+.recovery-steps {display:inline-flex;gap:9px;flex-wrap:wrap}
+.recovery-steps i {font-style:normal;color:var(--text-2);margin-right:9px}
+.scan-seal {display:flex;align-items:center;gap:12px;padding:0 18px 12px}
+.scan-seal>button,.scan-seal>span {flex:none}
+.scan-seal>button {color:var(--action-hover);font-weight:600}
+.scan-seal>div {display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin}
+.scan-seal>div button {font-size:13px;flex:none;max-width:18em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scan-seal button[aria-pressed=true] {background:var(--action);border-color:var(--action);color:white}
+.scan-compare:has(.scan-seal) .scan-pair svg {height:clamp(240px,52vh,620px)}

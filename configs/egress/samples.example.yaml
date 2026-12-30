@@ -1,0 +1,4 @@
+# Approved outbound samples (FR-33.2). Empty until approval A4 names a manifest.
+# Entries are matched by sha256 of the root source artifact; labels on stored artifacts are not trusted.
+approval_id: null
+samples: []

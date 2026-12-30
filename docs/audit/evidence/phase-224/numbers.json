@@ -1,0 +1,29 @@
+{
+  "contract-0.pdf": {
+    "pages": 1,
+    "number_changes": 0,
+    "distinct_differences": 0,
+    "printed": 6,
+    "exact": 6,
+    "differing_occurrences": 0,
+    "locatable_occurrences": 0
+  },
+  "receipt-2.pdf": {
+    "pages": 1,
+    "number_changes": 0,
+    "distinct_differences": 0,
+    "printed": 28,
+    "exact": 28,
+    "differing_occurrences": 0,
+    "locatable_occurrences": 0
+  },
+  "invoice-1.pdf": {
+    "pages": 1,
+    "number_changes": 0,
+    "distinct_differences": 0,
+    "printed": 34,
+    "exact": 34,
+    "differing_occurrences": 0,
+    "locatable_occurrences": 0
+  }
+}

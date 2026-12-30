@@ -1,0 +1,11 @@
+{
+  "phase": 186,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_PDF",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 404, "deselected": 14, "warnings": 1, "web_passed": 113},
+  "batch": "evidence/phase-186/batch.json",
+  "package": "evidence/phase-186/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

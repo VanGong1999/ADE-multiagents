@@ -1,0 +1,12 @@
+{
+  "phase": 217,
+  "mock": "PASS_CV_AND_INTAKE_REGRESSION",
+  "offline_real": "PASS_MAC_DEVELOPMENT_RENDER_EQUIVALENCE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "G5": "FAIL",
+  "tests": {"passed": 500, "deselected": 1, "warnings": 2},
+  "measurements": ["evidence/phase-217/render.json", "evidence/phase-217/real.json"],
+  "performance": "evidence/phase-217/perf.json",
+  "package": "evidence/phase-217/package.json"
+}

@@ -1,0 +1,13 @@
+{
+  "phase": 184,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_OCR_AND_CHROME",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 376, "web": 113},
+  "synthetic_fields": {"baseline": 237, "routing_only": 374, "final": 375, "expected": 375},
+  "source_cells": {"verified": 348, "expected": 348},
+  "results": "evidence/phase-184/tables.json",
+  "package": "evidence/phase-184/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

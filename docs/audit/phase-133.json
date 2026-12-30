@@ -1,0 +1,18 @@
+{
+  "phase": 133,
+  "code": [
+    "0fabac5",
+    "aae86e5",
+    "b952f12",
+    "a2bf495"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 81,
+  "chrome_targeted": 4,
+  "package": "evidence/phase-133/package.json",
+  "pytest_targeted": 61,
+  "verified_links": 34
+}

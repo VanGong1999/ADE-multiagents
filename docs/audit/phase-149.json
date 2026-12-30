@@ -1,0 +1,29 @@
+{
+  "phase": 149,
+  "code": [
+    "6ddf2e7"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_MLX_SYNTHETIC_PNG",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "vitest": 2,
+  "chrome_cases": 2,
+  "shared_sample": {
+    "models": [
+      "GLM-OCR",
+      "PaddleOCR-VL",
+      "HunyuanOCR"
+    ],
+    "verified_source_digests": 3,
+    "verified_candidate_sources": 3,
+    "matching_after_removing_whitespace": 3,
+    "independent_accuracy_estimate": null
+  },
+  "package": "evidence/phase-149/package.json",
+  "installed_batch": {
+    "model": "GLM-OCR",
+    "distinct_jobs": 2,
+    "verified_inventory_labels": 3
+  }
+}

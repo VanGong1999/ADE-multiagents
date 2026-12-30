@@ -1,0 +1,373 @@
+{
+  "scope": "synthetic paired single-page workflow subset, authorized local inference",
+  "before": {
+    "index": 37,
+    "status": "partial",
+    "error": null,
+    "source": "c300f62c49b9ae7d0710bb841591c3090ed6829108ca31cb7aa5a883c4a1bee8",
+    "engines": [
+      [
+        "E01",
+        "failed"
+      ],
+      [
+        "E02",
+        "succeeded"
+      ]
+    ],
+    "observed": {
+      "E01": 0,
+      "E02": 8
+    },
+    "pages": [
+      {
+        "page_index": 0,
+        "required": true,
+        "received": true,
+        "sources": 1,
+        "comparison": "single_lineage"
+      }
+    ],
+    "steps": 9,
+    "comparison": "mismatch",
+    "expected": "mismatch",
+    "correct_number": true,
+    "correct_digits": true,
+    "correct_words": true,
+    "normalized_held": true,
+    "review": "needs_review",
+    "located": false,
+    "waves": [
+      [
+        "E01"
+      ],
+      [
+        "E02"
+      ]
+    ]
+  },
+  "after": [
+    {
+      "index": 38,
+      "status": "succeeded",
+      "error": null,
+      "source": "7b49572270b9c50da39b975e3431460e8e42414dbcded7267f6010ca5df97502",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "match",
+      "expected": "match",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": false,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 47,
+      "status": "succeeded",
+      "error": null,
+      "source": "b04b3f4cb3009fd8e8c45cdffa7782608b5b4ef8fefac7fab1cd68afc4809db1",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "mismatch",
+      "expected": "mismatch",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": true,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 48,
+      "status": "succeeded",
+      "error": null,
+      "source": "a31ef27ce37b06ee8fc32a78fb57343df68480d4c9836fd81a030776931aeccc",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "match",
+      "expected": "match",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": false,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 53,
+      "status": "succeeded",
+      "error": null,
+      "source": "9e03682caaca2283e036d525c9aea1116642dc963b62632fc30e64505c14156f",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "mismatch",
+      "expected": "mismatch",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": true,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 55,
+      "status": "succeeded",
+      "error": null,
+      "source": "4ce6423c07ac90dfee9475395f5182c79bd2335f649d19f88521a4631bbebc9b",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "mismatch",
+      "expected": "mismatch",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": true,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 68,
+      "status": "succeeded",
+      "error": null,
+      "source": "e375dec2388bbd0a3c0b8b81b9396c182e7a22c352f88c580e4f2525ab965c75",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "match",
+      "expected": "match",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": false,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    },
+    {
+      "index": 69,
+      "status": "succeeded",
+      "error": null,
+      "source": "7ab963ed93c0607b6e354abd5ad9b393f4d83a07847a369ae0fbffe42b98c133",
+      "engines": [
+        [
+          "E01",
+          "succeeded"
+        ],
+        [
+          "E02",
+          "succeeded"
+        ]
+      ],
+      "observed": {
+        "E01": 8,
+        "E02": 8
+      },
+      "pages": [
+        {
+          "page_index": 0,
+          "required": true,
+          "received": true,
+          "sources": 2,
+          "comparison": "agree"
+        }
+      ],
+      "steps": 9,
+      "comparison": "mismatch",
+      "expected": "mismatch",
+      "correct_number": true,
+      "correct_digits": true,
+      "correct_words": true,
+      "normalized_held": true,
+      "review": "needs_review",
+      "located": true,
+      "waves": [
+        [
+          "E01"
+        ],
+        [
+          "E02"
+        ]
+      ]
+    }
+  ]
+}

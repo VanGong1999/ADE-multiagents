@@ -1,0 +1,16 @@
+{
+  "phase": 207,
+  "mock": "PASS_API_REVIEW_AND_WORKBOOK",
+  "offline_real": "PASS_MAC_INSTALLED_CONTRACT_REPLAY_AND_CPU_SYNTHETIC_PDF_BROWSER",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"backend": 516, "deselected": 16, "added_integration": 1, "web": 116, "browser": 1},
+  "development_replay": {
+    "documents": 13,
+    "fields": 78,
+    "changed_fields": 1,
+    "service_fee_matches": 1,
+    "automatic_totals_from_fees": 0
+  },
+  "package": "evidence/phase-207/package.json"
+}

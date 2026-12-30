@@ -1,0 +1,90 @@
+{
+  "business_license.jpg": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "business_license",
+    "engines": [
+      "E04"
+    ],
+    "zip_verified": true
+  },
+  "business_license.pdf": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "business_license",
+    "engines": [
+      "PDF_TEXT"
+    ],
+    "zip_verified": true
+  },
+  "certificate.jpg": {
+    "expected": 5,
+    "exact": 5,
+    "grounded": 5,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "certificate",
+    "engines": [
+      "E04"
+    ],
+    "zip_verified": true
+  },
+  "certificate.pdf": {
+    "expected": 5,
+    "exact": 5,
+    "grounded": 5,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "certificate",
+    "engines": [
+      "PDF_TEXT"
+    ],
+    "zip_verified": true
+  },
+  "red_header_notice.jpg": {
+    "expected": 6,
+    "exact": 5,
+    "grounded": 5,
+    "unmatched": [
+      "doc_no"
+    ],
+    "wrong": [
+      "doc_no"
+    ],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "red_header_notice",
+    "engines": [
+      "E04"
+    ],
+    "zip_verified": true
+  },
+  "red_header_notice.pdf": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "template": "red_header_notice",
+    "engines": [
+      "PDF_TEXT"
+    ],
+    "zip_verified": true
+  }
+}

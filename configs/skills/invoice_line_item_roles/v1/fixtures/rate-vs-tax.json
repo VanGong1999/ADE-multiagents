@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "lines": ["税率：13%", "合计税额：1,300.00"],
+  "expect": {"tax_rate": "13%", "tax_amount": "1300.00"},
+  "negative": "tax_rate must not take 1,300.00 and tax_amount must not take 13%"
+}

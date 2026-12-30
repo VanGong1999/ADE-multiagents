@@ -1,0 +1,235 @@
+{
+ "scope": "offline_real",
+ "engine": {
+  "id": "E09",
+  "version": "tesseract 5.5.5"
+ },
+ "host": {
+  "machine": "arm64",
+  "python": "3.12.11",
+  "cpus": 10,
+  "cpu_model": null
+ },
+ "conditions": {
+  "dpi": 200,
+  "languages": "chi_sim+eng",
+  "pages_per_doc": 1,
+  "native_text": "off",
+  "fields": []
+ },
+ "gpu": null,
+ "gpu_reason": "no GPU is used by the offline CPU path; GPU work needs an approved window",
+ "baseline": {
+  "n": 5,
+  "ms": {
+   "p50": 293.3470830321312,
+   "p95": 326.5984334750101,
+   "p99": 332.1564867487177
+  },
+  "p95_ci95_ms": [
+   292.8582414286211,
+   333.54600006714463
+  ],
+  "pages_per_min": 199.47,
+  "resources": {
+   "documents": 5,
+   "wall_seconds": {
+    "p50": 0.2935020000441,
+    "p95": 0.3267461500596255,
+    "p99": 0.33227823006920515,
+    "total": 1.5047855840530246
+   },
+   "cpu_seconds_self": {
+    "p50": 0.022482000000000113,
+    "p95": 0.034667,
+    "p99": 0.037062200000000003
+   },
+   "cpu_seconds_engines": {
+    "p50": 0.26919099999999996,
+    "p95": 0.2869936,
+    "p99": 0.28967552
+   },
+   "rss_high_water_bytes": 199606272,
+   "rss_note": "process high-water mark across the whole run, not per document",
+   "tokens": {
+    "total": null,
+    "reason": "no metered model calls in this condition"
+   },
+   "pages_per_minute": 199.36395136905352,
+   "unobservable": {
+    "gpu_seconds": null,
+    "energy_joules": null,
+    "reasons": {
+     "gpu_seconds": "no GPU is used or metered by offline CPU runs",
+     "energy_joules": "no power meter is readable on this host"
+    }
+   }
+  }
+ },
+ "fast": {
+  "warm": {
+   "n": 5,
+   "ms": {
+    "p50": 661.7258329642937,
+    "p95": 672.6217410294339,
+    "p99": 674.4774810178205
+   },
+   "p95_ci95_ms": [
+    661.5322913741693,
+    674.9414160149172
+   ],
+   "pages_per_min": 90.39
+  },
+  "cold": {
+   "n": 1,
+   "ms": {
+    "p50": 706.7012089537457,
+    "p95": 706.7012089537457,
+    "p99": 706.7012089537457
+   },
+   "values_ms": [
+    706.7
+   ]
+  },
+  "calls_per_page": {
+   "mean": 1.0,
+   "max": 1
+  },
+  "disk_bytes_per_page": 1204992,
+  "stage_run_ms_p50": {
+   "inspect": 56.0,
+   "render": 215.0,
+   "recognize": 299.0,
+   "reconcile": 12.0,
+   "ground": 4.0,
+   "extract": 4.0,
+   "verify": 12.0,
+   "repair": 10.0,
+   "finalize": 11.0
+  },
+  "resources": {
+   "documents": 5,
+   "wall_seconds": {
+    "p50": 0.66285816708114,
+    "p95": 0.6737414672272279,
+    "p99": 0.6755800606543199,
+    "total": 3.3256006682058796
+   },
+   "cpu_seconds_self": {
+    "p50": 0.13963099999999984,
+    "p95": 0.1437192,
+    "p99": 0.14420223999999998
+   },
+   "cpu_seconds_engines": {
+    "p50": 0.5341709999999997,
+    "p95": 0.5400008000000002,
+    "p99": 0.5410185600000003
+   },
+   "rss_high_water_bytes": 241991680,
+   "rss_note": "process high-water mark across the whole run, not per document",
+   "tokens": {
+    "total": null,
+    "reason": "no metered model calls in this condition"
+   },
+   "pages_per_minute": 90.20926741689834,
+   "unobservable": {
+    "gpu_seconds": null,
+    "energy_joules": null,
+    "reasons": {
+     "gpu_seconds": "no GPU is used or metered by offline CPU runs",
+     "energy_joules": "no power meter is readable on this host"
+    }
+   }
+  }
+ },
+ "balanced": {
+  "warm": {
+   "n": 5,
+   "ms": {
+    "p50": 673.1642090016976,
+    "p95": 1166.2073999177665,
+    "p99": 1245.3127799089998
+   },
+   "p95_ci95_ms": [
+    671.7721171909943,
+    1265.0891249068081
+   ],
+   "pages_per_min": 74.35
+  },
+  "cold": {
+   "n": 1,
+   "ms": {
+    "p50": 671.5234169969335,
+    "p95": 671.5234169969335,
+    "p99": 671.5234169969335
+   },
+   "values_ms": [
+    671.5
+   ]
+  },
+  "calls_per_page": {
+   "mean": 1.0,
+   "max": 1
+  },
+  "disk_bytes_per_page": 1204992,
+  "stage_run_ms_p50": {
+   "inspect": 58.0,
+   "render": 216.0,
+   "recognize": 304.0,
+   "reconcile": 12.0,
+   "ground": 5.0,
+   "extract": 4.0,
+   "verify": 12.0,
+   "repair": 11.0,
+   "finalize": 11.0
+  },
+  "resources": {
+   "documents": 5,
+   "wall_seconds": {
+    "p50": 0.6742575829848647,
+    "p95": 1.1678004584508015,
+    "p99": 1.2469267917471005,
+    "total": 4.042107957997359
+   },
+   "cpu_seconds_self": {
+    "p50": 0.1520929999999998,
+    "p95": 0.18946680000000002,
+    "p99": 0.19375976000000003
+   },
+   "cpu_seconds_engines": {
+    "p50": 0.5350990000000007,
+    "p95": 0.5978410000000001,
+    "p99": 0.6097426000000001
+   },
+   "rss_high_water_bytes": 246611968,
+   "rss_note": "process high-water mark across the whole run, not per document",
+   "tokens": {
+    "total": null,
+    "reason": "no metered model calls in this condition"
+   },
+   "pages_per_minute": 74.21870051898203,
+   "unobservable": {
+    "gpu_seconds": null,
+    "energy_joules": null,
+    "reasons": {
+     "gpu_seconds": "no GPU is used or metered by offline CPU runs",
+     "energy_joules": "no power meter is readable on this host"
+    }
+   }
+  }
+ },
+ "targets": {
+  "balanced_p95_over_baseline": {
+   "ratio": 3.571,
+   "target": "<= 2.0",
+   "met": false
+  },
+  "fast_orchestration_overhead": {
+   "ratio": 1.059,
+   "absolute_ms": 346.0,
+   "target": "<= 0.15",
+   "met": false
+  },
+  "slo": "NOT_CLAIMED: needs production hardware and business approval"
+ }
+}

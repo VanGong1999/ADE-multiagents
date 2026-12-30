@@ -1,0 +1,30 @@
+{
+  "phase": 141,
+  "code": [
+    "a727e87"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_TESSERACT_BRIDGE_AND_PP_OCR",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 87,
+  "chrome_targeted": 7,
+  "pytest_targeted": 23,
+  "postgres_skipped": 3,
+  "additional_unit_tests": 65,
+  "package": "evidence/phase-141/package.json",
+  "custom_service": {
+    "simulated_requests": 8,
+    "installed_real_calls": 2,
+    "installed_real_files": [
+      "pdf",
+      "png"
+    ],
+    "pages_with_both_readings": 2,
+    "verified_independent_pages": 0,
+    "glm_weights": "NOT_RUN",
+    "hunyuan_weights": "NOT_RUN",
+    "paddleocr_vl_weights": "NOT_RUN"
+  },
+  "supply_chain": "GHSA-rr9w-vmjp-9cg9"
+}

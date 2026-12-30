@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>OmniOCR · 中文表单逐框核对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#152e45;font:15px/1.55 system-ui}
+header{display:flex;align-items:center;gap:20px;padding:16px 3%;background:#112d41;color:white}
+header b{color:#89eed7}main{margin:20px auto;width:94%;display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1500px}
+section{padding:16px;background:white;border:1px solid #dce4eb;border-radius:12px;min-width:0}
+h1{font-size:19px;margin:0 auto 0 0}strong{font-size:17px}p{margin:6px 0;color:#455f75}
+button,select{font:inherit;border:1px solid #bbcbd9;border-radius:7px;background:white;padding:6px 12px;color:#173955}
+button{cursor:pointer}button:hover,button:focus-visible{border-color:#077269;background:#edfdf8}button:disabled{opacity:.5;cursor:default}
+#paper{height:calc(100vh - 208px);overflow:auto;margin-top:10px;background:#e9eef4}
+#frame{position:relative}img{display:block;width:100%}#marker{position:absolute;outline:3px solid #e56818;background:#ffbe3229;pointer-events:none}
+nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#rows{overflow-y:auto;max-height:calc(100vh - 300px);padding:4px}
+article{margin:10px 0}article button{width:100%;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px}
+article button[aria-pressed=true]{outline:2px solid #007f77;background:#edfdf8}
+small{color:#546c7f}#summary{font-variant-numeric:tabular-nums;color:#006860;margin:12px 0}
+.readBox{position:absolute;pointer-events:none;outline:2px dashed #0062b5}
+.readBox.second{outline:2px dotted #7b159d;outline-offset:3px}
+#layers{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;margin-top:10px}
+#layers b{color:#a34000}#layers label{color:#005ba8}#layers label+label{color:#73118d}
+</style>
+<header><b>OmniOCR</b><h1>中文表单逐框核对 · XFUND</h1>
+<label>表单 <select id="doc"></select></label></header>
+<main>
+<section><nav><strong>原图定位</strong><button id="fit">适应宽度</button><button id="zoom">放大核对</button><small id="location"></small></nav>
+<div id="layers"><b>橙色实线 · 标注</b><label><input id="showA" type="checkbox" checked>A 蓝色虚线</label><label id="layerB"><input id="showB" type="checkbox" checked>B 紫色点线</label></div>
+<div id="paper"><div id="frame"><img id="photo" alt="当前表单"><div hidden id="marker"></div></div></div></section>
+<section>
+<nav><strong>逐项对照</strong><select aria-label="筛选读数" id="filter">
+<option value="errors">有差异</option><option value="missing">未匹配</option><option value="changed">两次结果不同</option>
+<option value="gain">B 新增匹配</option><option value="loss">B 失去匹配</option>
+<option value="offset">文字正确但框偏离</option><option value="low">定位不足或缺框</option>
+<option value="extra">未归框读数</option><option value="all">全部标注</option></select></nav>
+<p id="summary" role="status"></p>
+<p>点击读数核对原图。IoU 是识别框和标注框交集占并集的比例，取归入该区域的最佳单框。低于 50% 时请检查跨栏、拆行或漏读。</p>
+<small id="legend"></small>
+<div id="rows"></div>
+</section>
+</main>
+<script>
+"use strict";
+const pages=__PAGES__;
+const el=id=>document.getElementById(id);
+const dual=pages[0].runs.length===2;
+for (const [i,p] of pages.entries()) el("doc").add(new Option(p.name,i));
+if(!dual) for(const opt of el("filter").options) if(["gain","loss","changed"].includes(opt.value))opt.disabled=true;
+el("legend").textContent=dual?"A 为第一份结果，B 为对照结果。":"A 为本次解析结果。";
+el("layerB").hidden=!dual;
+let current;
+function focusBox(row){
+  current=row;
+  const box=row?.box, image=el("photo"), marker=el("marker");
+  marker.hidden=true;
+  el("frame").querySelectorAll(".readBox").forEach(node=>node.remove());
+  el("location").textContent=row&&!box?"无位置证据":"";
+  if(!box || !image.complete || !image.naturalWidth)return;
+  const [x,y,r,b]=box, sx=image.clientWidth/image.naturalWidth, sy=image.clientHeight/image.naturalHeight;
+  Object.assign(marker.style,{left:x*sx+"px",top:y*sy+"px",width:(r-x)*sx+"px",height:(b-y)*sy+"px"});
+  marker.hidden=row.kind==="extra";
+  for(const [i,reading] of [row,row.other].entries()){
+    if(!reading || !el(i?"showB":"showA").checked)continue;
+    for(const [l,t,right,bottom] of reading.read_boxes||[]){
+      const rect=document.createElement("div");
+      rect.className=i?"readBox second":"readBox";
+      Object.assign(rect.style,{left:l*sx+"px",top:t*sy+"px",width:(right-l)*sx+"px",height:(bottom-t)*sy+"px"});
+      el("frame").append(rect);
+    }
+  }
+  const paper=el("paper");
+  paper.scrollTo((x+r)*sx/2-paper.clientWidth/2,(y+b)*sy/2-paper.clientHeight/2);
+}
+function draw(){
+  const page=pages[Number(el("doc").value)],filter=el("filter").value;
+  const groups=page.runs.map(run=>run.filter(r=>r.kind!=="extra"));
+  const exact=r=>r.ref===r.hyp;
+  const rows=el("rows");
+  rows.replaceChildren();
+  const list=filter==="extra"?page.runs.flatMap((run,i)=>run.filter(r=>r.kind==="extra").map(r=>[r,i])):
+    groups[0].map((a,i)=>[a,groups[1]?.[i]]).filter(([a,b])=>{
+      if(filter==="all")return true;
+      if(filter==="offset")return [a,b].some(r=>r&&exact(r)&&r.iou<0.5);
+      if(filter==="low")return [a,b].some(r=>r&&r.iou<0.5);
+      if(filter==="missing")return !a.hyp||(b&&!b.hyp);
+      if(filter==="changed")return b&&a.hyp!==b.hyp;
+      if(filter==="gain")return b&&!exact(a)&&exact(b);
+      if(filter==="loss")return b&&exact(a)&&!exact(b);
+      return !exact(a)||(b&&!exact(b));
+    });
+  const value=r=>(r.hyp||(r.spans?"未匹配（相交读数含原文）":"未匹配"))+
+    (r.read_boxes.length?"　· "+r.read_boxes.length+" 框，IoU "+(Math.floor(r.iou*1000)/10)+"%":"　· 无归属框");
+  el("summary").textContent=groups.map((g,i)=>(i?"B":"A")+" 完全匹配 "+g.filter(exact).length+"/"+g.length+"，定位达标 "+g.filter(r=>r.iou>=0.5).length).join("　")+"　当前 "+list.length+" 项";
+  for(const [a,b] of list){
+    const card=document.createElement("article"),button=document.createElement("button");
+    button.textContent=a.kind==="extra"?(b?"B":"A")+" 未归框　"+a.hyp:
+      "标注　"+a.ref+"\nA　　 "+value(a)+(b?"\nB　　 "+value(b):"");
+    button.onclick=()=>{
+      rows.querySelector('[aria-pressed="true"]')?.setAttribute("aria-pressed","false");
+      button.setAttribute("aria-pressed","true");focusBox(a.kind==="extra"
+        ?{kind:"extra",box:a.box,...(b?{other:{read_boxes:a.box?[a.box]:[]}}:{read_boxes:a.box?[a.box]:[]})}
+        :{...a,other:b});
+    };
+    card.append(button);rows.append(card);
+  }
+  rows.scrollTop=0;
+  if(list.length)rows.querySelector("button").click();
+  else{rows.textContent="此页没有符合条件的读数。";focusBox(null)}
+}
+function change(){el("photo").src="data:image/jpeg;base64,"+pages[Number(el("doc").value)].image;draw()}
+el("photo").onload=()=>focusBox(current);
+el("fit").onclick=()=>{el("frame").style.width="100%";focusBox(current)};
+el("zoom").onclick=()=>{el("frame").style.width="250%";focusBox(current)};
+el("doc").onchange=change;el("filter").onchange=draw;
+el("showA").onchange=el("showB").onchange=()=>focusBox(current);
+window.onresize=()=>focusBox(current);change();
+</script>
+</html>

@@ -1,0 +1,16 @@
+{
+  "phase": 138,
+  "code": ["a3b71d3"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 83,
+  "chrome_targeted": 4,
+  "pytest_targeted": 13,
+  "postgres_skipped": 2,
+  "post_preview_claim_http": 200,
+  "stale_download_http": 409,
+  "package": "evidence/phase-138/package.json",
+  "downloads": "evidence/phase-138/downloads.json"
+}

@@ -1,0 +1,163 @@
+{
+  "platform": "macOS arm64",
+  "input": "synthetic",
+  "scope": "inspect worker only",
+  "cases": {
+    "large": {
+      "186": [
+        {
+          "ms": 430.9,
+          "rss_mib": 100.83,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 433.0,
+          "rss_mib": 101.23,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 429.7,
+          "rss_mib": 101.52,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 428.8,
+          "rss_mib": 101.28,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 429.8,
+          "rss_mib": 101.19,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 452.1,
+          "rss_mib": 101.81,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        }
+      ],
+      "187": [
+        {
+          "ms": 300.9,
+          "rss_mib": 39.97,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 304.6,
+          "rss_mib": 38.06,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 298.7,
+          "rss_mib": 37.83,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 297.7,
+          "rss_mib": 37.91,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 300.4,
+          "rss_mib": 38.8,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        },
+        {
+          "ms": 303.8,
+          "rss_mib": 38.47,
+          "sha256": "09a94245fc3a26abfdc43edbe8fa70299e0e18b07755056e7fafc942eafd80df",
+          "result": "OK"
+        }
+      ]
+    },
+    "long": {
+      "186": [
+        {
+          "ms": 332.0,
+          "rss_mib": 78.58,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        },
+        {
+          "ms": 326.3,
+          "rss_mib": 78.66,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        },
+        {
+          "ms": 324.5,
+          "rss_mib": 78.45,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        },
+        {
+          "ms": 326.4,
+          "rss_mib": 78.5,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        },
+        {
+          "ms": 326.3,
+          "rss_mib": 78.03,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        },
+        {
+          "ms": 501.5,
+          "rss_mib": 85.75,
+          "sha256": "2dffd99e3d7e3789cb7d2e7e402f4718945e7c9978d4015a288235888094c0ed",
+          "result": "OK"
+        }
+      ],
+      "187": [
+        {
+          "ms": 61.3,
+          "rss_mib": 33.86,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        },
+        {
+          "ms": 58.9,
+          "rss_mib": 33.12,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        },
+        {
+          "ms": 58.4,
+          "rss_mib": 33.17,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        },
+        {
+          "ms": 61.2,
+          "rss_mib": 34.62,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        },
+        {
+          "ms": 58.6,
+          "rss_mib": 34.03,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        },
+        {
+          "ms": 58.9,
+          "rss_mib": 34.66,
+          "sha256": "6feefea19855065bba5c399e41e58d8b56499572cd113cc3c5d52457dc128c27",
+          "result": "TOO_MANY_PAGES"
+        }
+      ]
+    }
+  }
+}

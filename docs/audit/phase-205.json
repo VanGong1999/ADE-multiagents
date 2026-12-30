@@ -1,0 +1,24 @@
+{
+  "phase": 205,
+  "mock": "PASS_BROWSER_EXPORT_AND_API",
+  "offline_real": "PASS_MAC_ZIP_CPU_E04_E09_SYNTHETIC_MIXED_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {
+    "web": 116,
+    "browser_export": 1,
+    "backend_initial": {"passed": 95, "failed": 1, "deselected": 3},
+    "export_suite_after_assertion_fix": {"passed": 16, "failed": 0}
+  },
+  "installed": {
+    "queue": 3,
+    "rejected_locally": 1,
+    "upload_requests": 2,
+    "successful_after_restart": 2,
+    "excel_data_rows": 2,
+    "ocr_conflict_rows": 32,
+    "source_anchors": 16,
+    "engines": ["E04", "E09"]
+  },
+  "package": "evidence/phase-205/package.json"
+}

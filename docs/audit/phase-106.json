@@ -1,0 +1,87 @@
+{
+  "phase": 106,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python var/phase106/probe.py",
+      "exit_code": 1,
+      "failed": 5,
+      "scope": "original first pass assertions, synthetic documents"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/integration/test_{amount_digit_alert,invoice_label,contract_line}.py -k native",
+      "exit_code": 0,
+      "passed": 5,
+      "scope": "real Tesseract 5.5.5 macOS arm64 with reference fonts"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/integration/test_{contract_line,invoice_label,amount_digit_alert}.py -k legacy-fault",
+      "exit_code": 0,
+      "passed": 5,
+      "scope": "mock initial TSV fault followed by real local crop recognition"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/integration/test_local_reread.py -k low_memory",
+      "exit_code": 1,
+      "failed": 1,
+      "skipped": 1,
+      "scope": "before service admission fix"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider -m \"not pg\" tests/integration/test_local_reread.py tests/unit/test_mineru_memory.py",
+      "exit_code": 1,
+      "passed": 3,
+      "failed": 1,
+      "scope": "local MinerU unavailable memory after test patch removed"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider -m \"not pg\" tests/integration/test_local_reread.py tests/unit/test_mineru_memory.py",
+      "exit_code": 0,
+      "passed": 4,
+      "failed": 0,
+      "scope": "real local model after memory recovered"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 2,
+      "scope": "test header typing"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "passed": 67
+    },
+    {
+      "command": "bash var/phase106/check.sh",
+      "exit_code": 0,
+      "passed": 6,
+      "scope": "upload-check.spec.ts desktop Chrome"
+    },
+    {
+      "command": "bash var/phase106/buildverify.sh",
+      "exit_code": 0,
+      "report": "evidence/phase-106/package.json",
+      "http": 200,
+      "active_jobs": 0
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/unit/test_compare_pdf_text.py",
+      "exit_code": 0,
+      "passed": 3
+    },
+    {
+      "command": "python var/phase106/reference.py",
+      "exit_code": 0,
+      "scope": "private local PDFium text only",
+      "pages": 36,
+      "eligible_pages": 35
+    }
+  ]
+}

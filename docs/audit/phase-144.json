@@ -1,0 +1,25 @@
+{
+  "phase": 144,
+  "code": [
+    "a8e99d0"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest_targeted": 195,
+  "engine": "E04",
+  "development_replay_documents": 11,
+  "uploaded_contracts": 2,
+  "uploaded_pages": 14,
+  "amount_candidates": 2,
+  "verified_source_spans": 6,
+  "normalized_held": 2,
+  "workbook_continuations": 2,
+  "package": "evidence/phase-144/package.json",
+  "ci": {
+    "run": 51294190226,
+    "supply_chain": "FAIL",
+    "advisory": "GHSA-rr9w-vmjp-9cg9"
+  }
+}

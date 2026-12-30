@@ -1,0 +1,11 @@
+{
+  "phase": 180,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_MACOS_OFFLINE_RESTORE",
+  "authorized_live": "NOT_RUN",
+  "package": "evidence/phase-180/package.json",
+  "tests": {"launcher_and_assets": 2, "chrome_launches": 2, "restored_asset_identical": true, "credential_unchanged": true},
+  "synthetic_batch": {"engine": "E04", "files": 3, "pages": 5, "located_id_lines": 5, "located_amount_lines": 5},
+  "independent_contract_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

@@ -1,0 +1,1205 @@
+{
+  "scope": "synthetic paired full page controls, live E01 + E02, offline E09",
+  "rows": [
+    {
+      "index": 36,
+      "group": "sans24",
+      "expected": "match",
+      "source": "6ec7aedc8802f335e0900d1433eed17286197ec5c533927cd714fb01ba2f95a5",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "e455ee9576dfb8639993d07cd0b7db4ff68ce3773c3e447129537cfe3985728a"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "5c04a4cdc464342ba0a93eecd19ee8a2e999c37df19ee12d70d99936ed468f29"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "eb01d7f688306e3b427c6afe2427012de51988ea767e86db44c078244e4c63d8"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 37,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "c300f62c49b9ae7d0710bb841591c3090ed6829108ca31cb7aa5a883c4a1bee8",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "183fd9352d62da7ba2a3fa3ea804482fe2638281dc6e1f4aa8aa8e90a10917a6"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "92b9df93085752ce92fd5e102e91225dbe0a1e992c88e1e2685e7a13e2e052c5"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "e274c4808e1fb2a418f44b506326873e397309f19cf7b2ca9a8c53d56297e203"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 38,
+      "group": "sans24",
+      "expected": "match",
+      "source": "7b49572270b9c50da39b975e3431460e8e42414dbcded7267f6010ca5df97502",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "0d892d2cead07f0042fb04d8d25e7d693d847c7572a4a3af4ca12d5705ec26e7"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "e858d71eaadcbf7d68102324c2bed6b3a3ef2d61a4965e961e8267bd38e9b688"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "429ee5b99804548680d75d45ffb333f6ea2a92a4fff6ce9edb160e5648ae8f4f"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 39,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "40d3e14572cb736b3168eab1b050eeb24d4ddfe12ea1e3391ab674e0751be5eb",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "bb425fadbc6f412ab06839ff9c57dbbb605b8a6072beafc0d035febde9ee0925"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "bd5a70fefee92ce3831eab7633c573bcc5a31586faeb2d441a3bea40f2d03c0a"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "daacd1188951885fa1927fd43f2d16be9af07af1aa394ffdc7f6be82b76e92d2"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 40,
+      "group": "sans24",
+      "expected": "match",
+      "source": "600fbae18f0d6030a4cf3c7a9ffad42456ab51662af358297550866792bbfaf9",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "87365631f85be2b8e27eadedf702b631fdfbcbba8458e05bcc76b8b84c5e1277"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "44c1bb28b2fccfead5f23a6fbf11fa5b1850829f5b558622977c015b5d474709"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "dc08f174bc20cfd855e17140cd6a6c6215e61cbcf208875eab9c410d0a591efc"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 41,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "3f1bb174f84a3c728851de70b6df482f593ba43ed1f4f89c350142eb943f74b0",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "8ba9286fac98c9171fe8034a6c5eb317730ead78da246d53710a42a6fae34596"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "6b3d7cdff10e3130f427657e710fc739a89889bbc8d93af50c59912ad96a91cb"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "ff7c3e60062f310570aaa01a0d01fabdc91a30e2c553c3a5e8c632947e97aeda"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 42,
+      "group": "sans24",
+      "expected": "match",
+      "source": "b167dba39f52aa320243fe0ab907c9fef1301b70adb937ba45f5556a49c90f6a",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "3257e19562d52757f00c4a4a722c65bc11520bed5e3c597a19286aed53c87efa"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "659943276d1b9fbf05e4fb00f306d0d91ff4070d6a4c155423fcce1feeaa9ddd"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "4ec69348c5d552a15f5511ffbe50876b8a8a522b3eabce9a1841926af247eef2"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 43,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "9df9af7f652b7eac2c692548b9dd0ed908964238ccaf1a38905e9dec8a00c8ab",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "736b025c8b1d60defcb1ee701c08782e1ed00b180d576658b5aca0d08a4f7934"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "fe91d8b8043c865fdcfcdff5998c98ba652cf756a20b6c5402c8fa7d25438346"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "0434be23e254114dc83073928364b5436db8f5244483d55a30a90c6c4970c522"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 44,
+      "group": "sans24",
+      "expected": "match",
+      "source": "0f6df1db61abf55704efd10ef059ac20493dd84b613e4ac95395d50682de19a3",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "d3d3840662acc0eb15aef7cc0077b7eb1b9dbb6bea13ded8f9c01a5ddd7ea971"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "16c6699c0867e6e772e479b1662650663af473f515976c1136d62a5429243da3"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "5113f281576611059af5cfb8bf926c00efad9825022f6e51cb38030bca81dde4"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 45,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "644d11d8682b1c30d14772dba925d74d98ad40f1bafc020eb9e649af1589dfcd",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "9ba051ccc2a98bef3ef5f5bc007558ed8c2aebb91841dccc9acda3f92f1ee69e"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "dfbbaf710376428cca655da3998eb67238fa3de841040bae80eccdf75368e201"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "630f159556dc69b5b9bf6b1603e209af6d7aa2df289278e3c9462a0448429eb1"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 46,
+      "group": "sans24",
+      "expected": "match",
+      "source": "810b5543d775556306a831857a1ef0233b74d7c8cda6f26b717e92e36705a615",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "b7a3acdadeaee36dc92b0a8af8acc6cf2fff5f218dba0701ac95e7050c83d06f"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "25ba08c3eeb8f517687d2af45aa51b2ff7e46fc069e6ea97d63a7e0df94ec2d8"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "68417a4fca2ee67cf9575674e81e76ff8593065635f43f9c25c9f2e4a89a9942"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 47,
+      "group": "sans24",
+      "expected": "mismatch",
+      "source": "b04b3f4cb3009fd8e8c45cdffa7782608b5b4ef8fefac7fab1cd68afc4809db1",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "e2447ea1ab6360d6d86c370a63176d65f44f3bed95aa1b7ac77fc1aed98886d0"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "ade46d22771e9c31d7c6c95919f4021b73c52af38f303681887a7d65448dce14"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "0641be2cbea41d9b145fb2ae956241a3fa130eeebc0372c9cd2c418c241b2b63"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 48,
+      "group": "serif36",
+      "expected": "match",
+      "source": "a31ef27ce37b06ee8fc32a78fb57343df68480d4c9836fd81a030776931aeccc",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "2f371fe007d62120f274795df277586631a43f717e3f77a335922d80cf066c04"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "2fa2d08a18c7750d16ba5924c34eb82b901e0c3c78e9791323167f6985f017f4"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "0916c1714866a2c77c0bc339ba251f1b10b063702a99b34adc356aceb6ea6586"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 49,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "0034d03f3d85bf35a71bee5126bc44e92e483682fecc9c871f6acd112bd95a8f",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "2bec21450bbb7c20d44d8755124170821dffde274d8b5396ee23c0d0a00763d1"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "f557d42acbc19675273f93ed4f3667be27049d7b548c1c4388e674f54c01c51b"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "0b0367220526a3b7d192c36b1c0c2926ab4469b20525a1a7289b0df2134dffed"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 50,
+      "group": "serif36",
+      "expected": "match",
+      "source": "5cc76caa61d7cf5ff1471e5f313b9b3dbe6b9068ac85fe6ca2af2691cb94cb75",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "a63268f7edcda047bb101a1d023dae2c7b0f134a0ecbd9b3edf53ecadfeef85d"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "613507acaba65ab02315b30c42ee002b79784380e509eb9efe7d7a2a7724d892"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "missing",
+        "words": "wrong",
+        "located_lines": 9,
+        "response": "5075a6e29678a828021d4366d36dfc36ba47d67d177975f345fae75d6d230265"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 51,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "4f071f36b7db7263b58e2efa0c7db839b263447caaeda73c63a464bdb4af6f39",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "59654791970a3c0eee1ea08522972825dc5cc97ec2ab9ece796989609b8ee8cd"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "cf44bd79bf165a84cb777673e0e7954967ebc6d0e219973729301373b8ded75a"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "missing",
+        "words": "wrong",
+        "located_lines": 9,
+        "response": "900fa38b9ad14c7462ebf3c50189b6ba196e66add0f7e569ef9fd82e5d9151ac"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 52,
+      "group": "serif36",
+      "expected": "match",
+      "source": "5fbdccc97e35f8797a44b60b30ae62fbfe9effd6f28e29c8ff0c604828775634",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "8a09d93e8ad283aa4b4c6075988c095d44efe2454c321832fe5ef630fbd8ef8a"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "5491f65b0d781aecb81d5301daa8cb9d060f1d860f0d17655045eee561a0cef1"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "missing",
+        "words": "wrong",
+        "located_lines": 9,
+        "response": "ae97e872b09ebeab00ab92bd71fa519cd3a4afa3d7af4a58afb59428efe4eedd"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 53,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "9e03682caaca2283e036d525c9aea1116642dc963b62632fc30e64505c14156f",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "6112026356beb53f10bfdebc80c7ab554af02d11cfbe79e8e5d2bebc510fc531"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "4032bfc3b124501cc1adbde1ea48aae49a634b8e08633edbfad6e57935922022"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "missing",
+        "words": "wrong",
+        "located_lines": 9,
+        "response": "69c9a6e7009c99441852ced2a0fbfb918a6cad6412cddffbd599632f11bb1d90"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 54,
+      "group": "serif36",
+      "expected": "match",
+      "source": "1f94c3973c35ef649c34e27ee2bcfb3685d911af0819adf4cf838521b0b585f0",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "18406bccef72465d3f21d84271710726892c2ac55e7f11ee8053fbbe552b6885"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "cb5371d57707f4776176ac83365df33e3fff313861d3f90a59283e7bb3c0f763"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "951d32041bf3a8c14fdd2c88db3ba1b6149a558c98c8320595456f93beb0146b"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 55,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "4ce6423c07ac90dfee9475395f5182c79bd2335f649d19f88521a4631bbebc9b",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "06c154ccec8482708e4db16b9e0f6f459a278e789f72d03616b6cf14d389cd20"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "fee55d5a01656dfd88b5e32bb6762eea7a733d2d1e1c14f41597f80c00de4b33"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "5046744102b789bbb248c701a440034be4072627a80c4e4fcc64b71249835868"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 56,
+      "group": "serif36",
+      "expected": "match",
+      "source": "0654aa81fb2741061f5c937403597fe3f6a38a2423b78ca440528934aba02d8d",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "2a6c5b9fca02f551c02310eaab7130977cdada6bb9bdd1c3601684958a7c446c"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "809c31140f0b70db8d04f421f59d3bc63debbaf41407d53a735c1eb507a5c477"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "a82f06b6863cbbd38b1866e4a6ad1c17b401d12391473cc101985725ad28cc12"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 57,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "a3fb34a570712f222f71ae80dd62f190241572e24eac0c82c35f6317de9f47c8",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "b083195670d345959eea820fafcbd9bc40bd84b9bcc75abbfcf59dfe72da796c"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "cbba1427d09d8fc054c52510dc39d9b91b144a8194af2ba3254765ca1e3b49e3"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "213b9e6db730f8b04527550e82b0085a90f0b748b340f417e58269d69a69c1cb"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 58,
+      "group": "serif36",
+      "expected": "match",
+      "source": "3e0b067e1fed89f890d178103b46a73ce1968c60803ed567ada376c6529fcad7",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "6a4e2f04295c4df136fd5541805fcf924ab72d641a9bcde9dbbf22922f6dc3b4"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "192dc59b361a59d32b57980590b09eaf52e119d9811a795c3275b91f5ee62c55"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "158099956b6c790ee9098dbac0f3410a2877df746f9cb8cc2b9d3eb9bc454ba9"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 59,
+      "group": "serif36",
+      "expected": "mismatch",
+      "source": "f55f9457c8b47268a960762d4079eff0fc8f5a1b0aedda8ee5f6f493512f12ce",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "79b2e236601940b70a39ece85b23d93958818f39bf958d888a66102a28d5e2cc"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "a505b57e9ffba06035619632e95cf551013beac23e23dc8a3467cff076a9adb9"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "0a5e2cf6a2b79e3eb345f4cfc82bf094ea69ee17087c22d21c0dab9aae8151e0"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 60,
+      "group": "sans44",
+      "expected": "match",
+      "source": "cf188aa644bff8f1496f4859f9ad1cf421347819dc04e15d38a766670881e268",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "5fd69e71455780cea16ad7b0146581bd862dc67c08805cd00bf0eaf1c48ffbf1"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "0f5bb7abb59c83eca4df5f1bb019189c56017b225374b9b6abb0fe0421cffb94"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "f8146b4180a1518fe94eddb616736114e740ba47c180b0d0242089f3d6247004"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 61,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "ed020501d8d02064bde4ca0560732cf68b5c0f657cdad7ebdd286f88cfca00e4",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "dd91736dfaf3d07f0228039a6c45bdc921ae3660650e36d764b2637860bffc1b"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "496ce5101fc35c9c36c362302a484c417d9e94556fddda7e6e4763380aa87278"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "50ac9a9ee64825947ef4a2841266f9c5edb6ddd2cedc5c9dc4dda60e0a34fddb"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 62,
+      "group": "sans44",
+      "expected": "match",
+      "source": "2efde18cc284eea22032e0f201769c182d7f4076ae6cff3128774bb03c485e14",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "6a320f55506ee8b8737e2f0543c399c03921573c3c22399002877e374a4694a7"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "ae174306384986e0f08b858ca66f078985879633141c7f8934ce1835f8d998a1"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "4a2863bb21593a8f25037997e8d3c3e96d82563bd528e90a250f041e26772561"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 63,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "99b9754984769218126f6395de8b2c79f95ed0eb5cb5094da91409eb6cf3d2f3",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "410428919f3139a37cfbd678e5b5853744481c094b60ea105787c2ec52bb8666"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "51cac8aaf7a080888018c4bbef44860dbfcecd4f4a0fa6b882367b04984ba610"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "1376727495d201cd3a6bfd3725a571819a20601f365f2c113ae465df2c88495f"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 64,
+      "group": "sans44",
+      "expected": "match",
+      "source": "88860ef998bb19e58ccc9d5fc3db1eaea3563fc631a79772f3be97e3c961f220",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "9691aa9e2a3da068b0fea39e6f2db9aff92f2dc40bee7700f6e723794ecf46fb"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "1125631ce252e94e5c1b59a0e65439b765e944613a0f9a76c8386b767f5af1bb"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "b4d44cec044e5eec3253c4f36bf0b9a9ef07e64fa76a078cbad8e98efac1be83"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 65,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "a21bbd45be22e6c4b5665f04a7a69afd05e0c7377b04f314512022105df785f3",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "0ebe84b4bb3d5bd5d7e7aafe8e4d5dc4dc103dea35aa6d6be4462c9086b82120"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "558a6eca69e120342f656ba5a5b34da1ca0db22f7014f2c002b5ee1a402abd17"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "18941e5589bee0ac6781994201d4543ef7143236a75188c81e1dcdd3d339547e"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 66,
+      "group": "sans44",
+      "expected": "match",
+      "source": "af4674e55abaeb7d860d55a2c292200bb19e8d814348cabbff7967ca65510102",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "68b3394910edd9f7350b5e68f9cc4bfc0fe2ea3a44a4c9f95008512135cb6d6b"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "73359f56677f04f57a6758bfcbe36d815498c296ecd9d417738f6eb7200fa310"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "cb6e091d92380fc67f5288f55a5c89e952b4b55727a8215a59743d42c473c099"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 67,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "4ba7d80109f5a9657060ccd87e6690bd78953f87602963d3139b105711586c3a",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "111069a6ce7c6eac2c7a07c0dc126bc20740fec0dacbb690b1f1ff2110314707"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "81d6c8acfd5880fd17d06dae664019ff1cf7f9ff9fc621f431e4f6fb390e297c"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "4213a3cdbad158932896769c8b8b6c2fbd9063de82baddc70f88819850e5aad3"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 68,
+      "group": "sans44",
+      "expected": "match",
+      "source": "e375dec2388bbd0a3c0b8b81b9396c182e7a22c352f88c580e4f2525ab965c75",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "28f7f79ee4df3ce6ee09e8914941aca59b81d774c672b8b32714a54fa5d8362c"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "181879a922c562ab838cd2689659ba53e2b920dc70c68ffb8ba6db270e45883c"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "4bf9468de27a180a5c96b614948050c14c19957fd2c65c35a18088a31c3b68c3"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 69,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "7ab963ed93c0607b6e354abd5ad9b393f4d83a07847a369ae0fbffe42b98c133",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "ac89e9573a7747ff524359419d8e8cda24abab2dba8b2aefffa3c90d32250030"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "6168f61c6bbebdd10097c5cda249f3d751b8fa9e8fd2801b1ae824b3a12c943d"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "6dc5c0dbe5d656ab77449d6eb97aedba8e513e71cba348bc04842da15239669f"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 70,
+      "group": "sans44",
+      "expected": "match",
+      "source": "d976aab5468d7906a0c98662ea8167a26295c63ab28d3cb8e72aa371dccc960f",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "c7f9314e75feb364d41d120e50bc654447b94e284dea5ca05a1081c2a5666e8b"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "3394316e938c325ebe19aace97c7b5eb0e5556752a60d14cbe4250eb3d07f810"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "1fc8fb54132e7dddc26ce86d635cc55f0238efd70dd27dd067064d6ef927365f"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    },
+    {
+      "index": 71,
+      "group": "sans44",
+      "expected": "mismatch",
+      "source": "48ad2eb3c13b04c2a31744518dedfba9761433acd928223b684402994b79493c",
+      "E01": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 8,
+        "response": "676ada1e7d16fcdb738514d9fd7ae47bf9385d965041b590cd6f9876ab90b3e8"
+      },
+      "E02": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact",
+        "located_lines": 0,
+        "response": "49bd3910fcf62632b4851a24e50a82bd4078382c3ee76d794a5cb544d31e29c2"
+      },
+      "E09": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "wrong",
+        "located_lines": 8,
+        "response": "aa9f2da4494490eac331a3e0377fd1a790d2bd5755060d0812f67c2bc2c8ac8d"
+      },
+      "dual": {
+        "contract_no": "exact",
+        "amount": "exact",
+        "words": "exact"
+      }
+    }
+  ],
+  "counts": {
+    "E01": {
+      "contract_no": {
+        "exact": 36
+      },
+      "amount": {
+        "exact": 36
+      },
+      "words": {
+        "exact": 36
+      }
+    },
+    "E02": {
+      "contract_no": {
+        "exact": 36
+      },
+      "amount": {
+        "exact": 36
+      },
+      "words": {
+        "exact": 36
+      }
+    },
+    "E09": {
+      "contract_no": {
+        "exact": 36
+      },
+      "amount": {
+        "exact": 32,
+        "missing": 4
+      },
+      "words": {
+        "wrong": 34,
+        "exact": 2
+      }
+    },
+    "dual": {
+      "contract_no": {
+        "exact": 36
+      },
+      "amount": {
+        "exact": 36
+      },
+      "words": {
+        "exact": 36
+      }
+    }
+  }
+}

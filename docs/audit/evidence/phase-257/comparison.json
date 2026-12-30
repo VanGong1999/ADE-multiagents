@@ -1,0 +1,46 @@
+{
+  "text": {
+    "equal": true,
+    "before_ms": [
+      8.004,
+      7.791
+    ],
+    "after_ms": [
+      6.124,
+      5.691
+    ]
+  },
+  "noise": {
+    "equal": true,
+    "before_ms": [
+      22.902,
+      23.117
+    ],
+    "after_ms": [
+      9.024,
+      8.739
+    ]
+  },
+  "scan": {
+    "equal": true,
+    "before_ms": [
+      19.003,
+      19.044
+    ],
+    "after_ms": [
+      4.435,
+      4.603
+    ]
+  },
+  "blank": {
+    "equal": true,
+    "before_ms": [
+      3.527,
+      3.576
+    ],
+    "after_ms": [
+      3.098,
+      3.1
+    ]
+  }
+}

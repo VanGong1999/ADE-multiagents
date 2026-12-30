@@ -1,0 +1,8 @@
+{
+  "phase":242,
+  "mock":"PASS_6_UNIT_TESTS",
+  "offline_real":"PASS_PUBLIC_FORM_COMPARISON_AND_CHROME_REVIEW",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "reports":["evidence/phase-242/single.json","evidence/phase-242/dual.json"]
+}

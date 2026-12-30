@@ -1,0 +1,63 @@
+{
+  "phase": 92,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_WITH_RECORDED_FAILURES",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/security/test_trust_boundaries.py tests/test_paddle_mobile.py tests/unit/test_repair_policy.py",
+      "exit": 0,
+      "passed": 37
+    },
+    {
+      "command": "pytest -q tests/integration/test_vertical_section_cues.py -k e09_shredded",
+      "exit": 0,
+      "passed": 1
+    },
+    {
+      "command": "pytest -q tests/integration/test_vertical_section_cues.py tests/integration/test_vertical_header_quality.py tests/integration/test_table_grid_pipeline.py tests/integration/test_repair.py -m 'not pg'",
+      "exit": 0,
+      "passed": 24
+    },
+    {
+      "command": "python -m pytest -q tests/integration/test_amount_digit_alert.py::test_missing_digit_on_small_contract_requires_correction tests/integration/test_amount_digit_alert.py::test_amount_repair_disabled_preserves_hold_without_regional_call tests/integration/test_amount_digit_alert.py::test_withdrawn_digit_candidate_invalidates_only_the_old_comparison tests/integration/test_amount_digit_alert.py::test_ambiguous_prefix_is_a_scoped_review_proposal[True] tests/integration/test_amount_digit_alert.py::test_ambiguous_prefix_is_a_scoped_review_proposal[False] tests/integration/test_amount_digit_alert.py::test_skewed_currency_prefix_retains_raw_and_suggests_only_in_review tests/integration/test_contract_line.py::test_contract_rereads_preserve_observations_and_review_limits tests/integration/test_contract_line.py::test_clean_name_and_total_alerts_are_limited_to_the_selected_field tests/integration/test_hd_roi.py::test_pinned_hd_original_crop tests/integration/test_invoice_label.py::test_reread_invoice_label_preserves_both_observations_and_review tests/integration/test_native_text_layer.py::test_verify_trusted_layer_keeps_both_readings tests/integration/test_page_turns.py::test_rotated_hd_repair tests/integration/test_page_turns.py::test_turned_png_invoice_reread_needs_its_own_summary tests/integration/test_row_truncation_repair.py::test_truncated_label_row_is_reread_and_replaces_the_page_line tests/integration/test_table_grid_pipeline.py::test_tesseract_table_is_reread_without_rules_and_split_into_cells tests/integration/test_table_grid_pipeline.py::test_invoice_table_reread_keeps_total_once_and_retains_excluded_candidates tests/integration/test_vertical_header_quality.py::test_vertical_party_cues_recover_field_roles_through_the_normal_pipeline[E09-off-44000] tests/integration/test_vertical_section_cues.py::test_e09_shredded_labels_are_restacked_and_scope_the_parties tests/security/test_trust_boundaries.py::test_raster_decoders_only_in_sandbox_paths",
+      "exit": 1,
+      "passed": 14,
+      "failed": 5,
+      "scope": "Tesseract 5.5.5, reference fonts"
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase92-preview --report docs/audit/evidence/phase-92/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase92-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_mixed_batch --cli var/phase92-env/bin/omniocr",
+      "exit": 0,
+      "files": 9,
+      "pages": 12
+    },
+    {
+      "command": "python -m tools.check_invoice_batch --cli var/phase92-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 4,
+      "grounded": 66,
+      "expected": 66
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase92-env/bin/omniocr --engine E04",
+      "exit": 1,
+      "grounded": 33,
+      "expected": 34
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase92-env/bin/omniocr --engine E01",
+      "exit": 0,
+      "grounded": 34,
+      "expected": 34
+    }
+  ]
+}

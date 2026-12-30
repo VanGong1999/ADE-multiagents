@@ -1,0 +1,11 @@
+{
+  "phase": 178,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_DIGIT_PROBE",
+  "authorized_live": "NOT_RUN",
+  "tests": {"inputs_and_security": 80, "final_overlapping": 34, "web": 112},
+  "digits": "evidence/phase-178/small-digits.json",
+  "package": "evidence/phase-178/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

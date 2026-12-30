@@ -1,0 +1,58 @@
+[
+  {
+    "font_px": 15,
+    "long_edge": 960,
+    "expected": 6,
+    "detected": 6,
+    "correct": 6
+  },
+  {
+    "font_px": 15,
+    "long_edge": 1536,
+    "expected": 6,
+    "detected": 6,
+    "correct": 6
+  },
+  {
+    "font_px": 14,
+    "long_edge": 960,
+    "expected": 6,
+    "detected": 6,
+    "correct": 5
+  },
+  {
+    "font_px": 14,
+    "long_edge": 1536,
+    "expected": 6,
+    "detected": 6,
+    "correct": 6
+  },
+  {
+    "font_px": 13,
+    "long_edge": 960,
+    "expected": 6,
+    "detected": 6,
+    "correct": 5
+  },
+  {
+    "font_px": 13,
+    "long_edge": 1536,
+    "expected": 6,
+    "detected": 6,
+    "correct": 6
+  },
+  {
+    "font_px": 12,
+    "long_edge": 960,
+    "expected": 6,
+    "detected": 6,
+    "correct": 4
+  },
+  {
+    "font_px": 12,
+    "long_edge": 1536,
+    "expected": 6,
+    "detected": 6,
+    "correct": 6
+  }
+]

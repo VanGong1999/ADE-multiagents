@@ -1,0 +1,65 @@
+{
+  "phase": 118,
+  "code": "0beee12",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "bash var/phase118/red.sh",
+      "exit_code": 1,
+      "result": "expected missing accepted field before recovery support"
+    },
+    {
+      "command": "bash var/phase118/api.sh",
+      "exit_code": 0,
+      "result": "4 passed, 3 deselected"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "75 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production assets"
+    },
+    {
+      "command": ".venv/bin/ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": ".venv/bin/ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "551 files"
+    },
+    {
+      "command": ".venv/bin/mypy",
+      "exit_code": 0,
+      "result": "313 files"
+    },
+    {
+      "command": "bash var/phase118/verified.sh second",
+      "exit_code": 0,
+      "result": "real CPU, Chrome reload after 202, 2 pinned comparisons"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase118/validate.py",
+      "exit_code": 0,
+      "result": "4 jobs, 2 inputs, 21 reference fields with source per engine"
+    },
+    {
+      "command": "bash var/phase118/check.sh",
+      "exit_code": 0,
+      "result": "4 Chrome tests"
+    },
+    {
+      "command": "bash var/phase118/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated installation, sources and built web assets verified, launcher HTTP 200"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "phase": 129,
+  "code": ["1a1cfa5", "896a12e", "9b153e0"],
+  "mock": "PASS_WEB",
+  "offline_real": "PASS_E04_SMOKE",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "IN_PROGRESS_AT_CHECKPOINT",
+  "release": "BLOCKED",
+  "commands": [
+    {"command":"uv lock --check --offline","exit_code":0},
+    {"command":"python tools/sbom.py --check","exit_code":0},
+    {"command":"bash tools/vuln_scan.sh","exit_code":1,"result":"GHSA-rr9w-vmjp-9cg9"},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase129-preview --report docs/audit/evidence/phase-129/package.json","exit_code":0},
+    {"command":"OMNIOCR_E2E_CHROME=1 npm run e2e","exit_code":0,"result":"79 passed"},
+    {"command":"bash var/phase129/source.sh","exit_code":0},
+    {"command":"python var/phase129/readback.py","exit_code":0},
+    {"command":"python var/phase129/verify.py","exit_code":1,"result":"unexpected extra labels outside the requested template"},
+    {"command":"python var/phase129/verify.py","exit_code":0,"result":"12/12 requested fields, 2 additional item labels outside template"}
+  ]
+}

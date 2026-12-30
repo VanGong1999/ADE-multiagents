@@ -1,0 +1,10 @@
+{
+  "phase": 179,
+  "mock": "PASS_SYNTHETIC_MIXED_TIFF_BATCH",
+  "offline_real": "PASS_TARGETED_EXPORT_IO",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 32, "deselected": 85, "web": 112},
+  "batch": {"files": 2, "pages": 5, "page_issues": [{"file": 1, "page_number": 2, "reason": "IMAGE_TOO_LARGE"}]},
+  "package": "evidence/phase-179/package.json",
+  "release": "BLOCKED"
+}

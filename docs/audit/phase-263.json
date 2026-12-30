@@ -1,0 +1,35 @@
+{
+  "phase": 263,
+  "mock": "PASS",
+  "offline_real": "MAC_CACHED_DEVELOPMENT_REPLAY_AND_CHROME_SYNTHETIC_PASS",
+  "authorized_live": "NOT_RUN",
+  "linux": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest": 134,
+  "frontend": 154,
+  "chrome": 1,
+  "before": {
+    "documents": 13,
+    "pages": 88,
+    "missing": 3,
+    "linked": 0,
+    "signature": 0,
+    "reference": 0,
+    "fields": 78,
+    "workbook_guidance": 0
+  },
+  "after": {
+    "documents": 13,
+    "pages": 88,
+    "missing": 3,
+    "linked": 3,
+    "signature": 2,
+    "reference": 2,
+    "fields": 78,
+    "workbook_guidance": 3
+  },
+  "reports": [
+    "evidence/phase-263/package.json",
+    "evidence/phase-263/dates.png"
+  ]
+}

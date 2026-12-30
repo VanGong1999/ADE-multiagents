@@ -1,0 +1,18 @@
+{
+  "phase": 88,
+  "mock": "PASS",
+  "offline_real": "CPU_SYNTHETIC_MACOS",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {"command": "pytest -q tests/unit/test_local_outputs.py -k canonical_raster_path", "exit": 1, "scope": "before path fix"},
+    {"command": "TMPDIR=/tmp pytest -q tests/unit/test_local_outputs.py tests/contract/test_providers.py", "exit": 0, "passed": 24},
+    {"command": "pytest -q tests/integration/test_local_reread.py", "scope": "E04 to E09, isolated PostgreSQL and SQLite", "exit": 0, "passed": 3},
+    {"command": "pytest -q tests/integration/test_local_reread.py -m 'not pg'", "scope": "E04 to E01, SQLite", "exit": 0, "passed": 2},
+    {"command": "pytest -q tests/contract/test_operations.py tests/integration/test_record_split.py -k 'compare or parse'", "exit": 0, "passed": 3},
+    {"command": "npm --prefix web test", "exit": 0, "passed": 61},
+    {"command": "npm --prefix web run build", "exit": 0},
+    {"command": "python tools/check_preview_package.py --out-dir var/phase88-preview --report docs/audit/evidence/phase-88/package.json", "exit": 0},
+    {"command": "uv pip check --python var/phase88-env/bin/python", "exit": 0},
+    {"command": "python -m tools.check_mixed_batch --cli var/phase88-env/bin/omniocr", "exit": 0}
+  ]
+}

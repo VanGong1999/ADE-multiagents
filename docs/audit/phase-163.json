@@ -1,0 +1,17 @@
+{
+  "phase": 163,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_EXISTING_LOCAL_CONTRACT_COMPARISON",
+  "authorized_live": "NOT_RUN",
+  "tests": {"backend": 87, "additional": 2, "web": 106, "chrome": 4},
+  "offline_chrome": {
+    "files": 2,
+    "flagged_files": 1,
+    "pages_with_hints": 2,
+    "one_sided_readings": 14,
+    "source_highlight_verified": true,
+    "submissions": 0
+  },
+  "release": "BLOCKED",
+  "package": "evidence/phase-163/package.json"
+}

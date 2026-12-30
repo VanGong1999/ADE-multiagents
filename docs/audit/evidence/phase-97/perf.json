@@ -1,0 +1,45 @@
+{
+  "conditions": {
+    "browser": "chromium 159.0.8154.112",
+    "viewport": "1440x900",
+    "server": "loopback, tools/web_e2e_server.py, mock engine",
+    "cache": "warm HTTP cache after the first sign-in load; selection warm",
+    "excludes": "upload and OCR time (job already succeeded)"
+  },
+  "sign_in_ready_ms": {
+    "runs": [
+      110,
+      66,
+      80,
+      73,
+      62
+    ],
+    "p50": 73,
+    "max": 110,
+    "target": 2500
+  },
+  "workbench_first_interaction_ms": {
+    "runs": [
+      119,
+      116,
+      111,
+      115,
+      112
+    ],
+    "p50": 115,
+    "max": 119,
+    "target": 2500
+  },
+  "select_to_highlight_ms": {
+    "runs": 40,
+    "p50": 27.6,
+    "p95": 29.4,
+    "target_p95": 250
+  },
+  "navigation": {
+    "dom_content_loaded_ms": 31,
+    "load_ms": 31,
+    "first_contentful_paint_ms": 48,
+    "transfer_bytes": 1046
+  }
+}

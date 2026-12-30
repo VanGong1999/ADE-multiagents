@@ -1,0 +1,686 @@
+{
+  "split": "synthetic_dev",
+  "catalog": "d5a7c3aa210177d4556f53fadedb1ccf0f567396a8e691a2090a9fe426df30c0",
+  "runs": [
+    {
+      "native": "auto",
+      "dpi": 200,
+      "labels": 12,
+      "wrong_labels": 0,
+      "foreign": 0,
+      "rows": [
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 1,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 2,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 3,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 1,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 2,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 0,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 1,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 2,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        }
+      ],
+      "targets": 30,
+      "matched": 30,
+      "wrong": 0,
+      "uncited": 0
+    },
+    {
+      "native": "off",
+      "dpi": 200,
+      "labels": 12,
+      "wrong_labels": 0,
+      "foreign": 0,
+      "rows": [
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 1,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 2,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 3,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 1,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 2,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 0,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 1,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 2,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        }
+      ],
+      "targets": 30,
+      "matched": 24,
+      "wrong": 0,
+      "uncited": 0
+    },
+    {
+      "native": "off",
+      "dpi": 250,
+      "labels": 12,
+      "wrong_labels": 0,
+      "foreign": 0,
+      "rows": [
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 1,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 2,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "4b370e4d6ed6785695ffbac7f176cd28a2b582809c839b3f8b987f026d271577",
+          "page": 3,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 0,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 1,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no",
+            "amount"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 2,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "d8eb60a200589038fd6c4482731c7b3b0d946e4c298c85ea0ed7b068d4381a52",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 0,
+          "expected": "purchase_contract",
+          "proposed": "purchase_contract",
+          "targets": [
+            "contract_no",
+            "amount"
+          ],
+          "matched": [
+            "contract_no"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 1,
+          "expected": "vat_invoice",
+          "proposed": "vat_invoice",
+          "targets": [
+            "invoice_no",
+            "total"
+          ],
+          "matched": [
+            "invoice_no",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 2,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        },
+        {
+          "source": "48cdde639892af243bc9f6a4ddade81623ea1cdea663ada1fd17b51827e3ac95",
+          "page": 3,
+          "expected": "purchase_receipt",
+          "proposed": "purchase_receipt",
+          "targets": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "matched": [
+            "receipt_no",
+            "subtotal",
+            "total"
+          ],
+          "wrong": [],
+          "uncited": [],
+          "foreign": 0
+        }
+      ],
+      "targets": 30,
+      "matched": 29,
+      "wrong": 0,
+      "uncited": 0
+    }
+  ]
+}

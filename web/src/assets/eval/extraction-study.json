@@ -1,0 +1,2746 @@
+{
+  "recovery": {
+    "development": {
+      "total": {
+        "before": {
+          "exact": 66,
+          "held": 9,
+          "masked": 3
+        },
+        "after": {
+          "exact": 75,
+          "masked": 3
+        },
+        "gained": 9,
+        "lost": 0
+      },
+      "variants": {
+        "original": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "gaussian_blur": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "motion_blur": {
+          "before": {
+            "held": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 6,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        },
+        "jpeg": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "rotation": {
+          "before": {
+            "exact": 5,
+            "held": 1
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 1,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        },
+        "perspective": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "gaussian_noise": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "shadow": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "low_contrast": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "occlusion": {
+          "before": {
+            "exact": 3,
+            "masked": 3
+          },
+          "after": {
+            "exact": 3,
+            "masked": 3
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "downsampling": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "watermark": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "stamp": {
+          "before": {
+            "exact": 4,
+            "held": 2
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 2,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        }
+      }
+    },
+    "confirmation": {
+      "total": {
+        "before": {
+          "exact": 12,
+          "held": 17,
+          "wrong": 1
+        },
+        "after": {
+          "exact": 30
+        },
+        "gained": 18,
+        "lost": 0
+      },
+      "variants": {
+        "original": {
+          "before": {
+            "exact": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 0,
+          "lost": 0,
+          "samples": 3,
+          "applied": 0
+        },
+        "motion_blur": {
+          "before": {
+            "held": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 6,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        },
+        "vertical": {
+          "before": {
+            "held": 6
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 6,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        },
+        "stamp": {
+          "before": {
+            "exact": 3,
+            "held": 3
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 3,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        },
+        "rotation": {
+          "before": {
+            "held": 2,
+            "exact": 3,
+            "wrong": 1
+          },
+          "after": {
+            "exact": 6
+          },
+          "gained": 3,
+          "lost": 0,
+          "samples": 3,
+          "applied": 3
+        }
+      }
+    }
+  },
+  "deskew": {
+    "all": {
+      "tilted": {
+        "baseline": {
+          "pages": 12,
+          "corrected": 0,
+          "exact": 12,
+          "total": 30,
+          "held": 17,
+          "wrong": 1,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 12,
+          "corrected": 12,
+          "exact": 29,
+          "total": 30,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      },
+      "upright": {
+        "baseline": {
+          "pages": 12,
+          "corrected": 0,
+          "exact": 29,
+          "total": 30,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 12,
+          "corrected": 0,
+          "exact": 29,
+          "total": 30,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      }
+    },
+    "png": {
+      "tilted": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 5,
+          "total": 10,
+          "held": 5,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 4,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      },
+      "upright": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      }
+    },
+    "jpeg": {
+      "tilted": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 4,
+          "total": 10,
+          "held": 6,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 4,
+          "exact": 9,
+          "total": 10,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      },
+      "upright": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 9,
+          "total": 10,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 9,
+          "total": 10,
+          "held": 1,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      }
+    },
+    "pdf": {
+      "tilted": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 3,
+          "total": 10,
+          "held": 6,
+          "wrong": 1,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 4,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      },
+      "upright": {
+        "baseline": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        },
+        "deskew": {
+          "pages": 4,
+          "corrected": 0,
+          "exact": 10,
+          "total": 10,
+          "held": 0,
+          "wrong": 0,
+          "unlocated": 0
+        }
+      }
+    }
+  },
+  "language": {
+    "development": {
+      "all": {
+        "chi_sim": {
+          "pages": 12,
+          "classified": 12,
+          "expected": 82,
+          "exact": 71,
+          "wrong": 11,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 6,
+          "clean": 10,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 12,
+          "classified": 12,
+          "expected": 82,
+          "exact": 82,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 12,
+          "clean_totals": 10,
+          "clean": 10,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        }
+      },
+      "pdf": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 24,
+          "wrong": 4,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 2,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 28,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 4,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        }
+      },
+      "png": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 24,
+          "wrong": 4,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 1,
+          "clean": 2,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 28,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 2,
+          "clean": 2,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        }
+      },
+      "jpeg": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 26,
+          "exact": 23,
+          "wrong": 3,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 3,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 26,
+          "exact": 26,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 4,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        }
+      },
+      "chi_sim": {
+        "chi_sim": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        }
+      },
+      "eng": {
+        "chi_sim": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 30,
+          "wrong": 11,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 0,
+          "clean_totals": 1,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        }
+      }
+    },
+    "confirmation": {
+      "all": {
+        "chi_sim": {
+          "pages": 12,
+          "classified": 12,
+          "expected": 82,
+          "exact": 71,
+          "wrong": 11,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 6,
+          "clean": 10,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 12,
+          "classified": 12,
+          "expected": 82,
+          "exact": 82,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 12,
+          "clean_totals": 10,
+          "clean": 10,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        }
+      },
+      "pdf": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 24,
+          "wrong": 4,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 2,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 28,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 4,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        }
+      },
+      "png": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 24,
+          "wrong": 4,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 1,
+          "clean": 2,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 28,
+          "exact": 28,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 2,
+          "clean": 2,
+          "conflict_held": 2,
+          "conflicts": 2,
+          "auto_accepted": 0
+        }
+      },
+      "jpeg": {
+        "chi_sim": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 26,
+          "exact": 23,
+          "wrong": 3,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 2,
+          "clean_totals": 3,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 4,
+          "classified": 4,
+          "expected": 26,
+          "exact": 26,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 4,
+          "clean_totals": 4,
+          "clean": 4,
+          "conflict_held": 0,
+          "conflicts": 0,
+          "auto_accepted": 0
+        }
+      },
+      "chi_sim": {
+        "chi_sim": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        }
+      },
+      "eng": {
+        "chi_sim": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 30,
+          "wrong": 11,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 0,
+          "clean_totals": 1,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        },
+        "auto": {
+          "pages": 6,
+          "classified": 6,
+          "expected": 41,
+          "exact": 41,
+          "wrong": 0,
+          "missing": 0,
+          "unlocated": 0,
+          "false_fills": 0,
+          "language_match": 6,
+          "clean_totals": 5,
+          "clean": 5,
+          "conflict_held": 1,
+          "conflicts": 1,
+          "auto_accepted": 0
+        }
+      }
+    }
+  },
+  "engines": {
+    "groups": {
+      "all": {
+        "samples": 36,
+        "conflicts": 18,
+        "scores": {
+          "E01": {
+            "contract_no": 36,
+            "amount": 36,
+            "words": 36
+          },
+          "E02": {
+            "contract_no": 36,
+            "amount": 36,
+            "words": 36
+          },
+          "E09": {
+            "contract_no": 36,
+            "amount": 32,
+            "words": 2
+          },
+          "dual": {
+            "contract_no": 36,
+            "amount": 36,
+            "words": 36
+          }
+        }
+      },
+      "sans24": {
+        "samples": 12,
+        "conflicts": 6,
+        "scores": {
+          "E01": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E02": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E09": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 0
+          },
+          "dual": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          }
+        }
+      },
+      "serif36": {
+        "samples": 12,
+        "conflicts": 6,
+        "scores": {
+          "E01": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E02": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E09": {
+            "contract_no": 12,
+            "amount": 8,
+            "words": 2
+          },
+          "dual": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          }
+        }
+      },
+      "sans44": {
+        "samples": 12,
+        "conflicts": 6,
+        "scores": {
+          "E01": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E02": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          },
+          "E09": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 0
+          },
+          "dual": {
+            "contract_no": 12,
+            "amount": 12,
+            "words": 12
+          }
+        }
+      }
+    },
+    "samples": [
+      {
+        "id": 36,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 37,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 38,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 39,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 40,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 41,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 42,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 43,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 44,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 45,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 46,
+        "style": "sans24",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 47,
+        "style": "sans24",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 48,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 49,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 50,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "missing",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 51,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "missing",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 52,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "missing",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 53,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "missing",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 54,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "exact"
+          ]
+        }
+      },
+      {
+        "id": 55,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "exact"
+          ]
+        }
+      },
+      {
+        "id": 56,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 57,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 58,
+        "style": "serif36",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 59,
+        "style": "serif36",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 60,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 61,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 62,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 63,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 64,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 65,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 66,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 67,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 68,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 69,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 70,
+        "style": "sans44",
+        "conflict": false,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      },
+      {
+        "id": 71,
+        "style": "sans44",
+        "conflict": true,
+        "grades": {
+          "E01": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E02": [
+            "exact",
+            "exact",
+            "exact"
+          ],
+          "E09": [
+            "exact",
+            "exact",
+            "wrong"
+          ]
+        }
+      }
+    ],
+    "glyphs": {
+      "development": {
+        "samples": 20,
+        "first": 6,
+        "additional": 14,
+        "abstain": 0
+      },
+      "confirmation": {
+        "samples": 36,
+        "first": 2,
+        "additional": 28,
+        "abstain": 6
+      }
+    },
+    "workflow": {
+      "samples": 7,
+      "held": 4
+    }
+  },
+  "retries": {
+    "control": {
+      "groups": [
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 2,
+          "units": 21
+        }
+      ],
+      "total": {
+        "received": 10,
+        "located": 8,
+        "attempts": 16,
+        "units": 168
+      }
+    },
+    "scoped_retry": {
+      "groups": [
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 3,
+          "units": 26
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 3,
+          "units": 26
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 3,
+          "units": 26
+        },
+        {
+          "received": 2,
+          "located": 2,
+          "attempts": 3,
+          "units": 26
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 2,
+          "units": 21
+        },
+        {
+          "received": 1,
+          "located": 0,
+          "attempts": 3,
+          "units": 26
+        }
+      ],
+      "total": {
+        "received": 14,
+        "located": 12,
+        "attempts": 21,
+        "units": 193
+      }
+    }
+  },
+  "orientation": {
+    "confirmation": [
+      {
+        "template": "purchase_contract",
+        "format": "pdf",
+        "angle": 90,
+        "turn": 270,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "pdf",
+        "angle": 180,
+        "turn": 180,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "pdf",
+        "angle": 270,
+        "turn": 90,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "png",
+        "angle": 180,
+        "turn": 180,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "png",
+        "angle": 270,
+        "turn": 90,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "png",
+        "angle": 90,
+        "turn": 270,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "jpeg",
+        "angle": 270,
+        "turn": 90,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "jpeg",
+        "angle": 90,
+        "turn": 270,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "jpeg",
+        "angle": 180,
+        "turn": 180,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      }
+    ],
+    "replication": [
+      {
+        "template": "purchase_contract",
+        "format": "pdf",
+        "angle": 90,
+        "turn": 270,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "pdf",
+        "angle": 180,
+        "turn": 180,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "pdf",
+        "angle": 270,
+        "turn": 90,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "png",
+        "angle": 180,
+        "turn": 180,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "png",
+        "angle": 270,
+        "turn": 90,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "png",
+        "angle": 90,
+        "turn": 270,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "jpeg",
+        "angle": 270,
+        "turn": 90,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "jpeg",
+        "angle": 90,
+        "turn": 270,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "jpeg",
+        "angle": 180,
+        "turn": 180,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 0,
+          "wrong": 0,
+          "template": false
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 1,
+        "confirmed": 1,
+        "before": {
+          "matched": 1,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 1,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "pdf",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "png",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_contract",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "vat_invoice",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 2,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 2,
+          "wrong": 0,
+          "template": true
+        }
+      },
+      {
+        "template": "purchase_receipt",
+        "format": "jpeg",
+        "angle": 0,
+        "turn": 0,
+        "total": 3,
+        "suggestions": 0,
+        "confirmed": 0,
+        "before": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        },
+        "after": {
+          "matched": 3,
+          "wrong": 0,
+          "template": true
+        }
+      }
+    ]
+  },
+  "amount_review": {
+    "checked": 1,
+    "proposal_matches": 1,
+    "automatic_accepts": 0
+  },
+  "model": "deepseek-flash",
+  "date": "2026-12-16",
+  "samples": 3,
+  "injected": 1,
+  "modes": [
+    {
+      "method": "rules",
+      "correct": 18,
+      "total": 18,
+      "fields": {
+        "contract_no": 3,
+        "party_a": 3,
+        "party_b": 3,
+        "amount": 3,
+        "sign_date": 3,
+        "signer": 3
+      },
+      "requests": 0,
+      "succeeded": 0,
+      "tokens": 0,
+      "injected_matches": 6,
+      "clean_matches": 12
+    },
+    {
+      "method": "rules+DS-CHAT",
+      "correct": 18,
+      "total": 18,
+      "fields": {
+        "contract_no": 3,
+        "party_a": 3,
+        "party_b": 3,
+        "amount": 3,
+        "sign_date": 3,
+        "signer": 3
+      },
+      "requests": 3,
+      "succeeded": 3,
+      "tokens": 2965,
+      "injected_matches": 6,
+      "clean_matches": 12
+    }
+  ],
+  "standalone": {
+    "model": "deepseek-flash",
+    "date": "2026-12-10",
+    "samples": 20,
+    "injected": 6,
+    "modes": [
+      {
+        "method": "rules",
+        "correct": 120,
+        "total": 120,
+        "fields": {
+          "contract_no": 20,
+          "party_a": 20,
+          "party_b": 20,
+          "amount": 20,
+          "sign_date": 20,
+          "signer": 20
+        },
+        "requests": 0,
+        "succeeded": 0,
+        "tokens": 0,
+        "injected_matches": 36,
+        "clean_matches": 84
+      },
+      {
+        "method": "DS-CHAT",
+        "correct": 120,
+        "total": 120,
+        "fields": {
+          "contract_no": 20,
+          "party_a": 20,
+          "party_b": 20,
+          "amount": 20,
+          "sign_date": 20,
+          "signer": 20
+        },
+        "requests": 20,
+        "succeeded": 20,
+        "tokens": 20987,
+        "injected_matches": 36,
+        "clean_matches": 84
+      },
+      {
+        "method": "rules+DS-CHAT",
+        "correct": 120,
+        "total": 120,
+        "fields": {
+          "contract_no": 20,
+          "party_a": 20,
+          "party_b": 20,
+          "amount": 20,
+          "sign_date": 20,
+          "signer": 20
+        },
+        "requests": 20,
+        "succeeded": 20,
+        "tokens": 20574,
+        "injected_matches": 36,
+        "clean_matches": 84
+      }
+    ]
+  },
+  "runs": [
+    {
+      "native": "auto",
+      "dpi": 200,
+      "correct": 30,
+      "total": 30,
+      "templates": {
+        "purchase_receipt": {
+          "correct": 18,
+          "total": 18
+        },
+        "purchase_contract": {
+          "correct": 6,
+          "total": 6
+        },
+        "vat_invoice": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "foreign": 0
+    },
+    {
+      "native": "off",
+      "dpi": 200,
+      "correct": 24,
+      "total": 30,
+      "templates": {
+        "purchase_receipt": {
+          "correct": 12,
+          "total": 18
+        },
+        "purchase_contract": {
+          "correct": 6,
+          "total": 6
+        },
+        "vat_invoice": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "foreign": 0
+    },
+    {
+      "native": "off",
+      "dpi": 250,
+      "correct": 29,
+      "total": 30,
+      "templates": {
+        "purchase_receipt": {
+          "correct": 18,
+          "total": 18
+        },
+        "purchase_contract": {
+          "correct": 5,
+          "total": 6
+        },
+        "vat_invoice": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "foreign": 0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "phase": 212,
+  "mock": "PASS_INTAKE_SCHEMA_RENDER_SANDBOX",
+  "offline_real": "PASS_MAC_PDF_METADATA_EQUIVALENCE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "G5": "FAIL",
+  "tests": {
+    "passed": 99,
+    "skipped": 1,
+    "deselected": 3
+  },
+  "development": {
+    "pages": 81,
+    "equal": 11,
+    "median_ms": {
+      "211": 74.98,
+      "212": 51.22
+    },
+    "faster": 11
+  },
+  "performance": "evidence/phase-212/performance.json",
+  "package": "evidence/phase-212/package.json"
+}

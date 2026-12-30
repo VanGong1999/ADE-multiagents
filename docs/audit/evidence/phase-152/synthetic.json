@@ -1,0 +1,92 @@
+{
+  "documents": 2,
+  "missing_results": 0,
+  "fields": {
+    "contract_no": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 2,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    },
+    "party_a": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 2,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    },
+    "party_b": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 2,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    },
+    "amount": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 0,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    },
+    "sign_date": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 2,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    },
+    "signer": {
+      "value": 2,
+      "covered": 2,
+      "strict_match": 2,
+      "normalized_match": 2,
+      "matched_on_page": 2,
+      "unsafe_accept": 0
+    }
+  },
+  "rates": {
+    "contract_no": {
+      "covered": 1.0,
+      "strict_match": 1.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    },
+    "party_a": {
+      "covered": 1.0,
+      "strict_match": 1.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    },
+    "party_b": {
+      "covered": 1.0,
+      "strict_match": 1.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    },
+    "amount": {
+      "covered": 1.0,
+      "strict_match": 0.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    },
+    "sign_date": {
+      "covered": 1.0,
+      "strict_match": 1.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    },
+    "signer": {
+      "covered": 1.0,
+      "strict_match": 1.0,
+      "normalized_match": 1.0,
+      "matched_on_page": 1.0
+    }
+  }
+}

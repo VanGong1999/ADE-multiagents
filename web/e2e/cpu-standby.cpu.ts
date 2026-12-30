@@ -1,0 +1,122 @@
+import {expect,test} from "@playwright/test";
+import {api,login,state,waitJob} from "./helpers";
+import type {JobResult,Trace} from "../src/api/types";
+
+test("automatic CPU batch preserves the first failure and shows a sequential handoff on the affected page",async({page},info)=>{
+  test.skip(!process.env.OMNIOCR_E2E_PPV5,"Local models required");
+  const s=state(), key=s.keys.operator;
+  await login(page,key);
+  await page.locator("nav a",{hasText:"Import"}).click();
+  await page.locator("#up-file").setInputFiles([s.files.local_outage!,s.files.local_grid!]);
+  await expect(page.locator("#up-engine")).toHaveValue("dynamic");
+  await expect(page.locator(".reader-priority")).toContainText("PP-OCRv5 Mobile");
+  await page.locator("#up-layer").selectOption("off");
+  await page.locator("#up-schema").selectOption("vat_invoice");
+  await page.getByRole("button",{name:"中文"}).click();
+  await page.screenshot({path:info.outputPath("readers.png")});
+  await page.getByRole("button",{name:"English"}).click();
+  await page.getByRole("button",{name:"Submit",exact:true}).click();
+  const ids=page.getByTestId("upload-queue").locator("code.mono");
+  await expect(ids).toHaveCount(2);
+  const [one,two]=await ids.allTextContents();
+  const statuses=await Promise.all([waitJob(key,one!),waitJob(key,two!)]);
+  const paths=[one,two].map(id=>"/api/v1/jobs/"+id);
+  const routes=await Promise.all(paths.map(async url=>{
+    const trace=await api<Trace>(key,"GET",url+"/trace");
+    return trace.nodes.flatMap(n=>n.page_routes??[]);
+  }));
+  console.log(statuses,routes.flat().map(r=>[r.strategy,r.selected,r.local_route]));
+  expect(statuses).toEqual(["partial","succeeded"]);
+  expect(routes[0]!.map(r=>r.selected)).toEqual([["E10","E09"],["E10"]]);
+  expect(routes[0]![0]!.local_route?.recovery).toEqual({engine:"E09",cause:"failed",outcome:"read"});
+  expect(routes[1]![0]!.local_route).toEqual({reason:"table",scheduled:1,limit:6});
+  const recovered=await api<JobResult>(key,"GET",paths[0]+"/result");
+  expect(recovered.revision).toBe(1);
+  for(const [i,engine] of ["E09","E10"].entries()){
+    const engines=new Set(recovered.document.candidates?.filter(c=>c.page_index===i).map(c=>c.engine_id));
+    expect(engines).toEqual(new Set([engine]));
+  }
+  await page.goto(s.base+"/app/#/jobs/"+one+"/timeline");
+  const card=page.locator(".route-analysis").filter({has:page.locator(".reserve-status")});
+  await expect(card).toHaveCount(1);
+  await card.locator("summary").click();
+  await expect(card.locator(".reserve-details")).toContainText("Tesseract");
+  await expect(card.locator(".reserve-status")).toHaveAttribute("data-outcome","read");
+  await page.getByRole("button",{name:"中文"}).click();
+  await card.evaluate(el=>el.scrollIntoView({block:"center"}));
+  await page.screenshot({path:info.outputPath("reserve.png")});
+});
+
+test("an empty primary escalates once and the first-pass label excludes the reserve",async({page},info)=>{
+  test.skip(!process.env.OMNIOCR_E2E_PPV5,"Local models required");
+  const s=state(), key=s.keys.operator;
+  await login(page,key);
+  await page.locator("nav a",{hasText:"Import"}).click();
+  await page.locator("#up-file").setInputFiles(s.files.local_empty!);
+  await page.locator("#up-language").selectOption("eng");
+  await page.locator("#up-layer").selectOption("off");
+  await page.locator("#up-schema").selectOption("vat_invoice");
+  await page.getByRole("button",{name:"Submit",exact:true}).click();
+  const job=await page.getByTestId("upload-queue").locator("code.mono").innerText();
+  const stateAfter=await waitJob(key,job);
+  const trace=await api<Trace>(key,"GET","/api/v1/jobs/"+job+"/trace");
+  const [route]=trace.nodes.flatMap(n=>n.page_routes??[]);
+  console.log("empty",stateAfter,route?.selected,route?.local_route);
+  expect(route?.local_route?.recovery).toEqual({cause:"empty",engine:"E10",outcome:"read"});
+  const result=await api<JobResult>(key,"GET","/api/v1/jobs/"+job+"/result");
+  expect(result.document.candidates!.every(c=>c.engine_id==="E10")).toBeTruthy();
+  expect(result.document.candidates!.length).toBeGreaterThan(10);
+  await page.goto(s.base+"/app/#/jobs/"+job+"/timeline");
+  const card=page.locator(".route-analysis").filter({has:page.locator(".reserve-status")});
+  await card.locator("summary").click();
+  await expect(card.locator("dd").first()).toContainText("Tesseract");
+  await expect(card.locator("dd").first()).not.toContainText("PP-OCRv5");
+  await expect(card.locator(".reserve-details")).toContainText("PP-OCRv5");
+  await page.getByRole("button",{name:"中文"}).click();
+  await card.locator(".reserve-details").evaluate(el=>el.scrollIntoView({block:"center"}));
+  await page.screenshot({path:info.outputPath("empty.png")});
+});
+
+test("manual reader and parallel pages survive a missing upload after reload",async({page},info)=>{
+  test.skip(!process.env.OMNIOCR_E2E_PPV5,"Local models required");
+  const s=state(),key=s.keys.operator;
+  await login(page,key);
+  await page.locator("nav a",{hasText:"Import"}).click();
+  await page.locator("#up-file").setInputFiles(s.files.local_outage!);
+  await page.locator("#up-engine").selectOption("E09");
+  await page.locator("#up-layer").selectOption("off");
+  await page.locator("#up-page-pairs").check();
+  let count=0;
+  const keys:string[]=[];
+  await page.route(url=>url.pathname==="/api/v1/jobs",async route=>{
+    const req=route.request();
+    if(req.method()!=="POST")return route.continue();
+    keys.push(req.headers()["idempotency-key"]!);
+    expect(req.postDataBuffer()!.toString("latin1")).toContain('"page_parallelism":2');
+    expect(req.postDataBuffer()!.toString("latin1")).toContain('"engines":["E09"]');
+    if(++count===1)return route.fulfill({status:503,json:{code:"TEMPORARILY_OFFLINE"}});
+    // Chromium streams file-backed form parts separately from postDataBuffer.
+    return route.continue();
+  });
+  await page.getByRole("button",{name:"Submit",exact:true}).click();
+  await expect(page.getByTestId("upload-queue")).toContainText("TEMPORARILY_OFFLINE");
+  await page.reload();
+  await page.locator("#api-key").fill(key);
+  await page.locator("form button[type=submit]").click();
+  const resume=page.getByTestId("resume");
+  await expect(resume).toContainText("Parallel page recognition");
+  await page.locator("#resume-files").setInputFiles(s.files.local_outage!);
+  await page.getByRole("button",{name:"中文"}).click();
+  await expect(resume.locator("button.primary:visible")).toBeEnabled();
+  await page.screenshot({path:info.outputPath("resume.png")});
+  const sent=page.waitForResponse(r=>r.url().endsWith("/api/v1/jobs") && r.request().method()==="POST");
+  await resume.locator("button.primary:visible").click();
+  const response=await sent;
+  expect(response.status()).toBe(202);
+  const accepted=(await response.json()).job_id;
+  await expect(resume.locator("h2")).toContainText("1 / 1");
+  expect(keys).toEqual([keys[0],keys[0]]);
+  expect(await waitJob(key,accepted)).toBe("succeeded");
+  const routes=(await api<Trace>(key,"GET","/api/v1/jobs/"+accepted+"/trace")).nodes.flatMap(n=>n.page_routes??[]);
+  expect(routes.map(r=>[r.selected,r.peer_page])).toEqual([[["E09"],1],[["E09"],0]]);
+});

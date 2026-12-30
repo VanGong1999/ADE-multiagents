@@ -1,0 +1,14 @@
+{
+  "phase": 166,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_IMAGES_LOCAL_CPU",
+  "authorized_live": "NOT_RUN",
+  "engine": "E04",
+  "files": 3,
+  "pages": 5,
+  "located_invoice_numbers": 5,
+  "located_total_lines": 5,
+  "jobs_after_offline_restart": 3,
+  "package": "evidence/phase-166/package.json",
+  "release": "BLOCKED"
+}

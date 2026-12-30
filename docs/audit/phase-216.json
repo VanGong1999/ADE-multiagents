@@ -1,0 +1,10 @@
+{
+  "phase": 216,
+  "mock": "PASS_INVOICE_REVIEW_API_WORKBOOK_BROWSER",
+  "offline_real": "PASS_MAC_PACKAGE_CPU_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"passed": 228, "deselected": 19, "web_passed": 117, "browser_passed": 1},
+  "package": "evidence/phase-216/package.json",
+  "screenshot": "evidence/phase-216/web/reference-zh.png"
+}

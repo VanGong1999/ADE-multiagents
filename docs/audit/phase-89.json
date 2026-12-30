@@ -1,0 +1,19 @@
+{
+  "phase": 89,
+  "mock": "PASS",
+  "offline_real": "CPU_NATIVE_AND_RASTER",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {"command":"pytest -q tests/unit/test_native_punctuation.py","scope":"before fix","exit":1,"failed":1},
+    {"command":"pytest -q tests/unit/test_template_route.py tests/unit/test_contract_row_total.py tests/unit/test_cny_written_first.py tests/unit/test_native_punctuation.py","exit":0,"passed":43},
+    {"command":"pytest -q tests/unit tests/contract tests/integration/test_auto_templates.py tests/integration/test_record_split.py -m 'not pg'","scope":"before path snapshot update","exit":1,"failed":1,"passed":1021},
+    {"command":"pytest -q tests/contract/test_api.py::test_openapi_snapshot","exit":0,"passed":1},
+    {"command":"pytest -q tests/unit tests/contract tests/integration/test_auto_templates.py tests/integration/test_record_split.py -m 'not pg'","exit":0,"passed":1022,"deselected":6},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"npm --prefix web test","exit":0,"passed":61},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase89-preview --report docs/audit/evidence/phase-89/package.json","exit":0},
+    {"command":"uv pip check --python var/phase89-env/bin/python","exit":0},
+    {"command":"omniocr parse --profile cpu --engine E04 --var $WORK --out $OUT --auto-template --native-text auto --languages auto --dpi 200 nm.pdf sh.pdf sz.pdf","exit":0,"succeeded":2,"partial":1},
+    {"command":"omniocr parse --profile cpu --engine E04 --var $RASTER_WORK --out $RASTER_OUT --auto-template --native-text off --languages auto --dpi 200 nm.pdf sh.pdf","exit":0,"succeeded":0,"partial":2}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "hb": {
+    "sha256": "75595e0126d5051224bd9e486374d980a978a7f70c7bd3b14fed14a755769eaa",
+    "engine": "E01",
+    "status": "succeeded",
+    "reason": null,
+    "pages": 3,
+    "matched": [
+      "contract_no",
+      "party_a",
+      "party_b",
+      "amount"
+    ],
+    "missing": [],
+    "wrong": [],
+    "cny_check": "match",
+    "zip_verified": true
+  },
+  "sz": {
+    "sha256": "d6747fae4aeb6cd1feb3bd456b4874081fa49c669a9d7deafc67033f4a3600ee",
+    "engine": "E01",
+    "status": "partial",
+    "reason": "NO_SIGNAL",
+    "pages": 7,
+    "matched": [],
+    "missing": [
+      "contract_no",
+      "party_a",
+      "party_b",
+      "amount"
+    ],
+    "wrong": [],
+    "cny_check": null,
+    "zip_verified": true
+  }
+}

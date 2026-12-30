@@ -1,0 +1,54 @@
+{
+  "phase": 111,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "pytest tests/test_mineru4.py -k visual_attempt",
+      "exit_code": 1,
+      "result": "extra_forbidden"
+    },
+    {
+      "command": "pytest tests/test_mineru4.py tests/agent/test_agent_contracts.py -m \"not pg and not live\" -k \"mineru4 or port_schemas or handoff\"",
+      "exit_code": 0,
+      "result": "15 passed, 27 deselected"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production build"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "bash var/phase110/grid.sh",
+      "exit_code": 0,
+      "result": "1 passed"
+    },
+    {
+      "command": "bash var/phase111/api.sh",
+      "exit_code": 0,
+      "result": "1 passed, 6 deselected, real E04 then E01, synthetic source"
+    },
+    {
+      "command": "bash var/phase111/buildverify.sh",
+      "exit_code": 0,
+      "result": "HTTP 200, installed sources and assets checked"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "312 files"
+    },
+    {
+      "command": "bash var/phase111/live.sh",
+      "exit_code": 0,
+      "result": "2 original contracts, 7 pages, 16 stamps, 1 image, 2 verified exports"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "phase": 112,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "bash var/phase112/batch.sh",
+      "exit_code": 0,
+      "result": "Chrome mixed batch, field scope, retry and exports passed"
+    },
+    {
+      "command": "bash var/phase112/buildverify.sh",
+      "exit_code": 0,
+      "result": "HTTP 200, installed sources & assets checked"
+    },
+    {
+      "command": "bash var/phase112/bench.sh",
+      "exit_code": 0,
+      "result": "E04 then E01 on three fixed PDFs"
+    },
+    {
+      "command": "python -m tools.score_ocr_pair var/phase112",
+      "exit_code": 0,
+      "result": "40 paired synthetic reference matches"
+    },
+    {
+      "command": "pytest tests/unit/test_score_ocr_pair.py",
+      "exit_code": 0,
+      "result": "1 passed including shared wrong answer"
+    },
+    {
+      "command": "python var/phase112/report.py",
+      "exit_code": 0,
+      "result": "private local report"
+    },
+    {
+      "command": "node var/phase112/check.cjs",
+      "exit_code": 0,
+      "result": "7 images, 31 polygons, 21 switches"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "313 files"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "551 files"
+    }
+  ]
+}

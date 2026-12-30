@@ -1,0 +1,45 @@
+{
+  "phase": 103,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "known_failures": "phase-101.json",
+  "commands": [
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "built"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "67 passed"
+    },
+    {
+      "command": "pytest tests/unit/test_contract_suffix.py",
+      "exit_code": 0,
+      "result": "15 passed after fixes"
+    },
+    {
+      "command": "python var/phase103/run.py first 2 3 4 5 7 14",
+      "exit_code": 1,
+      "result": "obsolete count in harness after submitting 6"
+    },
+    {
+      "command": "python var/phase103/resume.py",
+      "exit_code": 0,
+      "result": "6 succeeded, 35 pages"
+    },
+    {
+      "command": "python var/phase103/second.py second",
+      "exit_code": 0,
+      "result": "4 selected, 1 duplicate removed, 3 succeeded, 14 pages"
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase103/audit_local.py first second",
+      "exit_code": 0,
+      "result": "8 distinct, 45 pages, 54 exported field rows including overlap"
+    }
+  ]
+}

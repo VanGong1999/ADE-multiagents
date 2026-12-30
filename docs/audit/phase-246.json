@@ -1,0 +1,10 @@
+{
+  "phase":246,
+  "mock":"PASS_INDEX_SCOPING_AND_RETRY",
+  "offline_real":"PASS_MAC_SAVED_PUBLIC_OCR_UPGRADE_NO_NEW_INFERENCE",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"backend":40,"skipped":2,"deselected":7,"frontend":153,"chrome_spec":2,"public_forms":2},
+  "reports":["evidence/phase-246/upgrade.json"],
+  "package":"evidence/phase-246/package.json"
+}

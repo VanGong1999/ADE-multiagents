@@ -1,0 +1,18 @@
+{
+  "files": 12,
+  "identical_candidates": 1160,
+  "changes": {
+    "invoice-2.jpg": {
+      "field": "amount_ex_tax",
+      "source_match": true,
+      "disposition": "provisional",
+      "atom": "needs_review"
+    },
+    "contract-0.jpg": {
+      "field": "party_a",
+      "source_match": true,
+      "disposition": "provisional",
+      "atom": "needs_review"
+    }
+  }
+}

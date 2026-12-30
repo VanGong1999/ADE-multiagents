@@ -1,0 +1,14 @@
+{
+  "ocr_overlap": {
+    "files": 2,
+    "groups": 2,
+    "lines": 5,
+    "marks": 0
+  },
+  "ocr_numbers": {
+    "files": 3,
+    "groups": 4,
+    "lines": 8,
+    "marks": 7
+  }
+}

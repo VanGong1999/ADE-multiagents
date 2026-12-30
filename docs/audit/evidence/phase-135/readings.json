@@ -1,0 +1,72 @@
+{
+  "before": [
+    {
+      "sha256": "496232b6c8378e85ea628d19c775579bb04eb11fe8a8a4462f9e975bbdec583d",
+      "stages": 9,
+      "observations": {
+        "PDF_TEXT": 8
+      },
+      "cache": {
+        "PDF_TEXT": null
+      }
+    }
+  ],
+  "after": [
+    {
+      "sha256": "496232b6c8378e85ea628d19c775579bb04eb11fe8a8a4462f9e975bbdec583d",
+      "stages": 9,
+      "observations": {
+        "PDF_TEXT": 8,
+        "E04": 8,
+        "E09": 49
+      },
+      "cache": {
+        "PDF_TEXT": null,
+        "E04": "miss",
+        "E09": "miss"
+      }
+    }
+  ],
+  "installed": [
+    {
+      "sha256": "496232b6c8378e85ea628d19c775579bb04eb11fe8a8a4462f9e975bbdec583d",
+      "stages": 9,
+      "observations": {
+        "PDF_TEXT": 8,
+        "E04": 8,
+        "E09": 49
+      },
+      "cache": {
+        "PDF_TEXT": null,
+        "E04": "miss",
+        "E09": "miss"
+      }
+    },
+    {
+      "sha256": "80f0d29947ba54660af6fc6593d4aabddc5d0133e3756571052220c06cce3d61",
+      "stages": 9,
+      "observations": {
+        "PDF_TEXT": 17,
+        "E04": 17,
+        "E09": 5
+      },
+      "cache": {
+        "PDF_TEXT": null,
+        "E04": "miss",
+        "E09": "miss"
+      }
+    },
+    {
+      "sha256": "29931d698c44a2bfc9410e352b130a169a7e43fa1181d46513f5cf096b02faca",
+      "stages": 9,
+      "observations": {
+        "E04": 17,
+        "E09": 17
+      },
+      "cache": {
+        "E04": "miss",
+        "E09": "miss"
+      }
+    }
+  ]
+}

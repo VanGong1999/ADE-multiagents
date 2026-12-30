@@ -1,0 +1,70 @@
+{
+  "phase": 199,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_MAC_PRIVATE_DEVELOPMENT_BATCH_AND_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "private_batch": {
+    "installed_phase": 197,
+    "files": 13,
+    "pages": 88,
+    "succeeded": 13,
+    "first_read_e04": 88,
+    "xlsx_members": 14,
+    "pending_reviews": 282,
+    "seconds_to_last_job": 705,
+    "repair": {
+      "attempts": 251,
+      "accepted": 8
+    },
+    "fields": {
+      "total": 78,
+      "raw_and_evidence": 52,
+      "resolved_atom_references": 52,
+      "normalized": 45,
+      "needs_review": 35,
+      "provisional": 17,
+      "missing": 24,
+      "unsupported": 2
+    },
+    "independent_accuracy": "NOT_RUN"
+  },
+  "dictionary": {
+    "equal": true,
+    "symbols": 18383,
+    "median_ms": {
+      "safe": 730.12,
+      "csafe": 123.55
+    }
+  },
+  "paired_mobile": {
+    "pages": 4,
+    "lines": 91,
+    "identical": true,
+    "ms": {
+      "198": [
+        12332.2,
+        1273.8,
+        1280.1,
+        2065.7
+      ],
+      "199": [
+        1366.1,
+        901.0,
+        1097.0,
+        1778.5
+      ]
+    }
+  },
+  "package": "evidence/phase-199/package.json",
+  "installed_mac_zip": {
+    "inputs": [
+      "pdf",
+      "png"
+    ],
+    "serial": true,
+    "matched_fields": 4,
+    "jobs_after_offline_replay": 2,
+    "preserved_existing_export": true
+  }
+}

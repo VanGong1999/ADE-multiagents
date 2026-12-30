@@ -1,0 +1,19 @@
+{
+  "phase": 135,
+  "code": [
+    "3dc89e4",
+    "29cf415"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 83,
+  "chrome_targeted_unique": 8,
+  "pytest_targeted": 17,
+  "postgres_skipped": 3,
+  "installed_files": 3,
+  "dual_ocr_pages": 3,
+  "conflict_pages": 3,
+  "package": "evidence/phase-135/package.json"
+}

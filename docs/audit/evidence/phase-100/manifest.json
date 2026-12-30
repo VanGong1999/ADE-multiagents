@@ -1,0 +1,102 @@
+{
+  "01-mixed/conflict.pdf": {
+    "bytes": 49900,
+    "sha256": "f10d672a6f5ec0ad2b08ba568a62e07605e836269627d78359eefa3e0537e525"
+  },
+  "01-mixed/contract.bmp": {
+    "bytes": 11610850,
+    "sha256": "74b829d6d54bee2ce21cc50c7d47e972e3f3d9b663e681cdea031af5fded0143"
+  },
+  "01-mixed/invoice.png": {
+    "bytes": 161575,
+    "sha256": "8adc8c16e6c6284daa50870d08999d8e231a8beb6eb17127c6d8d5640dae6cb4"
+  },
+  "01-mixed/mismatch.webp": {
+    "bytes": 49424,
+    "sha256": "6c297efe8db530a3c185e7f8b2f3e48b057a5282edb17968bc324ccd37f407b9"
+  },
+  "01-mixed/multipage.tiff": {
+    "bytes": 198048,
+    "sha256": "f979b6a546b186565a4a62c7b944a279a423ff63d44267aa071c3e5b83d04510"
+  },
+  "01-mixed/native-annex.pdf": {
+    "bytes": 70506,
+    "sha256": "c16672e3354059864dce0f3e06687217f2e3f377f2264d7528f0a4c6c04fdecb"
+  },
+  "01-mixed/receipt-scan.pdf": {
+    "bytes": 132416,
+    "sha256": "0e0c7de986e7d34dc981f857843c446fb2dfd01019410f95a1716b896104c705"
+  },
+  "01-mixed/receipt.jpg": {
+    "bytes": 154356,
+    "sha256": "cf58244b4a0ff1928412175de6cbdd64d4d16447ed1bb43bc00c9242959bb865"
+  },
+  "01-mixed/table.pdf": {
+    "bytes": 52456,
+    "sha256": "c840dfea20c9a70ba8a70b2e1ad6cbe2360a648f31304077baf82eaeb65f09b8"
+  },
+  "02-forms/business_license.jpg": {
+    "bytes": 103766,
+    "sha256": "555d8a88b0557202c408fa7c5f702b7fa7411029ec901bf8ade9cceb3219d792"
+  },
+  "02-forms/business_license.pdf": {
+    "bytes": 64901,
+    "sha256": "0b957a38745a5b5ef58213df8e2f5501c0d6b477f29fe7cd10c160d6b47030a8"
+  },
+  "02-forms/certificate.jpg": {
+    "bytes": 91339,
+    "sha256": "95b57da3504c211b8043a73c6d3cff986a45dfc51dbc56b93116a8eb8b63b90e"
+  },
+  "02-forms/certificate.pdf": {
+    "bytes": 60242,
+    "sha256": "56f05e8eb310a084aeadb2a4a7d962b200c490ed1b7ba1d46194cfc3d6ea19dd"
+  },
+  "02-forms/red_header_notice.jpg": {
+    "bytes": 106604,
+    "sha256": "261041866588b194eb843f5cd7411cd750f163c17e15f16011e6470000944099"
+  },
+  "02-forms/red_header_notice.pdf": {
+    "bytes": 62504,
+    "sha256": "4e1e2bee18c3c466bc443312fb93ed7ae82338490cc95dc4a6d35adbe6c35bd3"
+  },
+  "03-invoices/invoice-0.pdf": {
+    "bytes": 69460,
+    "sha256": "1d26ad6d374adced4fcc21c4724c504b748981a47562e7034036ffe6df342e0a"
+  },
+  "03-invoices/invoice-1.pdf": {
+    "bytes": 69562,
+    "sha256": "3feedab1f2274bee5bfa04cf4a78a7017432645ef1761aad01150400d2271f53"
+  },
+  "03-invoices/invoice-2.pdf": {
+    "bytes": 67089,
+    "sha256": "228372655e861b34af1beffae2a6c1ecfae06ad1c9105f082140307daf8c3019"
+  },
+  "03-invoices/invoice-3.pdf": {
+    "bytes": 72958,
+    "sha256": "1e0191413f4d916ddf4795d0f40b01525145d4ec6847ac22be541d58371f9007"
+  },
+  "04-scans/contract-180.jpg": {
+    "bytes": 178732,
+    "sha256": "f4d150a2ba1db120adf8b4e1e752bddd2388eef87cd14c15ef623c151a335c87"
+  },
+  "04-scans/invoice-270.pdf": {
+    "bytes": 68740,
+    "sha256": "28f14bb0da763407b383efb0c74b011efea0d5a43be071c54f072aca6ab5da8c"
+  },
+  "04-scans/invoice-tilt.png": {
+    "bytes": 360959,
+    "sha256": "7d4fb6f7c85f32a10b7d21deefc73942be2ed462a8e216da7ed80b76f50b033e"
+  },
+  "04-scans/receipt-90.png": {
+    "bytes": 179783,
+    "sha256": "269032135221c5357757b05a2856dce38d1baca14a7eb58d4f88db6a3d1c2a81"
+  },
+  "04-scans/receipt-soft.png": {
+    "bytes": 254041,
+    "sha256": "4a863865cfe4506be549ffb13b7d31213ce6443995919cebf65864240846b990"
+  },
+  "04-scans/receipt-tilt.jpg": {
+    "bytes": 236717,
+    "sha256": "2c4330343dce80f934beac1c36c9652d81460460c2d75ccc5ab84cd6c6e76d35"
+  }
+}

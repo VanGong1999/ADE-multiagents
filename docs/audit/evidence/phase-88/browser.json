@@ -1,0 +1,46 @@
+{
+  "E04": {
+    "expected": 19,
+    "exact": 19,
+    "grounded": 19,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "angle": 3.5,
+    "revision": 1
+  },
+  "E01": {
+    "expected": 19,
+    "exact": 19,
+    "grounded": 19,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "angle": 3.5,
+    "revision": 2
+  },
+  "comparison": {
+    "base": [
+      {
+        "id": "E04",
+        "version": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-4"
+      }
+    ],
+    "other": [
+      {
+        "id": "E01",
+        "version": "4.4.6/basic-onnx/e4fc880d61ed"
+      }
+    ],
+    "counts": {
+      "same": 19,
+      "different": 0,
+      "only_base": 0,
+      "only_other": 0,
+      "empty": 0
+    }
+  },
+  "source_sha256": "2c4330343dce80f934beac1c36c9652d81460460c2d75ccc5ab84cd6c6e76d35"
+}

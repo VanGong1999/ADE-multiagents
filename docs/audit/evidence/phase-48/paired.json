@@ -1,0 +1,483 @@
+{
+  "scope": "synthetic development; CPU OCR, simulated provider faults; nearest-rank latency",
+  "options": {
+    "engines": [
+      "E09"
+    ],
+    "schema": {
+      "template": "purchase_contract"
+    },
+    "languages": "auto",
+    "dpi": 250,
+    "native_text": "off",
+    "repair": "off"
+  },
+  "summary": {
+    "control": {
+      "documents": 8,
+      "pages": 16,
+      "received": 10,
+      "expected_fields": 16,
+      "fields": {
+        "correct_located": 8,
+        "missing": 8
+      },
+      "attempts": 16,
+      "status": {
+        "succeeded": 2,
+        "partial": 6
+      },
+      "p95_s": 3.693
+    },
+    "scoped_retry": {
+      "documents": 8,
+      "pages": 16,
+      "received": 14,
+      "expected_fields": 16,
+      "fields": {
+        "correct_located": 12,
+        "missing": 4
+      },
+      "attempts": 21,
+      "status": {
+        "succeeded": 6,
+        "partial": 2
+      },
+      "p95_s": 2.832
+    }
+  },
+  "pairs": [
+    {
+      "seed": 48000,
+      "sha256": "7658faa1935b736edebb45ef763513934cca155dc00e96f854525d16035110b0",
+      "fault": null,
+      "page_index": null,
+      "fail_first": 0,
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "7658faa1935b736edebb45ef763513934cca155dc00e96f854525d16035110b0",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 2.789
+      },
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "7658faa1935b736edebb45ef763513934cca155dc00e96f854525d16035110b0",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 2.184
+      }
+    },
+    {
+      "seed": 48001,
+      "sha256": "12e8b02973dd4477bf0cb7adedcbb40092e3c492eb777b8ce24ba7ecd4685124",
+      "fault": null,
+      "page_index": null,
+      "fail_first": 0,
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "12e8b02973dd4477bf0cb7adedcbb40092e3c492eb777b8ce24ba7ecd4685124",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 2.574
+      },
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "12e8b02973dd4477bf0cb7adedcbb40092e3c492eb777b8ce24ba7ecd4685124",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 3.693
+      }
+    },
+    {
+      "seed": 48002,
+      "sha256": "0a6ebbecef6a10bee80282568c6d224f0f03205534ade70cbc9689088bc6a913",
+      "fault": "ENGINE_UNAVAILABLE",
+      "page_index": 0,
+      "fail_first": 1,
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "0a6ebbecef6a10bee80282568c6d224f0f03205534ade70cbc9689088bc6a913",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 1.894
+      },
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "0a6ebbecef6a10bee80282568c6d224f0f03205534ade70cbc9689088bc6a913",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          2,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 26,
+          "settle": 26
+        },
+        "elapsed_s": 2.766
+      }
+    },
+    {
+      "seed": 48003,
+      "sha256": "5fed18ac87d09d1bd6630903dee80f53cf3c906d1c464e21521dda0c499c25e4",
+      "fault": "ENGINE_UNAVAILABLE",
+      "page_index": 1,
+      "fail_first": 1,
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "5fed18ac87d09d1bd6630903dee80f53cf3c906d1c464e21521dda0c499c25e4",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          2
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 26,
+          "settle": 26
+        },
+        "elapsed_s": 2.577
+      },
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "5fed18ac87d09d1bd6630903dee80f53cf3c906d1c464e21521dda0c499c25e4",
+        "received_pages": [
+          0
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 2.339
+      }
+    },
+    {
+      "seed": 48004,
+      "sha256": "9f3da16bb85d7aad87f3f23291c39b58f7fa62b9a8ac628f100dcc57ca8f433a",
+      "fault": "ENGINE_TIMEOUT",
+      "page_index": 0,
+      "fail_first": 1,
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "9f3da16bb85d7aad87f3f23291c39b58f7fa62b9a8ac628f100dcc57ca8f433a",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 1.897
+      },
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "9f3da16bb85d7aad87f3f23291c39b58f7fa62b9a8ac628f100dcc57ca8f433a",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          2,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 26,
+          "settle": 26
+        },
+        "elapsed_s": 2.524
+      }
+    },
+    {
+      "seed": 48005,
+      "sha256": "8ce08792507ea5dccfe1927f5f74090a438d8005cb10db54651b9350324855d1",
+      "fault": "ENGINE_TIMEOUT",
+      "page_index": 1,
+      "fail_first": 1,
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "8ce08792507ea5dccfe1927f5f74090a438d8005cb10db54651b9350324855d1",
+        "received_pages": [
+          0,
+          1
+        ],
+        "status": "succeeded",
+        "received": 2,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          2
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 26,
+          "settle": 26
+        },
+        "elapsed_s": 2.832
+      },
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "8ce08792507ea5dccfe1927f5f74090a438d8005cb10db54651b9350324855d1",
+        "received_pages": [
+          0
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "correct_located",
+          "amount": "correct_located"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 3.235
+      }
+    },
+    {
+      "seed": 48006,
+      "sha256": "6f41c3d24378038cbd14a8c3abdd11d4c79269782014ae1a72728f88e403ed0c",
+      "fault": "ENGINE_MALFORMED_RESPONSE",
+      "page_index": 0,
+      "fail_first": 1,
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "6f41c3d24378038cbd14a8c3abdd11d4c79269782014ae1a72728f88e403ed0c",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 1.919
+      },
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "6f41c3d24378038cbd14a8c3abdd11d4c79269782014ae1a72728f88e403ed0c",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 1.636
+      }
+    },
+    {
+      "seed": 48007,
+      "sha256": "1254080ede5dd64dfebdc626b46d3dd2aff363c8d16afec34a95a33c1f2b6aae",
+      "fault": "ENGINE_UNAVAILABLE",
+      "page_index": 0,
+      "fail_first": 2,
+      "scoped_retry": {
+        "version": "tesseract 4.1.1",
+        "source": "1254080ede5dd64dfebdc626b46d3dd2aff363c8d16afec34a95a33c1f2b6aae",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          2,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 26,
+          "settle": 26
+        },
+        "elapsed_s": 1.77
+      },
+      "control": {
+        "version": "tesseract 4.1.1",
+        "source": "1254080ede5dd64dfebdc626b46d3dd2aff363c8d16afec34a95a33c1f2b6aae",
+        "received_pages": [
+          1
+        ],
+        "status": "partial",
+        "received": 1,
+        "fields": {
+          "contract_no": "missing",
+          "amount": "missing"
+        },
+        "attempts": [
+          1,
+          1
+        ],
+        "budget": {
+          "limit_units": 5000,
+          "reserve": 21,
+          "settle": 21
+        },
+        "elapsed_s": 1.944
+      }
+    }
+  ]
+}

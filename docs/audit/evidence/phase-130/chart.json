@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic_regions_and_captions",
+  "engine": "4.4.6/basic-onnx/e4fc880d61ed/regions-4",
+  "image_sha256": "d5c0060c7588368fbea4d2051f76e5b2b0aeb5c4f1a259d4843984b33113bdd8",
+  "expected": 2,
+  "detected": 2,
+  "linked_exact_at_center": 2
+}

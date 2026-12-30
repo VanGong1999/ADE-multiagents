@@ -1,0 +1,21 @@
+{
+  "scope": "private_development",
+  "documents": 2,
+  "pages": 7,
+  "source_and_render_hashes_match": true,
+  "serialized_jobs": 2,
+  "engines": [
+    "E01",
+    "E04"
+  ],
+  "page_counts": {
+    "digits": 4,
+    "unverified": 1,
+    "different": 1,
+    "missing": 1
+  },
+  "table_counts": {},
+  "cny_counts": {
+    "both": 4
+  }
+}

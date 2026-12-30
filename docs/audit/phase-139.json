@@ -1,0 +1,25 @@
+{
+  "phase": 139,
+  "code": [
+    "1b80ff3",
+    "52b1e9f"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_RETRIEVAL",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 83,
+  "chrome_targeted": 4,
+  "pytest_targeted": 13,
+  "postgres_skipped": 1,
+  "package": "evidence/phase-139/package.json",
+  "existing_contract_transcripts": {
+    "files": 11,
+    "pages": 81,
+    "extra_pages": 38,
+    "queries": 77,
+    "displayed": 628,
+    "units": 628,
+    "no_matches": 28
+  }
+}

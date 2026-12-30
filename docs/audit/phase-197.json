@@ -1,0 +1,40 @@
+{
+  "phase": 197,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_E09_SYNTHETIC_AND_PRIVATE_FIRST_PAGE_RENDER",
+  "authorized_live": "NOT_RUN",
+  "table": {
+    "cells": 600,
+    "repeats": 8,
+    "same_bytes": true,
+    "calls": {
+      "before": 1200,
+      "after": 600
+    },
+    "median_ms": {
+      "before": 47.84,
+      "after": 27.4
+    }
+  },
+  "private_first_page_render": {
+    "equal": 11,
+    "median_ms": {
+      "196": 260.75,
+      "197": 252.88
+    },
+    "faster": 7
+  },
+  "package": "evidence/phase-197/package.json",
+  "release": "BLOCKED",
+  "mac_zip_synthetic": {
+    "layer_truncated": true,
+    "readings": [
+      "E04"
+    ],
+    "xlsx_fields_matched": [
+      "contract_no",
+      "amount"
+    ],
+    "offline_restart": "PASS"
+  }
+}

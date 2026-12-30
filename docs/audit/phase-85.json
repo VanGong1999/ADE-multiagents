@@ -1,0 +1,75 @@
+{
+  "phase": 85,
+  "mock": "PASS",
+  "offline_real": "CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "npm --prefix web test",
+      "exit": 0,
+      "passed": 61
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "npm --prefix web run typecheck",
+      "exit": 0
+    },
+    {
+      "command": "playwright test upload-check.spec.ts",
+      "exit": 0,
+      "passed": 1
+    },
+    {
+      "command": "playwright test production-ui.spec.ts -g 'mixed batch keeps|batch recovery preserves'",
+      "exit": 0,
+      "passed": 2
+    },
+    {
+      "command": "OMNIOCR_E2E_CPU=1 playwright test scan-preset.cpu.ts",
+      "exit": 1,
+      "note": "No contract fixture in CPU suite"
+    },
+    {
+      "command": "OMNIOCR_E2E_CPU=1 playwright test scan-preset.cpu.ts",
+      "exit": 1,
+      "note": "Browser did not expose multipart body"
+    },
+    {
+      "command": "OMNIOCR_E2E_CPU=1 playwright test scan-preset.cpu.ts",
+      "exit": 0,
+      "passed": 1,
+      "note": "Validated actual results from both jobs"
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase85/verify.py",
+      "exit": 0,
+      "images": 3,
+      "pdf": 1,
+      "grounded": 55,
+      "expected": 55
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase85-preview --report docs/audit/evidence/phase-85/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase85-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase85/check.py",
+      "exit": 0,
+      "http": 200
+    },
+    {
+      "command": "pytest -q tests/unit tests/contract tests/grounding tests/relations tests/test_paddle_mobile.py tests/test_mineru4.py",
+      "exit": 0,
+      "passed": 1081,
+      "skipped": 6,
+      "note": "Started on phase 85, reran affected CNY tests after phase 86 edits. No PostgreSQL DSN."
+    }
+  ]
+}

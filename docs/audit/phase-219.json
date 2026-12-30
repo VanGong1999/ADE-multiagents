@@ -1,0 +1,11 @@
+{
+  "phase": 219,
+  "mock": "PASS_REGRESSION",
+  "offline_real": "PASS_MAC_E04_SYNTHETIC_DEVELOPMENT_BATCHES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"passed": 386, "deselected": 1},
+  "development": {"documents": 24, "expected": 332, "exact": 332, "grounded": 332},
+  "reports": ["evidence/phase-219/first.json", "evidence/phase-219/second.json"],
+  "package": "evidence/phase-219/package.json"
+}

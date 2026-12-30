@@ -1,0 +1,12 @@
+{
+  "phase": 183,
+  "mock": "PASS_TARGETED",
+  "offline_real": "FAIL_PERFORMANCE",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 515, "deselected": 13, "warnings": 3},
+  "identical_render_outputs": {"synthetic": 12, "development": 11},
+  "performance": "evidence/phase-183/performance.json",
+  "package": "evidence/phase-183/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

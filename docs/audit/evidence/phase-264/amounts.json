@@ -1,0 +1,219 @@
+{
+  "development": [
+    {
+      "dpi": 180,
+      "extract_before": {
+        "missing": 8
+      },
+      "extract_after": {
+        "match": 6,
+        "mismatch": 1,
+        "unreadable": 1
+      },
+      "jpeg": 80,
+      "heads": 8,
+      "before": 0,
+      "after": 8,
+      "attempts": 8,
+      "changed": 8,
+      "regressions": 0
+    },
+    {
+      "dpi": 200,
+      "extract_before": {
+        "match": 6,
+        "mismatch": 1,
+        "unreadable": 1
+      },
+      "extract_after": {
+        "match": 6,
+        "mismatch": 1,
+        "unreadable": 1
+      },
+      "jpeg": 90,
+      "heads": 8,
+      "before": 8,
+      "after": 8,
+      "attempts": 0,
+      "changed": 0,
+      "regressions": 0
+    },
+    {
+      "dpi": 250,
+      "extract_before": {
+        "missing": 8
+      },
+      "extract_after": {
+        "match": 5,
+        "mismatch": 1,
+        "missing": 1,
+        "unreadable": 1
+      },
+      "jpeg": 75,
+      "heads": 8,
+      "before": 0,
+      "after": 7,
+      "attempts": 7,
+      "changed": 7,
+      "regressions": 0
+    }
+  ],
+  "cli": {
+    "pdf263": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "mismatch",
+        "actual": "mismatch",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      }
+    ],
+    "scan263": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "unresolved",
+        "disposition": "missing"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "unresolved",
+        "disposition": "missing"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "mismatch",
+        "actual": "unresolved",
+        "disposition": "missing"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-10",
+        "expected": "match",
+        "actual": "unresolved",
+        "disposition": "missing"
+      }
+    ],
+    "pdf264": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "mismatch",
+        "actual": "mismatch",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      }
+    ],
+    "scan264": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "unresolved",
+        "disposition": "missing"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "unresolved",
+        "disposition": "missing"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "mismatch",
+        "actual": "mismatch",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-11",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      }
+    ],
+    "pdf264b": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "mismatch",
+        "actual": "mismatch",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      }
+    ],
+    "scan264b": [
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "mismatch",
+        "actual": "mismatch",
+        "disposition": "needs_review"
+      },
+      {
+        "engine": "PP-OCRv5_mobile/e6f4fa85+ed152b8b/local-12",
+        "expected": "match",
+        "actual": "match",
+        "disposition": "needs_review"
+      }
+    ]
+  }
+}

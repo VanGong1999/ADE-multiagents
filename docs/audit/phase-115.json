@@ -1,0 +1,65 @@
+{
+  "phase": 115,
+  "code": "intermediate working tree",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PARTIAL",
+  "authorized_live": "NOT_RUN",
+  "release": "SUPERSEDED",
+  "commands": [
+    {
+      "command": "pytest -q -m \"not pg\" tests/integration/test_review_handoff.py -k wrapped_digits",
+      "exit_code": 1,
+      "result": "before change, missing clue"
+    },
+    {
+      "command": "pytest -q -m \"not pg\" tests/integration/test_review_handoff.py -k \"wrapped_digits or split_amount\"",
+      "exit_code": 0,
+      "result": "3 passed"
+    },
+    {
+      "command": "pytest -q -m \"not live and not pg\" tests/unit/test_review_clues.py tests/unit/test_service_clause.py tests/unit/test_amended_price.py tests/integration/test_review_handoff.py",
+      "exit_code": 0,
+      "result": "56 passed, 8 deselected"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "python var/phase115/exp.py",
+      "exit_code": 0,
+      "result": "18 whole line attempts"
+    },
+    {
+      "command": "python var/phase115/prefix.py",
+      "exit_code": 0,
+      "result": "48 prefix attempts"
+    },
+    {
+      "command": "python var/phase115/padding.py",
+      "exit_code": 0,
+      "result": "210 full line variants"
+    },
+    {
+      "command": "bash var/phase115/buildverify.sh",
+      "exit_code": 0,
+      "result": "HTTP 200"
+    },
+    {
+      "command": "bash var/phase115/runlive.sh",
+      "exit_code": 1,
+      "result": "pending review list, target not found on first page"
+    },
+    {
+      "command": "bash var/phase115/runlive.sh",
+      "exit_code": 1,
+      "result": "amount alerts view, missing amount outside alert scope"
+    }
+  ]
+}

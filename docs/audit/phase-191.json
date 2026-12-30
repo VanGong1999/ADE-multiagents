@@ -1,0 +1,11 @@
+{
+  "phase": 191,
+  "mock": "PASS_TARGETED",
+  "offline_real": "MACOS_CPU_SYNTHETIC_PDF_PNG",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 8},
+  "package": "evidence/phase-191/package.json",
+  "sdk": {"inputs": 2, "xlsx_reopened": 2, "existing_preserved": true, "matched_normalized_fields": 12, "checked_fields": 12},
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

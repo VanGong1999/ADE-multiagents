@@ -1,0 +1,10 @@
+{
+  "phase":239,
+  "mock":"PASS_LAUNCHER_AND_OFFLINE_PROBE_GUARDS",
+  "offline_real":"PASS_MAC_CROSS_VOLUME_COPY_SSD_PREFLIGHT_RESTART_CHROME_BATCH",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "copy":{"entries":5452,"symlinks":3,"source_retained":true,"workspace_unchanged_by_probe":true},
+  "regression":{"passed":39,"jobs":3,"fields":12,"references":12,"readings":32,"anchors":16},
+  "package":"evidence/phase-239/package.json"
+}

@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "pages": [
+    {"rows": [["9", "钢管", "3", "300.00", "39.00"], ["10", "阀门", "1", "120.00", "15.60"]]},
+    {"repeated_header": true, "rows": [["", "（规格续）", "", "", ""], ["11", "法兰", "4", "80.00", "10.40"]]}
+  ],
+  "expect": {"source_rows": 4, "broken_rows": 1},
+  "negative": "the broken row is reported, not merged into row 10"
+}

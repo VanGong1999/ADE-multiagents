@@ -1,0 +1,12 @@
+{
+  "phase": 182,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED_OCR_AND_LOCAL_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python_passed": 806, "deselected": 13, "warnings": 1},
+  "development_replay": {"documents": 11, "pages": 81, "unchanged": 33, "compared": 33},
+  "limit_warning": {"paired": true, "single": true, "search_api_synthetic": true},
+  "package": "evidence/phase-182/package.json",
+  "independent_contract_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

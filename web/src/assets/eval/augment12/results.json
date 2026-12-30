@@ -1,0 +1,897 @@
+{
+  "scope": "synthetic development only",
+  "version": "tesseract 4.1.1",
+  "options": {
+    "native_text": "off",
+    "languages": "auto",
+    "dpi": 300,
+    "schema": {
+      "template": "purchase_contract"
+    }
+  },
+  "manifest": "f38f786007e36293d1346e8293ecef5f9469e2bfdc6e3d774d2e3dbd11dd3ac3",
+  "rows": [
+    {
+      "source": 570000,
+      "variant": "original",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "774f4c5383fd6a99dee084b6bbfb06764bc69e795782b6e5a856225b7f8032ea",
+      "params": {},
+      "preview": "contract_aug12-570000-original.png",
+      "preview_sha256": "9a0542061d5c06add81a603dcf93d26dc1a0fe89e2500028a1c439bb9a046975",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "gaussian_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "7ec5f02a6a32e5ba963d928386db586051e64bc07f918f4b534f12b639c24f13",
+      "params": {
+        "sigma": 3.2
+      },
+      "preview": "contract_aug12-570000-gaussian_blur.png",
+      "preview_sha256": "c8bdc78bfd326424e0a6f60dcd2d736c2f7f96c456de4a76c83ab88e095f1503",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "motion_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "20e1fc73c8e8b4c4941446e069c463755616403ae45703f37e725d96da0861e0",
+      "params": {
+        "length": 25
+      },
+      "preview": "contract_aug12-570000-motion_blur.png",
+      "preview_sha256": "a24217542066bf400ea716c01091288cd278d7ce90f3d4a00c984c40c12dbf4c",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "jpeg",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "977df8e66af5c766188029b0074207f5c04e6afa743090ccd8d1f7d732e2ea45",
+      "params": {
+        "q": 12
+      },
+      "preview": "contract_aug12-570000-jpeg.png",
+      "preview_sha256": "dc0db03eb378fcf95103ccf92305400661166f8e8c4eb644a116fa2b8b402b80",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "rotation",
+      "dpi": 300,
+      "size": [
+        2662,
+        3634
+      ],
+      "sha256": "c201f7c17c858def0997c4ee4f972a54f12cc648ee98f0017ea53521dc957d94",
+      "params": {
+        "deg": 3.0
+      },
+      "preview": "contract_aug12-570000-rotation.png",
+      "preview_sha256": "4f9a51255c81419f536f7bc577a12740432f7d9ed0f2b9f6e91e3d772db7d85b",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "perspective",
+      "dpi": 300,
+      "size": [
+        3533,
+        4560
+      ],
+      "sha256": "9b33c12e6278ccdacdb6275bd0be61db56c37f809d4daa17f2adeeac26302076",
+      "params": {
+        "inset": 0.1
+      },
+      "preview": "contract_aug12-570000-perspective.png",
+      "preview_sha256": "e9903e045e100dacedbc53a58707f62ca02e68e02b8bc0faa195b9f2fd5acd66",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "gaussian_noise",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "bbd0f2c7a4149edfcd1eeeee9ca6ea73a78bb9cd93631f3468d8e11ca155aedf",
+      "params": {
+        "sigma": 18.0,
+        "noise_seed": 570000,
+        "strip": 128
+      },
+      "preview": "contract_aug12-570000-gaussian_noise.png",
+      "preview_sha256": "95bb4e619761f106dbe0132132d9f284661a86e7f95ea2020a0f0e2b56c97375",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "shadow",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "ed1eda184f04a37ecf361223df815d3e9cbbe2145a60fc566a45465ae3c86913",
+      "params": {
+        "strength": 0.6
+      },
+      "preview": "contract_aug12-570000-shadow.png",
+      "preview_sha256": "47792153b0416c81abf0d04d4ac27ac0febb5df43d5b2c3fb7b60f0588162276",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "low_contrast",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "1c091692b7704bf52992dfc773922127613261585d2d278421f17aaf9162ef10",
+      "params": {
+        "lo": 155,
+        "hi": 248
+      },
+      "preview": "contract_aug12-570000-low_contrast.png",
+      "preview_sha256": "5cf07ecbde6deeb1d0c9d952c20d594412d123ad7ce065aa9b4803b2564f8111",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "occlusion",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "b05ec9fad77f9db26c4746feecefeeb615e418531dca2f7895691e46791206b9",
+      "params": {
+        "box_frac": [
+          0.11930673115679162,
+          0.23802736602052452,
+          0.34260378879484077,
+          0.25684150513112886
+        ]
+      },
+      "preview": "contract_aug12-570000-occlusion.png",
+      "preview_sha256": "5cefc40dc011a04d83050d984ccfedd47fba43fe0fdbedbb476ded41e32ead8a",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "masked"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "downsampling",
+      "dpi": 60,
+      "size": [
+        496,
+        701
+      ],
+      "sha256": "799d947a96ffad8b44ed8f2ecaa30f66d564e420e7a56d8209a12cf5fc52bb92",
+      "params": {
+        "factor": 0.2,
+        "effective_dpi": 60
+      },
+      "preview": "contract_aug12-570000-downsampling.png",
+      "preview_sha256": "426afed5302f43db1111d8cbfcc42073575de70d44bf1a49d3db2c29271d14d2",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "watermark",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "895bb5b180b382c4786653e142f2fb0121f25fb082f27c99f13e17eeb0df0e35",
+      "params": {
+        "text": "SAMPLE",
+        "origin_px": [
+          220,
+          723
+        ],
+        "width": 850,
+        "height": 340
+      },
+      "preview": "contract_aug12-570000-watermark.png",
+      "preview_sha256": "7b1b56649ef7073e37301a56fc5376dbb11387ffe071e640dca9781941b6d234",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570000,
+      "variant": "stamp",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "ced56b5db1ab83dc5990fa74a62a6942639244eaae4405029a66602335967cfa",
+      "params": {
+        "center": [
+          0.2309552599758162,
+          0.24743443557582667
+        ],
+        "color_bgr": [
+          40,
+          40,
+          220
+        ]
+      },
+      "preview": "contract_aug12-570000-stamp.png",
+      "preview_sha256": "e87a8792f0b123358e72a3a32b25fafaff8e63f3eea873bb54290f104bd5f2fc",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "original",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "ca8a69f89340f7773bda71b6621fc914ee0c314d28f9080a2e64217b08222496",
+      "params": {},
+      "preview": "contract_aug12-570001-original.png",
+      "preview_sha256": "6abfdf8cd0142644de14e0290af79538cb75b3d456a079f45cdacf3127cc4570",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "gaussian_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "68b0d3b88eb371889e3436a49d0898771d2866cf134de33e48f3a3743a931735",
+      "params": {
+        "sigma": 3.2
+      },
+      "preview": "contract_aug12-570001-gaussian_blur.png",
+      "preview_sha256": "84ec9428f2fc76bf143f397e782cd7d022f788e67f4310f277f4ed8daad3d9b9",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "motion_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "3b01c1d13c15a7f66cc120da7f294089995790085ef4787fffb6a5c9ff6f630c",
+      "params": {
+        "length": 25
+      },
+      "preview": "contract_aug12-570001-motion_blur.png",
+      "preview_sha256": "5b1d8e4062e5f56c13b38c7ac49d10e0bf4ffe90dbf73ab55ec749c9bbedd039",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "jpeg",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "6bdf884a50a3b5dc904293c03917475eec11a72c4b21c3f9e01672cd45a1fe35",
+      "params": {
+        "q": 12
+      },
+      "preview": "contract_aug12-570001-jpeg.png",
+      "preview_sha256": "08b3827741fd5e6778b4ec1771d7975ef4d5db6d97824151e833ab8dcac61c35",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "rotation",
+      "dpi": 300,
+      "size": [
+        2662,
+        3634
+      ],
+      "sha256": "8aa077d04d0c7c9fa67449571ebe490d0a80f56a2f8f8b20d4f18d9f31ae5584",
+      "params": {
+        "deg": 3.0
+      },
+      "preview": "contract_aug12-570001-rotation.png",
+      "preview_sha256": "31fc3df84cb6830472a19a84951651718e40138f91bb311ce8f8592eff75a008",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "perspective",
+      "dpi": 300,
+      "size": [
+        3533,
+        4560
+      ],
+      "sha256": "37cba3b3c824f2303523ce6e6f14703862ac3057decf37eaaccf8021312ddcf9",
+      "params": {
+        "inset": 0.1
+      },
+      "preview": "contract_aug12-570001-perspective.png",
+      "preview_sha256": "6dd2344dec9f60bf59530da58b26a6933a069c6b8ca2464ad885748fa34744e8",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "gaussian_noise",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "0ef57868821f320e97dda8333baa2ea7ce7d68f75fe808cf7b3b63298954e241",
+      "params": {
+        "sigma": 18.0,
+        "noise_seed": 570001,
+        "strip": 128
+      },
+      "preview": "contract_aug12-570001-gaussian_noise.png",
+      "preview_sha256": "164a9cf5a831c4f0eab1c4de7dfe4146c732762d0bd4f571c5d88e728d81989f",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "shadow",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "c66acf2f7cbbcecd1afd57a226e67e84d0e128dd422485bb153f5f93969bb6e3",
+      "params": {
+        "strength": 0.6
+      },
+      "preview": "contract_aug12-570001-shadow.png",
+      "preview_sha256": "a28c309162b0f31f16f6dee50fa06093f442eed956d223056f4f609ea8f6cf1c",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "low_contrast",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "56fb51863d21ef89b4ff2b3bc7c612c0b79556638b7a407bc58c025e2af61287",
+      "params": {
+        "lo": 155,
+        "hi": 248
+      },
+      "preview": "contract_aug12-570001-low_contrast.png",
+      "preview_sha256": "def38a8996755380a69eabb8d9de3059147a4794e46f1b83375a41f3d926fd80",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "occlusion",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "15e2d9eb797a163f0ebf4d88a119e3bca5baafde5a5557b40055964f2867984b",
+      "params": {
+        "box_frac": [
+          0.11930673115679162,
+          0.23802736602052452,
+          0.34260378879484077,
+          0.25684150513112886
+        ]
+      },
+      "preview": "contract_aug12-570001-occlusion.png",
+      "preview_sha256": "5cefc40dc011a04d83050d984ccfedd47fba43fe0fdbedbb476ded41e32ead8a",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "masked"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "downsampling",
+      "dpi": 60,
+      "size": [
+        496,
+        701
+      ],
+      "sha256": "a9404f388382379d866dd5b618c5bdc07a5b1495e208c0a12dcac3b51faf9c52",
+      "params": {
+        "factor": 0.2,
+        "effective_dpi": 60
+      },
+      "preview": "contract_aug12-570001-downsampling.png",
+      "preview_sha256": "5b1abc0350fe8414bdc1aa64a02c4869a795d2d9e5a3fe90432d4d7592f0ebaf",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "watermark",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "359c09917e4fc4ad514184ebf5cba335bbf41722930d5c3bca548873141e7cd5",
+      "params": {
+        "text": "SAMPLE",
+        "origin_px": [
+          220,
+          723
+        ],
+        "width": 850,
+        "height": 340
+      },
+      "preview": "contract_aug12-570001-watermark.png",
+      "preview_sha256": "4906c3dc437a891c9fdebd13bb9995908d368486432ded12ac36552ffebd5ddd",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570001,
+      "variant": "stamp",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "7131962023a77094879b43dcf196193f42db62354928ab2311bf24f567272a13",
+      "params": {
+        "center": [
+          0.2309552599758162,
+          0.24743443557582667
+        ],
+        "color_bgr": [
+          40,
+          40,
+          220
+        ]
+      },
+      "preview": "contract_aug12-570001-stamp.png",
+      "preview_sha256": "dd9d967226deffc66eeac3e80b0a9ceea665837497ba083d4a004e11362b811b",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "original",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "f6b793e9229393577cf30f5210c31221f0f7a650014d67288d2a8cabed6adb65",
+      "params": {},
+      "preview": "contract_aug12-570002-original.png",
+      "preview_sha256": "1ff3a41ec0f2fdeb26c492d1fd415f363daa0644609f9ff411f2215f05f4aa94",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "gaussian_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "43bde4a50ed022c09b516bb709acc059511bf76bf14dc00f228762df049d4f33",
+      "params": {
+        "sigma": 3.2
+      },
+      "preview": "contract_aug12-570002-gaussian_blur.png",
+      "preview_sha256": "4748dc0ef3623fbe27d2d8ebc1e0758cb8bbb21200eca58651413f1b4f6d3849",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "motion_blur",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "8471bd73ab509acd93cc8cd8c71bc96ce802b8b6c9eb6dc84d46c9eadc80e853",
+      "params": {
+        "length": 25
+      },
+      "preview": "contract_aug12-570002-motion_blur.png",
+      "preview_sha256": "653e742215371d7de7d34b2458d917f06a033177ecbfc2fb2ad954c96762ef40",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "jpeg",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "b0841a4e9f539865e788b8169eb0cdd4416871dd98cf3a5a0f4019a20383e8c1",
+      "params": {
+        "q": 12
+      },
+      "preview": "contract_aug12-570002-jpeg.png",
+      "preview_sha256": "fa66015fb2ebb87fd1b105559143e3c8b6df38e02180589c86efc230047f21c5",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "rotation",
+      "dpi": 300,
+      "size": [
+        2662,
+        3634
+      ],
+      "sha256": "a80dfa6580a91b3b7159a738c4bcd86908ac3ed81f52deaf1a027012fdcb1cba",
+      "params": {
+        "deg": 3.0
+      },
+      "preview": "contract_aug12-570002-rotation.png",
+      "preview_sha256": "bfc005cce309c6eca682eba1bcf0f164b695a8edcc33534362ac77ab3aa94e90",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "perspective",
+      "dpi": 300,
+      "size": [
+        3533,
+        4560
+      ],
+      "sha256": "f50aff8c783ce18250aadc81f2f8f8c83ddf51d4f7c5b162b212437690390132",
+      "params": {
+        "inset": 0.1
+      },
+      "preview": "contract_aug12-570002-perspective.png",
+      "preview_sha256": "5eced1fbbc0e8cd6f2a3d8b3522216503e90b8f5dc510ef10a979a44546a9c39",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "gaussian_noise",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "9b6d5421797ced50525ce7fbe9b61be936025dac4612b9afbf4593cea33e55f1",
+      "params": {
+        "sigma": 18.0,
+        "noise_seed": 570002,
+        "strip": 128
+      },
+      "preview": "contract_aug12-570002-gaussian_noise.png",
+      "preview_sha256": "80a2ae17a9fb251ae5a1353b968d6cb03d6a5c1a7c7a8f73c307cf1fb9b36ab8",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "shadow",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "257d140cc71853ebc109bfa3d5566984396d060d18b602f6d722acfa3b61db1d",
+      "params": {
+        "strength": 0.6
+      },
+      "preview": "contract_aug12-570002-shadow.png",
+      "preview_sha256": "8638c3d4eacbb32a5edef94650e77048518a45a4da1f63de8e92e289399305e4",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "low_contrast",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "a3fd0bc72b1a01d7319aaf7fbb6d57871c45443395bf4a4b6c3ab0469e1d0466",
+      "params": {
+        "lo": 155,
+        "hi": 248
+      },
+      "preview": "contract_aug12-570002-low_contrast.png",
+      "preview_sha256": "9074b1e5f418eb64affcfbb7631e73ecaeb3334e096ac534c5965c60c926cc3e",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "occlusion",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "cda211cc69c15ac3779f2412af42e694a4ae0286587c6abcc2da52808faecab7",
+      "params": {
+        "box_frac": [
+          0.11930673115679162,
+          0.23802736602052452,
+          0.34260378879484077,
+          0.25684150513112886
+        ]
+      },
+      "preview": "contract_aug12-570002-occlusion.png",
+      "preview_sha256": "5cefc40dc011a04d83050d984ccfedd47fba43fe0fdbedbb476ded41e32ead8a",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "masked"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "downsampling",
+      "dpi": 60,
+      "size": [
+        496,
+        701
+      ],
+      "sha256": "0b46d874102cc82bc13373b0f06fd58e8b6d5389a995ac426c7f48849ec66779",
+      "params": {
+        "factor": 0.2,
+        "effective_dpi": 60
+      },
+      "preview": "contract_aug12-570002-downsampling.png",
+      "preview_sha256": "c2158dc916c08aabf857e9b42bcb56149ece269f70499c573a383e2546bd660c",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "watermark",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "4c9351ed4532059bfffe73182a0e206fe656ee15f143801f56d69fcf930e9429",
+      "params": {
+        "text": "SAMPLE",
+        "origin_px": [
+          220,
+          723
+        ],
+        "width": 850,
+        "height": 340
+      },
+      "preview": "contract_aug12-570002-watermark.png",
+      "preview_sha256": "26fcfb2708deaa96a2b6668fb31d6636cbe62c94f56943f76c0e310deb249944",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "accepted": 0
+    },
+    {
+      "source": 570002,
+      "variant": "stamp",
+      "dpi": 300,
+      "size": [
+        2481,
+        3508
+      ],
+      "sha256": "3a0ea0a9f98aa685f8c6e43b463b7191e7efa63348955f61d97b9615d3426b92",
+      "params": {
+        "center": [
+          0.2309552599758162,
+          0.24743443557582667
+        ],
+        "color_bgr": [
+          40,
+          40,
+          220
+        ]
+      },
+      "preview": "contract_aug12-570002-stamp.png",
+      "preview_sha256": "dc35ec886485ab3cff7ceb47598f9fb97f6f96d450f5ab9380960f08f2fdc9f6",
+      "status": "succeeded",
+      "fields": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "accepted": 0
+    }
+  ]
+}

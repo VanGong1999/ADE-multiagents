@@ -1,0 +1,30 @@
+{
+  "receipts": [
+    {
+      "pages": 1,
+      "dual_ocr_pages": 1,
+      "engine_pages": {
+        "E04": 1,
+        "E09": 1
+      }
+    },
+    {
+      "pages": 3,
+      "dual_ocr_pages": 2,
+      "engine_pages": {
+        "E04": 2,
+        "E09": 2
+      },
+      "issues": {
+        "affected": 1,
+        "failed": 0,
+        "empty": 1,
+        "unread": 1
+      }
+    }
+  ],
+  "selected": "unread",
+  "file_count": 1,
+  "page": 2,
+  "after_clear": 3
+}

@@ -1,0 +1,19 @@
+{
+  "phase": 146,
+  "code": ["27f33a3"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_MACOS_CPU_LIBREOFFICE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest_targeted": 40,
+  "web_unit": 30,
+  "installed_chrome": {
+    "extensions": ["docx", "xlsx", "pptx", "pdf"],
+    "uploaded_pages": 7,
+    "verified_original_digests": 4,
+    "succeeded": 4,
+    "searchable_pdf_exports": 3,
+    "checked_text_and_raster_pages": 6
+  },
+  "package": "evidence/phase-146/package.json"
+}

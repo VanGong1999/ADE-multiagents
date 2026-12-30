@@ -1,0 +1,15 @@
+{
+  "phase": 175,
+  "mock": "NOT_RUN",
+  "offline_real": "PASS_LOCAL_SOURCE_SCREEN_ONLY",
+  "authorized_live": "NOT_RUN",
+  "manifests": 9,
+  "prior_exclusions": 11,
+  "development": {"documents": 13, "pages": 88},
+  "candidates": {"documents": 12, "pages": 182},
+  "shared_file_digests": 0,
+  "sampled_pages": 74,
+  "pairs": {"across_groups": 156, "within_candidates": 66, "sharing_exact_sampled_pixels": 0},
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

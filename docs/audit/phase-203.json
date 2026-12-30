@@ -1,0 +1,19 @@
+{
+  "phase": 203,
+  "mock": "PASS_REVIEW_AND_EXPORT",
+  "offline_real": "PASS_INSTALLED_MAC_REVIEW_EXISTING_DEVELOPMENT_RESULTS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "test_results": {
+    "backend_passed": 54,
+    "backend_deselected": 18,
+    "citation_workbook_recheck": 1,
+    "web_passed": 116
+  },
+  "browser": {
+    "agree_selection_and_clear": true,
+    "separator_selection_unavailable": true,
+    "private_decisions_submitted": 0
+  },
+  "package": "evidence/phase-203/package.json"
+}

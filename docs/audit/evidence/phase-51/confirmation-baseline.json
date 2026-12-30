@@ -1,0 +1,230 @@
+{
+  "series": "confirmation",
+  "mode": "baseline",
+  "upright": false,
+  "version": "tesseract 4.1.1",
+  "scope": "synthetic CPU scans, fixed templates, 250 DPI, no native text",
+  "rows": [
+    {
+      "seed": 674021,
+      "format": "png",
+      "label": "purchase_contract",
+      "source": "8017e04a45d2fcc58f7621eba74636e52803bd44d91a6e035abf6fdd521abda2",
+      "skew": 1.5,
+      "template": true,
+      "fields": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "78cdcaef3954d1b6bc7e66592f75f60234f0d1350537acaa14f463006c87eaa0",
+      "accepted": 0
+    },
+    {
+      "seed": 674022,
+      "format": "png",
+      "label": "vat_invoice",
+      "source": "eb080166af0e061b21ff0b70b85fda71a8ff81ad25ccde7b3eeb0ca48fb2ec94",
+      "skew": -3.2,
+      "template": true,
+      "fields": {
+        "invoice_no": "held",
+        "total": "exact"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "c26aabb25a76913d77ac2dee4d1beeb47956b38a2e9339b50771366b44190230",
+      "accepted": 0
+    },
+    {
+      "seed": 674023,
+      "format": "png",
+      "label": "purchase_receipt",
+      "source": "ea53d60a4e5eef3871812746e8391a86b0c67b05964c21aa7c1d4f442b40e1fa",
+      "skew": 5.8,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "16a0e002463f5b5f576eab2e0f8b3fb78ff8d1cf47c748f2a303f4fcb546a39e",
+      "accepted": 0
+    },
+    {
+      "seed": 674024,
+      "format": "png",
+      "label": "purchase_receipt",
+      "source": "bc54a0cb34be3881b57845357a408249cb4770259bff221d40f3763a83c152ba",
+      "skew": -7.0,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "d7889f4e02c63881fde7b5532a0bbd7972268cde09c9f9ee13a297014ec23315",
+      "accepted": 0
+    },
+    {
+      "seed": 674025,
+      "format": "jpeg",
+      "label": "purchase_contract",
+      "source": "c5daacd9c44cf67d86ec8972b9ed533b77b17f03af3c68b5605caead2aa810c3",
+      "skew": -4.5,
+      "template": true,
+      "fields": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "259edb4c612b2a8692d7647b6eaf1dffd8d6888942a9a8533dbb2a5f6928e1df",
+      "accepted": 0
+    },
+    {
+      "seed": 674026,
+      "format": "jpeg",
+      "label": "vat_invoice",
+      "source": "abc507085240749f1ba68ebf5e1a9236723a925c10620d279f839a1ac7e98b39",
+      "skew": 2.3,
+      "template": true,
+      "fields": {
+        "invoice_no": "exact",
+        "total": "exact"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "4d5e97277c6547111a02350ca37857ce27e59af79f11ce6ca8c1378ae28c792d",
+      "accepted": 0
+    },
+    {
+      "seed": 674027,
+      "format": "jpeg",
+      "label": "purchase_receipt",
+      "source": "6c72341cf66e3636a44095739a1de45a801fed51c91dd9498afe9b4ccc3ff376",
+      "skew": -6.1,
+      "template": true,
+      "fields": {
+        "receipt_no": "held",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "50c9d008a525c5506accde7df22c02ba605e018e249225c924ec0ec88e5d915c",
+      "accepted": 0
+    },
+    {
+      "seed": 674028,
+      "format": "jpeg",
+      "label": "purchase_receipt",
+      "source": "1a87c67249253fa117611410de9de12bca6b824be2e43d83c5f4ad55f74c3ddb",
+      "skew": 3.5,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "982e478b697037a06d1059a3f2c1206d318b1ce5b54d318916691d682b351e57",
+      "accepted": 0
+    },
+    {
+      "seed": 674029,
+      "format": "pdf",
+      "label": "purchase_contract",
+      "source": "5d42cb8a5823b8fac8fb500ee2de623725f1bf541a88ced04568511daaf97147",
+      "skew": 8.0,
+      "template": true,
+      "fields": {
+        "contract_no": "wrong",
+        "amount": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "f6d3e1cb4e063a33a5e7671a462217fef74953c594cb9e40614d2406329b8ec2",
+      "accepted": 0
+    },
+    {
+      "seed": 674030,
+      "format": "pdf",
+      "label": "vat_invoice",
+      "source": "3b9998624c9a06b4f82fb4fb5a9372376506fc7773301c3589a590c767886fd9",
+      "skew": -2.2,
+      "template": true,
+      "fields": {
+        "invoice_no": "exact",
+        "total": "exact"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "0d0a8170ead9c47ff765a1c87bea3145f59ce4914f285337bb4bd0a20c3d9331",
+      "accepted": 0
+    },
+    {
+      "seed": 674031,
+      "format": "pdf",
+      "label": "purchase_receipt",
+      "source": "a599637e976f1d693a69853676ac39e52aa32c32e85ecc900c7a956678f65138",
+      "skew": -4.1,
+      "template": true,
+      "fields": {
+        "receipt_no": "exact",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "b92a1038b92fcdddbea5f1c608bf350df2f189fada4e20229e963720063d5fc1",
+      "accepted": 0
+    },
+    {
+      "seed": 674032,
+      "format": "pdf",
+      "label": "purchase_receipt",
+      "source": "240808a0831a42ed372aec0c6f5895366d6584d430766c6ccfcfb9e546253f0b",
+      "skew": 5.0,
+      "template": true,
+      "fields": {
+        "receipt_no": "held",
+        "subtotal": "held",
+        "total": "held"
+      },
+      "reason": null,
+      "correction": null,
+      "original": null,
+      "render": "0570ebb20a3d5bbd2e46a4906906ede20274ceed16ca1bf2d77aaa3e05b879d4",
+      "accepted": 0
+    }
+  ],
+  "totals": {
+    "samples": 12,
+    "templates": 12,
+    "targets": 30,
+    "exact": 12,
+    "wrong": 1,
+    "unlocated": 0,
+    "held": 17,
+    "corrected": 0,
+    "accepted": 0
+  }
+}

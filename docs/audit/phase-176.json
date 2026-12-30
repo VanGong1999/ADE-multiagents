@@ -1,0 +1,13 @@
+{
+  "phase": 176,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_XFUND_DEVELOPMENT_PAIRED",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python_fusion_and_ocr": 137, "python_final_overlapping": 67, "web": 112, "chrome": 2},
+  "before": "evidence/phase-176/paired.json",
+  "after": "evidence/phase-176/guarded.json",
+  "package": "evidence/phase-176/package.json",
+  "critical_field_auto_accept": false,
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

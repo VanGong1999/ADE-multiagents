@@ -1,0 +1,14 @@
+{
+  "scope": "synthetic_clean_source_checkout",
+  "engine": "E04",
+  "documents": 2,
+  "pages": 3,
+  "template_fields": 12,
+  "unrequested_item_labels": 2,
+  "normalized_exact": 12,
+  "located_raw": 12,
+  "serial": true,
+  "local_links": 254,
+  "axe_views": 18,
+  "axe_violations": 0
+}

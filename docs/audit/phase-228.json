@@ -1,0 +1,10 @@
+{
+  "phase": 228,
+  "mock": "PASS_CONTRACT_DATE_ROLE_AND_REVIEW",
+  "offline_real": "PASS_MAC_E04_SYNTHETIC_BATCH_AND_DEVELOPMENT_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"passed":409},
+  "reports": ["evidence/phase-228/before.json", "evidence/phase-228/after.json", "evidence/phase-228/replay.json"],
+  "package": "evidence/phase-228/package.json"
+}

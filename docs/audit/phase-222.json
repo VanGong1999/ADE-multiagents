@@ -1,0 +1,10 @@
+{
+  "phase": 222,
+  "mock": "PASS_PAGE_MEMORY_CACHE_AND_REGRESSIONS",
+  "offline_real": "PASS_MAC_DUAL_E04_E09_AND_PACKAGE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "test_runs_overlapping": [151, 18, 15, 5],
+  "reports": ["evidence/phase-222/pages.json", "evidence/phase-222/cache.json", "evidence/phase-222/dual.json"],
+  "package": "evidence/phase-222/package.json"
+}

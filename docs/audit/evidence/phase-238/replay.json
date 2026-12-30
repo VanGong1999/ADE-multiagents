@@ -1,0 +1,16 @@
+{
+  "private_development": {
+    "pages": 88,
+    "documents": 13,
+    "fields": 78,
+    "source": 60,
+    "references": 60
+  },
+  "synthetic_tables": {
+    "pages": 3,
+    "documents": 3,
+    "fields": 18,
+    "source": 18,
+    "references": 18
+  }
+}

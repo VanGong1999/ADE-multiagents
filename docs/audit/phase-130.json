@@ -1,0 +1,20 @@
+{
+  "phase":130,
+  "code":["220d3b6","9e85283","a39211d"],
+  "mock":"PASS_TARGETED",
+  "offline_real":"PASS_MINERU_CHART_SMOKE",
+  "authorized_live":"NOT_RUN",
+  "release":"LOCAL_PREVIEW",
+  "commands":[
+    {"command":"python -m pytest -q tests/test_mineru4.py -k chart","exit_code":1,"result":"2 failures before change"},
+    {"command":"python -m pytest -q tests/grounding/test_visual_elements.py -k chart","exit_code":1,"result":"6 failures before change"},
+    {"command":"python -m pytest -q tests/test_mineru4.py tests/grounding/test_visual_elements.py tests/unit/test_mineru_memory.py tests/unit/test_export_formats.py","exit_code":0,"result":"49 passed"},
+    {"command":"npm --prefix web run build","exit_code":0},
+    {"command":"npm --prefix web test","exit_code":0,"result":"80 passed"},
+    {"command":"bash var/phase130/check.sh","exit_code":0,"result":"4 passed"},
+    {"command":"bash var/phase130/buildverify.sh","exit_code":0},
+    {"command":"bash var/phase130/browser.sh","exit_code":1,"result":"disabled PDF layer selector in harness"},
+    {"command":"bash var/phase130/browser.sh","exit_code":0,"result":"5 results, 1 match, source overlay visible"},
+    {"command":"bash var/phase130/checkchart.sh","exit_code":0,"result":"2/2 exact linked captions"}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "by_file": {
+    "p3.pdf": {
+      "field_counts": {
+        "E01_extra": 0,
+        "E01_matched": 6,
+        "E01_matched_with_source": 6,
+        "E01_missing": 0,
+        "E01_wrong_accept": 0,
+        "E04_extra": 0,
+        "E04_matched": 6,
+        "E04_matched_with_source": 6,
+        "E04_missing": 0,
+        "E04_wrong_accept": 0,
+        "agree_correct": 6,
+        "fields": 6
+      },
+      "pages": {
+        "different": 1
+      }
+    },
+    "p4.pdf": {
+      "field_counts": {
+        "E01_extra": 0,
+        "E01_matched": 15,
+        "E01_matched_with_source": 15,
+        "E01_missing": 0,
+        "E01_wrong_accept": 0,
+        "E04_extra": 0,
+        "E04_matched": 15,
+        "E04_matched_with_source": 15,
+        "E04_missing": 0,
+        "E04_wrong_accept": 0,
+        "agree_correct": 15,
+        "fields": 15
+      },
+      "pages": {
+        "digits": 1
+      }
+    },
+    "receipt-0.pdf": {
+      "field_counts": {
+        "E01_extra": 0,
+        "E01_matched": 19,
+        "E01_matched_with_source": 19,
+        "E01_missing": 0,
+        "E01_wrong_accept": 0,
+        "E04_extra": 0,
+        "E04_matched": 19,
+        "E04_matched_with_source": 19,
+        "E04_missing": 0,
+        "E04_wrong_accept": 0,
+        "agree_correct": 19,
+        "fields": 19
+      },
+      "pages": {
+        "digits": 1
+      }
+    }
+  },
+  "scope": "synthetic_development",
+  "total": {
+    "E01_extra": 0,
+    "E01_matched": 40,
+    "E01_matched_with_source": 40,
+    "E01_missing": 0,
+    "E01_wrong_accept": 0,
+    "E04_extra": 0,
+    "E04_matched": 40,
+    "E04_matched_with_source": 40,
+    "E04_missing": 0,
+    "E04_wrong_accept": 0,
+    "agree_correct": 40,
+    "fields": 40
+  }
+}

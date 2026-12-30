@@ -1,0 +1,15 @@
+{
+  "phase": 156,
+  "code": ["e0c42bb"],
+  "mock": "PASS_TARGETED",
+  "initial": {"passed": 60, "skipped": 7, "failed": 3, "deselected": 14},
+  "followup_passed": {"cpu": 12, "api": 3, "binding": 1},
+  "offline_real": "PASS_TARGETED",
+  "development_contracts": 2,
+  "glm_digit_substrings": 2,
+  "glm_word_substrings": 1,
+  "workbooks_verified": 2,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-156/package.json"
+}

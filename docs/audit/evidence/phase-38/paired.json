@@ -1,0 +1,440 @@
+{
+  "dpi": 200,
+  "pages": [
+    {
+      "id": 1,
+      "reference": "采购合同\n合同编号：HT-2026-3782\n合同金额：90000.00\n金额大写：伍万元整",
+      "raster": "c23c0f64ff05d72d6c7fff74a9db75829da18bc517ca77eb556e3373b22e0382",
+      "size": [
+        1653,
+        2338
+      ],
+      "runs": {
+        "E01": {
+          "table": null,
+          "status": "ok",
+          "ms": 3553,
+          "discarded": 0,
+          "text": "采购合同\n合同编号：HT-2026-3782\n合同金额：90000.00\n金额大写：伍万元整",
+          "words": 4,
+          "word_errors": 0,
+          "wer": 0.0,
+          "n": 46,
+          "sub": 0,
+          "delete": 0,
+          "insert": 0,
+          "cer": 0.0,
+          "numeric": {
+            "tp": 3,
+            "predicted": 3,
+            "truth": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": null
+        },
+        "E09": {
+          "table": null,
+          "status": "ok",
+          "ms": 272,
+          "discarded": null,
+          "text": "采购合同\n合同编号:HT-2026-3782\n合同金额:90000.00\n金额大写:伍万元整",
+          "words": 4,
+          "word_errors": 3,
+          "wer": 0.75,
+          "n": 46,
+          "sub": 3,
+          "delete": 0,
+          "insert": 0,
+          "cer": 0.06521739130434782,
+          "numeric": {
+            "tp": 3,
+            "predicted": 3,
+            "truth": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": null
+        }
+      },
+      "source": "6f58da014d6cd6439415980b68b6e306d0a1a7e1b31e16ec282fb8fe3b09237d"
+    },
+    {
+      "id": 2,
+      "reference": "采购合同 Purchase\n合同编号：HT-2026-1234\n金额：¥135,788.40",
+      "raster": "7d58451332249d583d6ebbe5bc3c4061b88b9d40ad72baf91948543c15d0a3b3",
+      "size": [
+        1653,
+        2338
+      ],
+      "runs": {
+        "E01": {
+          "table": null,
+          "status": "ok",
+          "ms": 1179,
+          "discarded": 1,
+          "text": "合同编号：HT-2026-1234\n金额：￥135,788.40",
+          "words": 4,
+          "word_errors": 3,
+          "wer": 0.75,
+          "n": 46,
+          "sub": 1,
+          "delete": 14,
+          "insert": 0,
+          "cer": 0.32608695652173914,
+          "numeric": {
+            "tp": 3,
+            "predicted": 3,
+            "truth": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": null
+        },
+        "E09": {
+          "table": null,
+          "status": "ok",
+          "ms": 272,
+          "discarded": null,
+          "text": "采购合同 Purchase\n合同编号:HT-2026-1234\n金额:35,788.40",
+          "words": 4,
+          "word_errors": 2,
+          "wer": 0.5,
+          "n": 46,
+          "sub": 2,
+          "delete": 2,
+          "insert": 0,
+          "cer": 0.08695652173913043,
+          "numeric": {
+            "tp": 2,
+            "predicted": 3,
+            "truth": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666
+          },
+          "missing": [
+            "135788.40"
+          ],
+          "extra": [
+            "35788.40"
+          ],
+          "layout": null
+        }
+      },
+      "source": "d310c530f72d5cff3e79f180829085f94e27a87df3fe4ed78ccea7e1886b34f9"
+    },
+    {
+      "id": 3,
+      "reference": "采购合同 Purchase Contract\n合同编号：HT-2023-3642\n甲方：Acme Analytics Ltd.\n乙方：Acme Analytics Ltd.\n项目：物流运输\n金额：¥939,303.51\n签订日期：2024-05-27\n签字人：张伟",
+      "raster": "c4459ee9aa905104517c681187d01b97dff2df04f7ae8ef65a419a548c0c9089",
+      "size": [
+        1653,
+        2338
+      ],
+      "runs": {
+        "E01": {
+          "table": null,
+          "status": "ok",
+          "ms": 1205,
+          "discarded": 0,
+          "text": "采购合同 Purchase Contract\n合同编号：HT-2023-3642\n甲方 ：Acme Analytics Ltd.\n乙方 :Acme Analytics Ltd.\n项目：物流运输\n金额：￥939,303.51\n签订日期：2024-05-27\n签字人：张伟",
+          "words": 14,
+          "word_errors": 5,
+          "wer": 0.35714285714285715,
+          "n": 132,
+          "sub": 2,
+          "delete": 0,
+          "insert": 2,
+          "cer": 0.030303030303030304,
+          "numeric": {
+            "tp": 6,
+            "predicted": 6,
+            "truth": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": {
+            "iou": 0.7472031656592628,
+            "order": 1.0,
+            "tp": 8,
+            "predicted": 8,
+            "truth": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "E09": {
+          "table": null,
+          "status": "ok",
+          "ms": 368,
+          "discarded": null,
+          "text": "采购合同 Purchase Contract\n合同编号:HT-2023-3642\n甲方:Acme Analytics Ltd.\n乙方:Acme Analytics Ltd.\n项目:物流运输\n金额:939,303.51\n签订日期:2024-05-27\n签字人:张伟",
+          "words": 14,
+          "word_errors": 7,
+          "wer": 0.5,
+          "n": 132,
+          "sub": 7,
+          "delete": 1,
+          "insert": 0,
+          "cer": 0.06060606060606061,
+          "numeric": {
+            "tp": 6,
+            "predicted": 6,
+            "truth": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": {
+            "iou": 0.8412780451278176,
+            "order": 1.0,
+            "tp": 8,
+            "predicted": 8,
+            "truth": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "source": "8d4ebe7aaa31e716f9bb079d611200c8c30d77a0eb0a3d020cc296f5e43e162e"
+    },
+    {
+      "id": 4,
+      "reference": "电子发票（普通发票） Synthetic Invoice\n发票代码：092159946061\n发票号码：31463883\n开票日期：2021年12月01日\n购买方名称：Blue River Trading Co.\n销售方名称：南山物流集团\n序号\n货物或应税劳务、服务名称\n数量\n金额（元）\n不含税\n税额\n1\n数据标注\n28\n4,874.76\n633.72\n2\n数据标注\n16\n4,105.28\n533.69\n合计金额：¥8,980.04\n合计税额：¥1,167.41\n税率：13%\n价税合计（小写）：¥10,147.45",
+      "raster": "8adc8c16e6c6284daa50870d08999d8e231a8beb6eb17127c6d8d5640dae6cb4",
+      "size": [
+        1653,
+        2338
+      ],
+      "runs": {
+        "E01": {
+          "table": {
+            "teds": 1.0,
+            "structure": 1.0,
+            "correct": 16,
+            "truth_cells": 16,
+            "em": 1.0
+          },
+          "status": "ok",
+          "ms": 3432,
+          "discarded": 0,
+          "text": "电子发票（普通发票）Synthetic Invoice\n发票代码：092159946061\n发票号码：31463883\n开票日期：2021年12月01日\n购买方名称:Blue River Trading Co.\n销售方名称：南山物流集团\n序号\n货物或应税劳务、服务名称\n数量\n金额（元）\n不含税\n税额\n1\n数据标注\n28\n4,874.76\n633.72\n2\n数据标注\n16\n4,105.28\n533.69\n合计金额：￥8,980.04\n合计税额：￥1,167.41\n税率：1 3 \\%\n价税合计（小写）：￥10,147.45",
+          "words": 31,
+          "word_errors": 9,
+          "wer": 0.2903225806451613,
+          "n": 260,
+          "sub": 4,
+          "delete": 1,
+          "insert": 3,
+          "cer": 0.03076923076923077,
+          "numeric": {
+            "tp": 16,
+            "predicted": 18,
+            "truth": 17,
+            "precision": 0.8888888888888888,
+            "recall": 0.9411764705882353,
+            "f1": 0.9142857142857143
+          },
+          "missing": [
+            "13"
+          ],
+          "extra": [
+            "1",
+            "3"
+          ],
+          "layout": null
+        },
+        "E09": {
+          "table": null,
+          "status": "ok",
+          "ms": 510,
+          "discarded": null,
+          "text": "电子发票(普通发票)Synthetic Invoice\n发票代码:092159946061\n发票号码:31463883\n票日期:2021年12月01日\n购买方名称:Blue River Trading Co.\n销售方名称:南山物流集团\n金额(元)\n序号”|货物或应税劳务、服务名称数量\n不含税税额\n工数据标注28 4,874.76 633.72\n2数据标注16 4,105.28 533.69\n合计金额:半8,980.04\n合计税额:半1,167.41\n税率:13%\n价税合计〈小写):半10,147.45",
+          "words": 31,
+          "word_errors": 23,
+          "wer": 0.7419354838709677,
+          "n": 260,
+          "sub": 22,
+          "delete": 14,
+          "insert": 7,
+          "cer": 0.16538461538461538,
+          "numeric": {
+            "tp": 16,
+            "predicted": 16,
+            "truth": 17,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "missing": [
+            "1"
+          ],
+          "extra": [],
+          "layout": null
+        }
+      },
+      "source": "79dfc919253bbab83a3cdae015671444051361f64e5df5d8e1517226327d4b64"
+    },
+    {
+      "id": 5,
+      "reference": "采购合同 Purchase Contract\n合同编号：HT-2023-6837\n甲方：北辰数据科技有限公司\n乙方：青禾生物医药股份有限公司\n项目：数据标注\n金额：¥758,852.92\n签订日期：2020-12-14\n签字人：Alice Chen",
+      "raster": "9ef4b0fe5ff81367a68f75c0995b104a9a6c700f416ed0a94fab1074cad5abf6",
+      "size": [
+        1654,
+        2339
+      ],
+      "runs": {
+        "E01": {
+          "table": null,
+          "status": "ok",
+          "ms": 1432,
+          "discarded": 0,
+          "text": "采购合同 Purchase Contract\n合同编号：HT-2023-6837\n甲方：北辰数据科技有限公司\n乙方：青禾生物医药股份有限公司\n项目：数据标注\n金额:¥758,852.92\n签订日期：2020-12-14\n签字人 : Alice Chen",
+          "words": 11,
+          "word_errors": 4,
+          "wer": 0.36363636363636365,
+          "n": 124,
+          "sub": 2,
+          "delete": 0,
+          "insert": 2,
+          "cer": 0.03225806451612903,
+          "numeric": {
+            "tp": 6,
+            "predicted": 6,
+            "truth": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": {
+            "iou": 0.6105211636927451,
+            "order": 1.0,
+            "tp": 8,
+            "predicted": 8,
+            "truth": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "E09": {
+          "table": null,
+          "status": "ok",
+          "ms": 388,
+          "discarded": null,
+          "text": "采购合同 Purchase Contract\n合同编号:HT-2023-6837\n甲方:北辰数据科技有限公司\n乙方:青禾生物医药股份有限公司\n项目:数据标注\n金额:758,852.92\n签订日期:2020-12-14\n签字人:Alice Chen",
+          "words": 11,
+          "word_errors": 7,
+          "wer": 0.6363636363636364,
+          "n": 124,
+          "sub": 7,
+          "delete": 1,
+          "insert": 0,
+          "cer": 0.06451612903225806,
+          "numeric": {
+            "tp": 6,
+            "predicted": 6,
+            "truth": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "layout": {
+            "iou": 0.8101415151613311,
+            "order": 1.0,
+            "tp": 8,
+            "predicted": 8,
+            "truth": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "source": "5e32982f7d73a594ca5a351d818c6906ccc8c2ec68a8faa64d3172a6128191b8"
+    }
+  ],
+  "summary": {
+    "E01": {
+      "attempts": 5,
+      "wer": 0.328125,
+      "p99": 3553,
+      "pages_s": 0.4629200999907416,
+      "success_rate": 1.0,
+      "timeout_rate": 0.0,
+      "ok": 5,
+      "failed": 0,
+      "timeouts": 0,
+      "timed": 5,
+      "p50": 1432,
+      "p95": 3553,
+      "cer": 0.05098684210526316,
+      "errors": 31,
+      "n": 608,
+      "numeric": {
+        "tp": 34,
+        "predicted": 36,
+        "truth": 35,
+        "precision": 0.9444444444444444,
+        "recall": 0.9714285714285714,
+        "f1": 0.9577464788732395
+      }
+    },
+    "E09": {
+      "attempts": 5,
+      "wer": 0.65625,
+      "p99": 510,
+      "pages_s": 2.7624309392265194,
+      "success_rate": 1.0,
+      "timeout_rate": 0.0,
+      "ok": 5,
+      "failed": 0,
+      "timeouts": 0,
+      "timed": 5,
+      "p50": 368,
+      "p95": 510,
+      "cer": 0.10855263157894737,
+      "errors": 66,
+      "n": 608,
+      "numeric": {
+        "tp": 33,
+        "predicted": 34,
+        "truth": 35,
+        "precision": 0.9705882352941176,
+        "recall": 0.9428571428571428,
+        "f1": 0.9565217391304348
+      }
+    }
+  },
+  "versions": {
+    "E01": "2.6.4",
+    "E09": "tesseract 4.1.1"
+  },
+  "device": {
+    "E01": null,
+    "E09": "CPU"
+  },
+  "cold_start": null,
+  "dataset": "synthetic-development"
+}

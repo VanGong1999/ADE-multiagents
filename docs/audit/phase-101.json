@@ -1,0 +1,125 @@
+{
+  "phase": 101,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED_WITH_FIVE_OFFLINE_REGRESSION_FAILURES",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement_clause.py",
+      "exit": 1,
+      "scope": "before paragraph support",
+      "passed": 20,
+      "failed": 1
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement*.py tests/unit/test_cny*.py tests/unit/test_contract*.py",
+      "exit": 1,
+      "scope": "first prefix matcher",
+      "passed": 261,
+      "failed": 1
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement*.py tests/unit/test_cny*.py tests/unit/test_contract*.py",
+      "exit": 0,
+      "scope": "longest currency prefix",
+      "passed": 262
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement_clause.py",
+      "exit": 1,
+      "scope": "new proposal test initially treated valid normalized amount as a truncated value",
+      "passed": 21,
+      "failed": 1
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement*.py tests/unit/test_cny*.py tests/unit/test_contract*.py",
+      "exit": 0,
+      "scope": "truncated amount rejected and normalized amount grounded with original unit",
+      "passed": 263
+    },
+    {
+      "command": "bash var/phase101/package.sh",
+      "exit": 0,
+      "package": "evidence/phase-101/package.json",
+      "report": "evidence/phase-101/manual-mineru.json"
+    },
+    {
+      "command": "python var/phase101/launcher.py",
+      "exit": 0,
+      "http": 200,
+      "engines": [
+        "E04",
+        "E01",
+        "E09"
+      ],
+      "jobs": 0,
+      "server_exit_after_sigterm": 143
+    },
+    {
+      "command": "node var/phase100/browser.cjs",
+      "exit": 0,
+      "tabs": 6,
+      "images": 8,
+      "zip_download": true
+    },
+    {
+      "command": "bash var/phase101/measure.sh",
+      "exit": 0,
+      "scope": "supplemental isolated parser coverage",
+      "passed": 68,
+      "deselected": 1
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase101/recheck.py",
+      "exit": 0,
+      "inputs": 25,
+      "groups": 4,
+      "comparisons": 8,
+      "matched_previous": true
+    },
+    {
+      "command": "bash var/phase101/public.sh",
+      "exit": 0,
+      "files": 5,
+      "pages": 25,
+      "report": "evidence/phase-101/public.json"
+    },
+    {
+      "command": "python -m pytest -q -m 'not live and not pg and not performance' -p no:cacheprovider --cov=omniocr --cov-report=json:var/phase101/coverage.json",
+      "exit": 1,
+      "report": "evidence/phase-101/offline.json"
+    },
+    {
+      "command": "python tools/coverage_gate.py var/phase101/coverage.json",
+      "exit": 1,
+      "report": "evidence/phase-101/coverage.json"
+    },
+    {
+      "command": "python -m pytest -q <five node IDs in offline.json>",
+      "scope": "Tesseract 5.3.0 reference fonts",
+      "exit": 1,
+      "passed": 1,
+      "failed": 4
+    },
+    {
+      "command": "PYTHONPATH=. python -m pytest -q var/phase95/test_mac.py var/phase101/test_clean_party.py -k 'ambiguous_prefix or skewed_currency or reread_invoice or correct_party'",
+      "scope": "diagnostics only, independent of original assertions",
+      "exit": 0,
+      "passed": 5,
+      "deselected": 3
+    },
+    {
+      "command": "python tools/measure_parser_coverage.py var/phase101/.coverage var/phase101/parser",
+      "exit": 0,
+      "passed": 68,
+      "deselected": 1,
+      "worker_processes": 329,
+      "measured_files": 239
+    },
+    {
+      "command": "python tools/coverage_gate.py var/phase101/parser/coverage.json",
+      "exit": 0,
+      "report": "evidence/phase-101/with-parser.json"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "phase": 161,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LIBREOFFICE_SYNTHETIC",
+  "office_cancelled": true,
+  "pages": {"docx": 2, "xlsx": 2, "pptx": 2},
+  "tests": {"office": 13, "coverage_tools": 10, "web_unit": 105, "chrome": 1},
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-161/package.json"
+}

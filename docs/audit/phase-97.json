@@ -1,0 +1,51 @@
+{
+  "phase": 97,
+  "mock": "PASS_DESKTOP_63",
+  "offline_real": "LOCAL_STARTUP_ONLY",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "OMNIOCR_E2E_CHROME=1 npm run e2e -- --grep-invert 'four reference viewports'",
+      "exit": 1,
+      "scope": "initial isolated web copy",
+      "passed": 54,
+      "failed": 7,
+      "not_run": 2
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "OMNIOCR_E2E_CHROME=1 npm run e2e -- --grep-invert 'four reference viewports'",
+      "exit": 0,
+      "scope": "new isolated web copy with phase-12 and phase-15 inputs",
+      "passed": 63,
+      "failed": 0
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase97-preview --report docs/audit/evidence/phase-97/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase97-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase97/verify.py",
+      "exit": 0,
+      "python_source_matches": true,
+      "web_dist_matches": true
+    },
+    {
+      "command": "python var/phase97/launcher.py",
+      "exit": 0,
+      "http": 200,
+      "engines": [
+        "E01",
+        "E04",
+        "E09"
+      ]
+    }
+  ]
+}

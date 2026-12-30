@@ -1,0 +1,25 @@
+[
+ {
+  "name": "contract_no",
+  "aliases": [
+   "合同编号"
+  ],
+  "type": "identifier",
+  "critical": true
+ },
+ {
+  "name": "amount",
+  "aliases": [
+   "金额"
+  ],
+  "type": "amount",
+  "critical": true
+ },
+ {
+  "name": "date",
+  "aliases": [
+   "签订日期"
+  ],
+  "type": "date"
+ }
+]

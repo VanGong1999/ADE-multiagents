@@ -1,0 +1,281 @@
+{
+  "synthetic_render": {
+    "identical": 12,
+    "before_ms": [
+      537.52,
+      855.59,
+      652.49,
+      991.87,
+      547.26,
+      802.4,
+      543.19,
+      840.03,
+      583.14,
+      714.48,
+      242.1,
+      785.5
+    ],
+    "after_ms": [
+      390.58,
+      729.68,
+      505.0,
+      593.62,
+      447.33,
+      688.33,
+      459.29,
+      607.32,
+      437.93,
+      565.86,
+      257.27,
+      965.19
+    ]
+  },
+  "development_render": {
+    "equal": 11,
+    "median_ms": {
+      "182": 499.46,
+      "183": 499.63
+    },
+    "faster": 7
+  },
+  "before": {
+    "engine": {
+      "id": "E09",
+      "version": "tesseract 5.5.5"
+    },
+    "host": {
+      "machine": "arm64",
+      "python": "3.12.11",
+      "cpus": 10,
+      "cpu_model": null
+    },
+    "conditions": {
+      "dpi": 200,
+      "languages": "chi_sim+eng",
+      "pages_per_doc": 1,
+      "native_text": "off",
+      "fields": []
+    },
+    "targets": {
+      "balanced_p95_over_baseline": {
+        "ratio": 2.257,
+        "target": "<= 2.0",
+        "met": false
+      },
+      "fast_orchestration_overhead": {
+        "ratio": 1.196,
+        "absolute_ms": 679.7,
+        "target": "<= 0.15",
+        "met": false
+      },
+      "slo": "NOT_CLAIMED: needs production hardware and business approval"
+    },
+    "baseline": {
+      "p50": 464.6430829889141,
+      "p95": 568.2751330430619,
+      "p99": 573.541893044021
+    },
+    "fast": {
+      "warm": {
+        "n": 5,
+        "ms": {
+          "p50": 1244.3154589855112,
+          "p95": 1247.969116619788,
+          "p99": 1248.4704233380035
+        },
+        "p95_ci95_ms": [
+          1243.2620587875135,
+          1248.5957500175573
+        ],
+        "pages_per_min": 48.93
+      },
+      "cold": {
+        "n": 1,
+        "ms": {
+          "p50": 1422.7276660385542,
+          "p95": 1422.7276660385542,
+          "p99": 1422.7276660385542
+        },
+        "values_ms": [
+          1422.7
+        ]
+      },
+      "calls_per_page": {
+        "mean": 1.0,
+        "max": 1
+      },
+      "stage_run_ms_p50": {
+        "inspect": 141.0,
+        "render": 440.0,
+        "recognize": 484.0,
+        "reconcile": 20.0,
+        "ground": 8.0,
+        "extract": 8.0,
+        "verify": 21.0,
+        "repair": 17.0,
+        "finalize": 18.0
+      }
+    },
+    "balanced": {
+      "warm": {
+        "n": 5,
+        "ms": {
+          "p50": 1242.1825830242597,
+          "p95": 1282.7334246248938,
+          "p99": 1289.2946513486095
+        },
+        "p95_ci95_ms": [
+          1242.1825830242597,
+          1290.9349580295384
+        ],
+        "pages_per_min": 48.44
+      },
+      "cold": {
+        "n": 1,
+        "ms": {
+          "p50": 1249.2951669846661,
+          "p95": 1249.2951669846661,
+          "p99": 1249.2951669846661
+        },
+        "values_ms": [
+          1249.3
+        ]
+      },
+      "calls_per_page": {
+        "mean": 1.0,
+        "max": 1
+      },
+      "stage_run_ms_p50": {
+        "inspect": 141.0,
+        "render": 450.0,
+        "recognize": 485.0,
+        "reconcile": 19.0,
+        "ground": 8.0,
+        "extract": 8.0,
+        "verify": 19.0,
+        "repair": 17.0,
+        "finalize": 17.0
+      }
+    }
+  },
+  "after": {
+    "engine": {
+      "id": "E09",
+      "version": "tesseract 5.5.5"
+    },
+    "host": {
+      "machine": "arm64",
+      "python": "3.12.11",
+      "cpus": 10,
+      "cpu_model": null
+    },
+    "conditions": {
+      "dpi": 200,
+      "languages": "chi_sim+eng",
+      "pages_per_doc": 1,
+      "native_text": "off",
+      "fields": []
+    },
+    "targets": {
+      "balanced_p95_over_baseline": {
+        "ratio": 2.27,
+        "target": "<= 2.0",
+        "met": false
+      },
+      "fast_orchestration_overhead": {
+        "ratio": 1.181,
+        "absolute_ms": 709.7,
+        "target": "<= 0.15",
+        "met": false
+      },
+      "slo": "NOT_CLAIMED: needs production hardware and business approval"
+    },
+    "baseline": {
+      "p50": 461.4690840244293,
+      "p95": 600.8393077994697,
+      "p99": 624.6015943656676
+    },
+    "fast": {
+      "warm": {
+        "n": 5,
+        "ms": {
+          "p50": 1165.3992499923334,
+          "p95": 1310.5175670003518,
+          "p99": 1324.7382469987497
+        },
+        "p95_ci95_ms": [
+          1161.569341586437,
+          1328.2934169983491
+        ],
+        "pages_per_min": 49.82
+      },
+      "cold": {
+        "n": 1,
+        "ms": {
+          "p50": 1343.0602090083994,
+          "p95": 1343.0602090083994,
+          "p99": 1343.0602090083994
+        },
+        "values_ms": [
+          1343.1
+        ]
+      },
+      "calls_per_page": {
+        "mean": 1.0,
+        "max": 1
+      },
+      "stage_run_ms_p50": {
+        "inspect": 141.0,
+        "render": 414.0,
+        "recognize": 479.0,
+        "reconcile": 21.0,
+        "ground": 10.0,
+        "extract": 8.0,
+        "verify": 22.0,
+        "repair": 20.0,
+        "finalize": 19.0
+      }
+    },
+    "balanced": {
+      "warm": {
+        "n": 5,
+        "ms": {
+          "p50": 1218.5147079871967,
+          "p95": 1364.0253414167091,
+          "p99": 1392.4026346905157
+        },
+        "p95_ci95_ms": [
+          1217.8998913848773,
+          1399.4969580089673
+        ],
+        "pages_per_min": 48.56
+      },
+      "cold": {
+        "n": 1,
+        "ms": {
+          "p50": 1154.4995000003837,
+          "p95": 1154.4995000003837,
+          "p99": 1154.4995000003837
+        },
+        "values_ms": [
+          1154.5
+        ]
+      },
+      "calls_per_page": {
+        "mean": 1.0,
+        "max": 1
+      },
+      "stage_run_ms_p50": {
+        "inspect": 146.0,
+        "render": 411.0,
+        "recognize": 507.0,
+        "reconcile": 22.0,
+        "ground": 9.0,
+        "extract": 8.0,
+        "verify": 22.0,
+        "repair": 19.0,
+        "finalize": 20.0
+      }
+    }
+  }
+}

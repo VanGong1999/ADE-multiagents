@@ -1,0 +1,88 @@
+{
+  "phase": 120,
+  "code": [
+    "32d14d1",
+    "88232ee"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "bash var/phase120/make.sh && bash var/phase120/bench.sh",
+      "exit_code": 0,
+      "result": "generated 25 items, 19+6; baseline both partial, zero fields"
+    },
+    {
+      "command": "pytest tests/unit/test_template_route.py tests/relations/test_relations.py -k 'invoice_continuation or incidental_words'",
+      "exit_code": 1,
+      "result": "5 expected failures, 45 deselected"
+    },
+    {
+      "command": "bash var/phase120/after.sh",
+      "exit_code": 0,
+      "result": "E04 and E01 succeeded on same input, 84 fields per reader"
+    },
+    {
+      "command": "bash var/phase120/test.sh",
+      "exit_code": 0,
+      "result": "initial 62, then 69; final 72 passed, 3 deselected after qualifier changes"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 2,
+      "result": "TypeScript rejected unknown current property on Async; fixed loading/error guard"
+    },
+    {
+      "command": "npm --prefix web run build && npm --prefix web test",
+      "exit_code": 0,
+      "result": "production assets, 76 passed"
+    },
+    {
+      "command": "bash var/phase120/verified.sh after/E04",
+      "exit_code": 0,
+      "result": "Chrome en, links both directions, two header levels and item 20"
+    },
+    {
+      "command": "bash var/phase120/verified.sh after/E01",
+      "exit_code": 0,
+      "result": "Chrome zh, same and screenshot"
+    },
+    {
+      "command": ".venv/bin/python var/phase120/validate.py",
+      "exit_code": 0,
+      "result": "independent reference and cell mapping, paired.json"
+    },
+    {
+      "command": "bash var/phase120/cpu.sh",
+      "exit_code": 0,
+      "result": "2 real CPU integration tests passed, 1 deselected; invoice routing changes"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase120/replay.py",
+      "exit_code": 0,
+      "result": "after qualifier changes checked both stored CPU outputs, route, table links, units and field sources"
+    },
+    {
+      "command": ".venv/bin/ruff check src tests tools examples && .venv/bin/ruff format --check src tests tools examples && .venv/bin/mypy",
+      "exit_code": 0,
+      "result": "551 formatted, 313 typed"
+    },
+    {
+      "command": "bash var/phase120/buildverify.sh",
+      "exit_code": 0,
+      "result": "initial preview startup 200"
+    },
+    {
+      "command": "bash var/phase120b/buildverify.sh",
+      "exit_code": 0,
+      "result": "final isolated installation and asset comparison, startup 200"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q -p no:cacheprovider -m 'not pg and not live' tests/contract/test_api.py::test_openapi_snapshot tests/integration/test_auto_templates.py tests/unit/test_procurement_layout.py",
+      "exit_code": 0,
+      "result": "24 passed"
+    }
+  ]
+}

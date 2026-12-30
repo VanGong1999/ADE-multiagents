@@ -1,0 +1,59 @@
+[
+  {
+    "sample": "supplies",
+    "sha256": "80f0d29947ba54660af6fc6593d4aabddc5d0133e3756571052220c06cce3d61",
+    "status": "different",
+    "E04": {
+      "expected": 16,
+      "located_exact": 16
+    },
+    "E09": {
+      "expected": 16,
+      "located_exact": 14
+    },
+    "comparison": {
+      "matched": 12,
+      "changed": 2,
+      "unpaired": 0,
+      "unverified": 2,
+      "context_count": 2
+    },
+    "verified_links": 8
+  },
+  {
+    "sample": "inventory",
+    "sha256": "7a9959a6994ce10046ec5598fcf36f2c6c5e7329ce546cb2b97716083a9d790a",
+    "status": "unverified",
+    "E04": {
+      "expected": 16,
+      "located_exact": 15
+    },
+    "E09": {
+      "expected": 16,
+      "located_exact": 11
+    },
+    "comparison": null,
+    "verified_links": 0
+  },
+  {
+    "sample": "chemistry",
+    "sha256": "568b1f9677678483cf5793fab0aeaccccec07290db1b9cd4b6bb4174877b4cd7",
+    "status": "different",
+    "E04": {
+      "expected": 16,
+      "located_exact": 16
+    },
+    "E09": {
+      "expected": 16,
+      "located_exact": 14
+    },
+    "comparison": {
+      "matched": 10,
+      "changed": 2,
+      "unpaired": 0,
+      "unverified": 4,
+      "context_count": 4
+    },
+    "verified_links": 18
+  }
+]

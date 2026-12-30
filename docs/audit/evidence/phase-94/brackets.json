@@ -1,0 +1,194 @@
+[
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：公发[2023]72号",
+    "original": "文号：公发[2023]72号",
+    "selected": false,
+    "text": "文号：公发[2023]72号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：测试发[2025]308号",
+    "original": "文号：测试发[2025]308号",
+    "selected": false,
+    "text": "文号：测试发[2025]308号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：公发〔2023〕72号",
+    "original": "文号：公发[2023]72号",
+    "selected": true,
+    "text": "文号：公发〔2023〕72号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：测试发〔2025〕308号",
+    "original": "文号：测试发[2025〕308号",
+    "selected": true,
+    "text": "文号：测试发〔2025〕308号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：公发（2023）72号",
+    "original": "文号：公发（2023）72号",
+    "selected": false,
+    "text": "文号：公发（2023）72号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：测试发（2025）308号",
+    "original": "文号：测试发（2025）308号",
+    "selected": false,
+    "text": "文号：测试发（2025）308号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：公发【2023】72号",
+    "original": "文号：公发【2023】72号",
+    "selected": false,
+    "text": "文号：公发【2023】72号"
+  },
+  {
+    "dpi": 180,
+    "quality": 85,
+    "truth": "文号：测试发【2025】308号",
+    "original": "文号：测试发【2025】308号",
+    "selected": false,
+    "text": "文号：测试发【2025】308号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：公发[2023]72号",
+    "original": "文号：公发[2023]72号",
+    "selected": false,
+    "text": "文号：公发[2023]72号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：测试发[2025]308号",
+    "original": "文号：测试发[2025]308号",
+    "selected": false,
+    "text": "文号：测试发[2025]308号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：公发〔2023〕72号",
+    "original": "号：公发[2023]72号",
+    "selected": false,
+    "text": "号：公发[2023]72号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：测试发〔2025〕308号",
+    "original": "号：测试发[2025]308号",
+    "selected": false,
+    "text": "号：测试发[2025]308号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：公发（2023）72号",
+    "original": "文号：公发（2023）72号",
+    "selected": false,
+    "text": "文号：公发（2023）72号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：测试发（2025）308号",
+    "original": "文号：测试发（2025）308号",
+    "selected": false,
+    "text": "文号：测试发（2025）308号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：公发【2023】72号",
+    "original": "文号：公发【2023】72号",
+    "selected": false,
+    "text": "文号：公发【2023】72号"
+  },
+  {
+    "dpi": 145,
+    "quality": 72,
+    "truth": "文号：测试发【2025】308号",
+    "original": "文号：测试发【2025】308号",
+    "selected": false,
+    "text": "文号：测试发【2025】308号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：公发[2023]72号",
+    "original": "文号：公发[2023]72号",
+    "selected": false,
+    "text": "文号：公发[2023]72号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：测试发[2025]308号",
+    "original": "文号：测试发[2025]308号",
+    "selected": false,
+    "text": "文号：测试发[2025]308号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：公发〔2023〕72号",
+    "original": "文号：公发[2023]72号",
+    "selected": false,
+    "text": "文号：公发[2023]72号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：测试发〔2025〕308号",
+    "original": "文号：测试发[2025〕308号",
+    "selected": true,
+    "text": "文号：测试发〔2025〕308号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：公发（2023）72号",
+    "original": "文号：公发（2023）72号",
+    "selected": false,
+    "text": "文号：公发（2023）72号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：测试发（2025）308号",
+    "original": "文号：测试发（2025）308号",
+    "selected": false,
+    "text": "文号：测试发（2025）308号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：公发【2023】72号",
+    "original": "文号：公发【2023】72号",
+    "selected": false,
+    "text": "文号：公发【2023】72号"
+  },
+  {
+    "dpi": 210,
+    "quality": 93,
+    "truth": "文号：测试发【2025】308号",
+    "original": "文号：测试发【2025】308号",
+    "selected": false,
+    "text": "文号：测试发【2025】308号"
+  }
+]

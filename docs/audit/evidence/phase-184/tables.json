@@ -1,0 +1,116 @@
+{
+  "baseline": {
+    "invoice-0.pdf": {
+      "exact": 72,
+      "expected": 72,
+      "extra": 0,
+      "grounded": 72,
+      "misplaced_or_missing": 0,
+      "pages": 2,
+      "route": "invoice_table",
+      "total_mismatch": false,
+      "unmatched": 0,
+      "wrong": 0
+    },
+    "invoice-1.pdf": {
+      "exact": 0,
+      "expected": 138,
+      "extra": 0,
+      "grounded": 0,
+      "misplaced_or_missing": 129,
+      "pages": 2,
+      "route": null,
+      "total_mismatch": false,
+      "unmatched": 138,
+      "wrong": 0
+    },
+    "invoice-2.pdf": {
+      "exact": 165,
+      "expected": 165,
+      "extra": 0,
+      "grounded": 165,
+      "misplaced_or_missing": 0,
+      "pages": 3,
+      "route": "invoice_table",
+      "total_mismatch": true,
+      "unmatched": 0,
+      "wrong": 0
+    }
+  },
+  "routing_and_geometry": {
+    "invoice-0.pdf": {
+      "exact": 72,
+      "expected": 72,
+      "extra": 0,
+      "grounded": 72,
+      "misplaced_or_missing": 0,
+      "pages": 2,
+      "route": "invoice_table",
+      "total_mismatch": false,
+      "unmatched": 0,
+      "wrong": 0
+    },
+    "invoice-1.pdf": {
+      "exact": 138,
+      "expected": 138,
+      "extra": 0,
+      "grounded": 138,
+      "misplaced_or_missing": 0,
+      "pages": 2,
+      "route": "invoice_reconciled",
+      "total_mismatch": false,
+      "unmatched": 0,
+      "wrong": 0
+    },
+    "invoice-2.pdf": {
+      "exact": 165,
+      "expected": 165,
+      "extra": 0,
+      "grounded": 165,
+      "misplaced_or_missing": 0,
+      "pages": 3,
+      "route": "invoice_table",
+      "total_mismatch": true,
+      "unmatched": 0,
+      "wrong": 0
+    }
+  },
+  "routing_only": {
+    "invoice-0.pdf": {
+      "exact": 72,
+      "expected": 72,
+      "extra": 0,
+      "grounded": 72,
+      "misplaced_or_missing": 0,
+      "pages": 2,
+      "route": "invoice_table",
+      "total_mismatch": false,
+      "unmatched": 0,
+      "wrong": 0
+    },
+    "invoice-1.pdf": {
+      "exact": 137,
+      "expected": 138,
+      "extra": 0,
+      "grounded": 137,
+      "misplaced_or_missing": 1,
+      "pages": 2,
+      "route": "invoice_reconciled",
+      "total_mismatch": false,
+      "unmatched": 1,
+      "wrong": 0
+    },
+    "invoice-2.pdf": {
+      "exact": 165,
+      "expected": 165,
+      "extra": 0,
+      "grounded": 165,
+      "misplaced_or_missing": 0,
+      "pages": 3,
+      "route": "invoice_table",
+      "total_mismatch": true,
+      "unmatched": 0,
+      "wrong": 0
+    }
+  }
+}

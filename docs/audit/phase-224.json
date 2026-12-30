@@ -1,0 +1,11 @@
+{
+  "phase": 224,
+  "mock": "PASS_NUMERIC_CONTEXT_AND_BROWSER",
+  "offline_real": "PASS_SAVED_E04_E09_SYNTHETIC_OUTPUT_REPLAY_AND_PACKAGE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "frontend_tests": 132,
+  "browser_scenarios": 2,
+  "reports": ["evidence/phase-224/numbers.json", "evidence/phase-224/perturb.json"],
+  "package": "evidence/phase-224/package.json"
+}

@@ -1,0 +1,64 @@
+{
+  "phase": 108,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python var/phase106/live.py layer",
+      "exit_code": 0,
+      "result": "3 originals, 36 pages, isolated Chrome"
+    },
+    {
+      "command": "bash var/phase106/runmeasure.sh",
+      "exit_code": 0,
+      "result": "35 comparable pages, 33 numeric discrepancies"
+    },
+    {
+      "command": "python var/phase108/crops.py",
+      "exit_code": 0,
+      "result": "2 visual pilots"
+    },
+    {
+      "command": "pytest tests/unit/test_service_clause.py",
+      "exit_code": 1,
+      "result": "2 failed, 9 passed"
+    },
+    {
+      "command": "pytest tests/unit/test_service_clause.py tests/unit/test_amended_price.py tests/test_paddle_mobile.py",
+      "exit_code": 0,
+      "result": "36 passed"
+    },
+    {
+      "command": "python var/phase108/check.py",
+      "exit_code": 0,
+      "result": "2 visual rereads"
+    },
+    {
+      "command": "pytest -m 'not pg and not live' tests/unit/test_procurement*.py tests/unit/test_contract*.py tests/unit/test_cny*.py tests/unit/test_service_clause.py tests/unit/test_amended_price.py tests/unit/test_compare_pdf_text.py tests/test_paddle_mobile.py tests/integration/test_cny_comparison.py",
+      "exit_code": 0,
+      "result": "321 passed, 1 warning"
+    },
+    {
+      "command": "bash var/phase108/real.sh",
+      "exit_code": 0,
+      "result": "2 originals, 29 pages, 12 Excel rows"
+    },
+    {
+      "command": "python var/phase108/validate.py",
+      "exit_code": 0,
+      "result": "2 preserved histories, 1 matching total under review, 1 withheld"
+    },
+    {
+      "command": "python var/phase108/report.py",
+      "exit_code": 0,
+      "result": "11 originals, 81 pages"
+    },
+    {
+      "command": "node var/phase108/check.cjs",
+      "exit_code": 0,
+      "result": "66 fields, 6 workbooks"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# OmniOCR-Hub
+
+> Evidence-first local document parsing and field extraction. Offline preview; not released.
+> Every value carries page/atom evidence; critical fields are never auto-accepted without calibrated
+> evidence. Document content and model output never grant permissions.
+
+## Discovery
+
+- GET /api/v1/capabilities: operations the calling key may use, enabled engines, schema templates,
+  export formats and limits. Start here.
+- GET /openapi.json: full request/response schemas.
+- Errors are JSON `{code, message, request_id, retryable, details}`; branch on `code`, not on text.
+- List endpoints return `next_cursor`; pass it back as `cursor` until it is null.
+
+## Operations
+
+- POST /api/v1/jobs: submit a file (multipart `file`, optional `options` JSON, `Idempotency-Key` header).
+- GET /api/v1/jobs/{job_id}: status, node progress and budget.
+- GET /api/v1/jobs/{job_id}/result: pinned revision with fields, evidence and verification.
+- GET /api/v1/jobs/{job_id}/events: server-sent events; resume with `Last-Event-ID`.
+- POST /api/v1/jobs/{job_id}/cancel: cancel; in-flight external results are discarded.
+- GET /api/v1/jobs/{job_id}/usage: pages, invocations, budget, artifacts; unknown values are null with a reason.
+- GET /api/v1/documents/{document_id}/inspect: revisions and per-page outcome, class and atom counts.
+- POST /api/v1/documents/{document_id}/parse: re-parse as the next revision; earlier revisions stay.
+- POST /api/v1/documents/{document_id}/verify: re-check every evidence reference of a revision.
+- POST /api/v1/documents/{document_id}/extract: run a schema ({template}, {inline} or {name,version})
+  with the local rules extractor on a pinned revision; nothing is persisted.
+- POST /api/v1/documents/{document_id}/classify: page labels, half-open split ranges and sections.
+- POST /api/v1/documents/{document_id}/split requires Idempotency-Key, jobs:create, jobs:read and
+  evidence:sensitive. Supply revision, revision_sha256 and 1–64 ranges. Each range has a zero-based
+  start, exclusive end and built-in template or null. Cover all pages once in order. Leave failed pages
+  unassigned. At least one template is required. Poll the new job. A stale revision returns 409.
+  Results keep original page indices. Field paths start with records[i]. Previous decisions stay in history.
+- GET /api/v1/documents/{document_id}/graph/views/{view}: `physical` or `logical` relation edges.
+- POST /api/v1/documents/{document_id}/evaluate: coverage; accuracy only with caller ground truth.
+- GET /api/v1/documents/{document_id}/compare: field changes between two revisions.
+- POST /api/v1/exports/batch accepts job_ids (1–20 distinct jobs), format, optional workbook_locale
+  ("en" or "zh-CN") and optional require_latest (default false). For a current batch use true.
+  On BATCH_CHANGED (409) refresh the list and verify the new selection. For explicit history use
+  false. The workbook adds Records for split ranges and Line items for indexed rows if present.
+- GET /api/v1/jobs with include_progress=true identifies current_result and, when authorized,
+  record_summary. The default batch_id filter returns the newest job per document, including
+  failed and pending attempts. Set batch_history=true to list earlier runs.
+- POST /api/v1/documents/{document_id}/exports: json, markdown, evidence, csv, txt, html, xlsx, jsonl,
+  zip, searchable_pdf. All formats come from the same revision.
+- POST /api/v1/reviews/{item_id}/decisions: reviewer decision with `If-Match`.
+- GET /api/v1/schemas: published schema versions.
+
+## SDK and CLI
+
+- Python: `from omniocr.sdk import Client` (submit, wait, cancel, result, events, export, extract, verify,
+  classify, split, evaluate, compare, usage, capabilities). See examples/sdk_quickstart.py.
+- CLI: `omniocr parse FILE`, `omniocr doc {inspect,verify,extract,classify,split,graph,evaluate,compare,export} DOC_ID`,
+  `omniocr capabilities`. JSON on stdout; exit 0 ok, 2 refused/invalid, 3 job failed, 4 not terminal,
+  5 not found.
+
+## Not provided
+
+- No MCP server, GraphRAG, general-purpose agent or OpenAI-compatible endpoint.
+- External model calls are disabled by default and need an approved budget, window and kill switch.

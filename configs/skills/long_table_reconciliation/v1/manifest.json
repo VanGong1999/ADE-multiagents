@@ -1,0 +1,30 @@
+{
+  "skill_id": "long_table_reconciliation",
+  "version": 1,
+  "locales": [
+    "zh-CN",
+    "en"
+  ],
+  "triggers": {
+    "schema_template": "vat_invoice",
+    "has_continued_tables": true
+  },
+  "input_schema_ref": "skill-input-table-rows@1",
+  "output_schema_ref": "skill-output-row-report@1",
+  "allowed_tool_refs": [
+    "extract.fields@1"
+  ],
+  "budget": {
+    "max_tool_calls": 64,
+    "max_provider_calls": 0,
+    "max_context_bytes": 4096
+  },
+  "excluded_conditions": [
+    "SOURCE_DELETED",
+    "ACL_REVOKED"
+  ],
+  "approval_path": "workspace_skill_maintainer_and_independent_approver",
+  "eval_suite": "fixture-long-table-reconciliation@1",
+  "owner": "platform_builtin",
+  "content_digest": "sha256:c72430151a33bd094cc8942484fb6d67eb9ca844511cbed56686c0d56f8d8780"
+}

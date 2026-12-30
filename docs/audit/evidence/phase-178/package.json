@@ -1,0 +1,37 @@
+{
+  "wheel": "omniocr-0.1.0.dev0-py3-none-any.whl",
+  "wheel_sha256": "0beb2e682ca448a1ccf00f291fda59a532ac04155b4f1bd685aa1ba7f1dc71fa",
+  "sdist": "omniocr-0.1.0.dev0.tar.gz",
+  "reproducible_wheel": true,
+  "isolated_import": true,
+  "web_bundle": true,
+  "web_files_verified": 140,
+  "combined_sha256": "64ef7bb93f2b7203eb6f917c9754c3c018c60c3e94353de115e8247db11391c9",
+  "augment12_sha256": "f260edeef514de616c494a8838893886b8cddd21cf621848f8816d97424826ac",
+  "study_sha256": "0a8ed2340402da2cd8645adc202374cc3becc78dbae14a6ffc9976e0c0f196e1",
+  "historical_model_only_samples": 20,
+  "retry_measurements": {
+    "control": {
+      "received": 10,
+      "located": 8,
+      "attempts": 16,
+      "units": 168
+    },
+    "scoped_retry": {
+      "received": 14,
+      "located": 12,
+      "attempts": 21,
+      "units": 193
+    }
+  },
+  "orientation_pairs": 18,
+  "local_workspace_signin": true,
+  "installed_batch_comparison_inputs": true,
+  "installed_mock_cli_parse": true,
+  "installed_cli_verify_export": true,
+  "test_dependencies": "existing pinned Python environment",
+  "outputs": [
+    "export.zip",
+    "result.json"
+  ]
+}

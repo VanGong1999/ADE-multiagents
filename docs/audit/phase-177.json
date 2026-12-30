@@ -1,0 +1,11 @@
+{
+  "phase": 177,
+  "mock": "PASS_TARGETED",
+  "offline_real": "FAIL_PERFORMANCE",
+  "authorized_live": "NOT_RUN",
+  "tests": {"initial_pass": 57, "initial_failure": 1, "overlapping_tooling_rerun_pass": 9, "deselected": 12},
+  "performance": "evidence/phase-177/performance.json",
+  "package": "evidence/phase-177/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

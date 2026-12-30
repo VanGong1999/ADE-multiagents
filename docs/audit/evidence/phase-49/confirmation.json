@@ -1,0 +1,423 @@
+{
+  "series": "confirmation",
+  "scope": "synthetic, E09, 200 DPI, native text off, local OCR",
+  "version": "tesseract 4.1.1",
+  "decoder": "cny-glyph-v1",
+  "bank": "6cca1d9f66959b655d652aee916138ef0d276239ba150d7b0740628ab27870b0",
+  "rows": [
+    {
+      "format": "PDF16",
+      "case": 0,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 0,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 1,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 1,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 2,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 2,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 3,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 3,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 4,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 4,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 5,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF16",
+      "case": 5,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 0,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 0,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 1,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 1,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 2,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 2,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 3,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 3,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 4,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 4,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 5,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PNG",
+      "case": 5,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 0,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 0,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 1,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 1,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 2,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 2,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 3,
+      "expected": "match",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "match",
+      "held": false,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 3,
+      "expected": "mismatch",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "mismatch",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 4,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 4,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "missing",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 5,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "JPEG",
+      "case": 5,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    }
+  ],
+  "counts": {
+    "first": {
+      "missing": 34,
+      "correct": 2
+    },
+    "advisory": {
+      "correct": 28,
+      "missing": 8
+    },
+    "status": {
+      "unreadable": 34,
+      "match": 1,
+      "mismatch": 1
+    },
+    "disposition": {
+      "needs_review": 36
+    }
+  }
+}

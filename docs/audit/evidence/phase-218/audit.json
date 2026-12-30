@@ -1,0 +1,30 @@
+{
+  "components": 150,
+  "runtime": 47,
+  "by_policy": {
+    "allow": 43,
+    "review": 4,
+    "unknown": 0,
+    "deny": 0
+  },
+  "wheel_metadata": [
+    "colorama",
+    "flatbuffers",
+    "greenlet",
+    "onnxruntime",
+    "protobuf",
+    "tzdata"
+  ],
+  "review": [
+    "pypi:certifi@2026.11.20 MPL-2.0",
+    "pypi:psycopg@3.3.10 LGPL-3.0-only",
+    "pypi:psycopg-binary@3.3.10 LGPL-3.0-only",
+    "pypi:pypdfium2@4.30.0 (Apache-2.0 OR BSD-3-Clause) AND LicenseRef-PdfiumThirdParty"
+  ],
+  "blocking": [],
+  "hashes": {
+    "SHA-256": 463,
+    "SHA-512": 90
+  },
+  "sha256": "572846d773ee4c99cf6c541b18bd5c8185fe1b975fa983418beda01b7b786286"
+}

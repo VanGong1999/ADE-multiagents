@@ -1,0 +1,99 @@
+{
+  "phase": 131,
+  "code": [
+    "b7784ed",
+    "a39211d",
+    "ff6fbcf",
+    "b474154"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_CHART_CROSSCHECK",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "FAILURE_OBSERVED_ON_PREVIOUS_REVISION",
+  "release": "BLOCKED",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py -k chart_only",
+      "exit_code": 1,
+      "result": "missing region reason before implementation"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py",
+      "exit_code": 0,
+      "result": "34 passed"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "560 files"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "318 files"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "80 passed"
+    },
+    {
+      "command": "bash var/phase130/check2.sh",
+      "exit_code": 0,
+      "result": "4 passed"
+    },
+    {
+      "command": "bash var/phase129/cpu.sh",
+      "exit_code": 1,
+      "result": "29 passed, 5 failed"
+    },
+    {
+      "command": "bash var/phase129/cpu2.sh",
+      "exit_code": 0,
+      "result": "5 passed"
+    },
+    {
+      "command": "bash var/phase130/limits.sh",
+      "exit_code": 0,
+      "result": "19 passed, 1 deselected"
+    },
+    {
+      "command": "bash var/phase130/retry.sh",
+      "exit_code": 0,
+      "result": "6 passed, 1 deselected, retry test 3.96s"
+    },
+    {
+      "command": "bash var/phase131/buildverify.sh",
+      "exit_code": 0,
+      "result": "bundle and source compared bytewise, workbench HTTP 200"
+    },
+    {
+      "command": "bash var/phase131/browser.sh",
+      "exit_code": 1,
+      "result": "harness assumed E04 locks the PDF layer selector like E01"
+    },
+    {
+      "command": "bash var/phase131/browser.sh",
+      "exit_code": 0,
+      "result": "E04 rev 1 and E01 rev 2 succeeded, missing, chart_no_text=2, first source overlay matched"
+    },
+    {
+      "command": "make coverage",
+      "exit_code": 2,
+      "result": "GitHub Actions 158343367322 Ubuntu 24.04, 2536 passed, 131 skipped, 6 failed"
+    },
+    {
+      "command": "bash var/phase129/cpu3.sh",
+      "exit_code": 0,
+      "result": "34 passed in 6.4m"
+    }
+  ]
+}

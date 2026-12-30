@@ -1,0 +1,21 @@
+{
+  "phase": 213,
+  "mock": "PASS_EXTRACTION_REPEAT_AND_FOCUS",
+  "offline_real": "PASS_MAC_DEVELOPMENT_REPLAY_SAVED_OCR",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"passed": 1578, "deselected": 16, "warnings": 1},
+  "development": {
+    "documents": 13,
+    "fields": 78,
+    "rules_equal": 78,
+    "simulated_repeat": {
+      "primary_equal": 78,
+      "alternatives_before": 119,
+      "alternatives_after": 73,
+      "review_before": 32,
+      "review_after": 32
+    }
+  },
+  "package": "evidence/phase-213/package.json"
+}

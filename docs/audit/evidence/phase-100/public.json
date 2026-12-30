@@ -1,0 +1,212 @@
+{
+  "hb": {
+    "source": {
+      "pages": 3,
+      "engines": [
+        "E04"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination",
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1
+      ],
+      "missing": [
+        "party_b"
+      ],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "sha256": "75595e0126d5051224bd9e486374d980a978a7f70c7bd3b14fed14a755769eaa",
+    "baseline": {
+      "pages": 3,
+      "engines": [
+        "E04"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination",
+        "pagination"
+      ],
+      "matched": [
+        "contract_no"
+      ],
+      "source_pages": [
+        1
+      ],
+      "missing": [
+        "party_b",
+        "amount"
+      ],
+      "wrong": [
+        "party_a"
+      ],
+      "zip_verified": true
+    },
+    "revised": {
+      "pages": 3,
+      "engines": [
+        "E04"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination",
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "final": {
+      "pages": 3,
+      "engines": [
+        "E04"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination",
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    }
+  },
+  "sh2": {
+    "source": {
+      "pages": 2,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "sha256": "fe253eba0af1599728628bf53ad400e7e6faa6f6e0a292abea1f5883f72d42dd",
+    "baseline": {
+      "pages": 2,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "partial",
+      "reason": "NO_SIGNAL",
+      "links": [],
+      "matched": [],
+      "source_pages": [],
+      "missing": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "revised": {
+      "pages": 2,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "final": {
+      "pages": 2,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    }
+  }
+}

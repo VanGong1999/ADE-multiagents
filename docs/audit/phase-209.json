@@ -1,0 +1,18 @@
+{
+  "phase": 209,
+  "mock": "PASS_AUTHENTICATED_LOOPBACK_OCR_AND_BATCH_EXPORT_ASSERTIONS",
+  "offline_real": "PASS_MAC_ZIP_INSTALL_AND_E09_SYNTHETIC_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"backend": 36, "web": 116, "browser_registration": 1},
+  "installed_custom_fixture": {
+    "registration_requests": 0,
+    "authenticated_calls": 3,
+    "sample_difference": true,
+    "verified_exported_files": 2,
+    "finder_dialog": "NOT_RUN",
+    "harness_exit_after_checks": 1,
+    "finder_metadata_cleanup_exit": 0
+  },
+  "package": "evidence/phase-209/package.json"
+}

@@ -1,0 +1,26 @@
+{
+  "phase": 201,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_MAC_SAVED_OCR_RULES_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED",
+  "development_replay": {
+    "files": 13,
+    "pages": 88,
+    "fields": 78,
+    "normalized_before": 45,
+    "normalized_after": 46,
+    "unchanged": 74,
+    "date_review": 1,
+    "reference_only": 2,
+    "reference_conflict_removed": 1
+  },
+  "tests": {
+    "unit_grounding_contract": {"passed": 1658, "deselected": 6},
+    "focused_including_handoff": {"passed": 130, "deselected": 13},
+    "workbook_recheck": 1,
+    "web": 116
+  },
+  "package": "evidence/phase-201/package.json"
+}

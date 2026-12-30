@@ -1,0 +1,49 @@
+{
+  "phase": 107,
+  "mock": "PASS_TARGETED",
+  "offline_real": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "npm --prefix web test -- src/components/numberDifferences.test.ts",
+      "exit_code": 1,
+      "failed": 1,
+      "passed": 3
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "passed": 68
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0
+    },
+    {
+      "command": "bash var/phase106/reading.sh",
+      "exit_code": 0,
+      "passed": 1,
+      "scope": "Chrome, mocked candidate texts"
+    },
+    {
+      "command": "bash var/phase107/buildverify.sh",
+      "exit_code": 0,
+      "report": "evidence/phase-107/package.json",
+      "http": 200,
+      "active_jobs": 0
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/unit/test_compare_pdf_text.py",
+      "exit_code": 1,
+      "passed": 3,
+      "failed": 1
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider tests/unit/test_compare_pdf_text.py",
+      "exit_code": 0,
+      "passed": 4,
+      "failed": 0
+    }
+  ]
+}

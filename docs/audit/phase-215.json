@@ -1,0 +1,10 @@
+{
+  "phase": 215,
+  "mock": "PASS_SDK_RETRY_AND_STORAGE_INTEGRITY",
+  "offline_real": "PASS_MAC_E04_LARGE_PDF_EQUIVALENCE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"passed": 137, "deselected": 16, "warnings": 2},
+  "measurements": ["evidence/phase-215/stats.json", "evidence/phase-215/stages.json"],
+  "package": "evidence/phase-215/package.json"
+}

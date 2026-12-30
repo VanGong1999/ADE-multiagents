@@ -1,0 +1,134 @@
+{
+  "contract-0.pdf": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "contract-1.pdf": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "contract-2.pdf": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "contract-3.pdf": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-0.pdf": {
+    "exact": 12,
+    "expected": 12,
+    "extra": [],
+    "grounded": 12,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-1.pdf": {
+    "exact": 15,
+    "expected": 15,
+    "extra": [],
+    "grounded": 15,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-2.pdf": {
+    "exact": 18,
+    "expected": 18,
+    "extra": [],
+    "grounded": 18,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-3.pdf": {
+    "exact": 21,
+    "expected": 21,
+    "extra": [],
+    "grounded": 21,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-0.pdf": {
+    "exact": 19,
+    "expected": 19,
+    "extra": [],
+    "grounded": 19,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-1.pdf": {
+    "exact": 19,
+    "expected": 19,
+    "extra": [],
+    "grounded": 19,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-2.pdf": {
+    "exact": 19,
+    "expected": 19,
+    "extra": [],
+    "grounded": 19,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-3.pdf": {
+    "exact": 19,
+    "expected": 19,
+    "extra": [],
+    "grounded": 19,
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  }
+}

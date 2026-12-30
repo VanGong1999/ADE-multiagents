@@ -1,0 +1,16 @@
+{
+  "phase": 155,
+  "code": ["fdf0cad"],
+  "mock": "PASS_TARGETED",
+  "pytest_passed": 303,
+  "postgres_deselected": 10,
+  "chrome": 1,
+  "offline_real": "PASS_REPLAY_AND_EXISTING_REVIEW",
+  "development_contracts": 11,
+  "development_pages": 81,
+  "changed_amount_records": 0,
+  "limit_draft_visible_after": false,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-155/package.json"
+}

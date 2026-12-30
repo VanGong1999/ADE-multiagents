@@ -1,0 +1,4484 @@
+{
+  "development": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    }
+  ],
+  "confirmation": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "wrong_or_conflict",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_stamp",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "wrong_or_conflict",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "tilt_motion_stamp",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    }
+  ],
+  "seal_regression": [
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    }
+  ],
+  "seal_confirmation": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    }
+  ],
+  "seal_holdout": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "miss",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "miss",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "amount",
+      "before": "wrong_or_conflict",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true
+    }
+  ],
+  "line_confirmation": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    }
+  ],
+  "line_holdout": [
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "wrong_or_conflict",
+      "after": "wrong_or_conflict",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "contract_no",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "amount",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "sign_date",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_a",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "clean",
+      "field": "party_b",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "clean",
+      "field": "signer",
+      "before": "exact",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "party_b",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_tilt_motion",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    }
+  ],
+  "word_checks": [
+    {
+      "cohort": "replay",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_a",
+      "correct": false,
+      "flag": true
+    },
+    {
+      "cohort": "replay",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "replay",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": false,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": true
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": false,
+      "flag": true
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_a",
+      "correct": true,
+      "flag": false
+    },
+    {
+      "cohort": "fresh",
+      "field": "party_b",
+      "correct": false,
+      "flag": true
+    },
+    {
+      "cohort": "fresh",
+      "field": "signer",
+      "correct": true,
+      "flag": false
+    }
+  ],
+  "aligned_holdout": [
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "wrong_or_conflict",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_a",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "wrong_or_conflict",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "miss",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_b",
+      "before": "abstain",
+      "after": "abstain",
+      "review": false,
+      "blank": true
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_horizontal_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "wrong_or_conflict",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "contract_no",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "amount",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "sign_date",
+      "before": "miss",
+      "after": "exact",
+      "review": false,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_a",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "party_b",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    },
+    {
+      "chain": "stamp_vertical_tilt",
+      "field": "signer",
+      "before": "miss",
+      "after": "exact",
+      "review": true,
+      "blank": false
+    }
+  ]
+}

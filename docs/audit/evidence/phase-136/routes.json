@@ -1,0 +1,35 @@
+{
+  "sha256": "4baf6740a7f4ef762d0df9139282cdfd66a1b8942163584091039517e363fa06",
+  "policy": "auto",
+  "pages": [
+    {
+      "page": 1,
+      "kind": "hybrid",
+      "routed": [
+        "E04",
+        "E09"
+      ],
+      "readings": [
+        "E04",
+        "E09",
+        "PDF_TEXT"
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "native",
+      "routed": [],
+      "readings": [
+        "PDF_TEXT"
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "native",
+      "routed": [],
+      "readings": [
+        "PDF_TEXT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "01-mixed": {
+    "files": {
+      "conflict.pdf": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 1,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      },
+      "contract.bmp": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 6,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "invoice.png": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "vat_invoice",
+        "reason": null,
+        "fields": 15,
+        "normalized": 15,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "mismatch.webp": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 18,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "multipage.tiff": {
+        "status": "partial",
+        "pages": 2,
+        "template": null,
+        "reason": "MULTIPLE_RECORDS",
+        "fields": 0,
+        "normalized": 0,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "native-annex.pdf": {
+        "status": "succeeded",
+        "pages": 3,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 6,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      },
+      "receipt-scan.pdf": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 19,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "receipt.jpg": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 19,
+        "engines": [
+          "E04"
+        ],
+        "zip_verified": true
+      },
+      "table.pdf": {
+        "status": "partial",
+        "pages": 1,
+        "template": null,
+        "reason": "NO_SIGNAL",
+        "fields": 0,
+        "normalized": 0,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      }
+    },
+    "split_verified": true
+  },
+  "MinerU/01-mixed": {
+    "files": {
+      "conflict.pdf": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 1,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      },
+      "contract.bmp": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 6,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "invoice.png": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "vat_invoice",
+        "reason": null,
+        "fields": 15,
+        "normalized": 15,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "mismatch.webp": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 16,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "multipage.tiff": {
+        "status": "partial",
+        "pages": 2,
+        "template": null,
+        "reason": "MULTIPLE_RECORDS",
+        "fields": 0,
+        "normalized": 0,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "native-annex.pdf": {
+        "status": "succeeded",
+        "pages": 3,
+        "template": "purchase_contract",
+        "reason": null,
+        "fields": 6,
+        "normalized": 6,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      },
+      "receipt-scan.pdf": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 19,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "receipt.jpg": {
+        "status": "succeeded",
+        "pages": 1,
+        "template": "purchase_receipt",
+        "reason": null,
+        "fields": 19,
+        "normalized": 19,
+        "engines": [
+          "E01"
+        ],
+        "zip_verified": true
+      },
+      "table.pdf": {
+        "status": "partial",
+        "pages": 1,
+        "template": null,
+        "reason": "NO_SIGNAL",
+        "fields": 0,
+        "normalized": 0,
+        "engines": [
+          "PDF_TEXT"
+        ],
+        "zip_verified": true
+      }
+    },
+    "split_verified": true
+  },
+  "02-forms": {
+    "business_license.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "business_license",
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "business_license.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "business_license",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "certificate.jpg": {
+      "expected": 5,
+      "exact": 5,
+      "grounded": 5,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "certificate",
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "certificate.pdf": {
+      "expected": 5,
+      "exact": 5,
+      "grounded": 5,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "certificate",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "red_header_notice.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "red_header_notice",
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "red_header_notice.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "red_header_notice",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    }
+  },
+  "MinerU/02-forms": {
+    "business_license.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "business_license",
+      "engines": [
+        "E01"
+      ],
+      "zip_verified": true
+    },
+    "business_license.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "business_license",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "certificate.jpg": {
+      "expected": 5,
+      "exact": 5,
+      "grounded": 5,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "certificate",
+      "engines": [
+        "E01"
+      ],
+      "zip_verified": true
+    },
+    "certificate.pdf": {
+      "expected": 5,
+      "exact": 5,
+      "grounded": 5,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "certificate",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "red_header_notice.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "red_header_notice",
+      "engines": [
+        "E01"
+      ],
+      "zip_verified": true
+    },
+    "red_header_notice.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "template": "red_header_notice",
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    }
+  },
+  "03-invoices": {
+    "invoice-0.pdf": {
+      "expected": 12,
+      "exact": 12,
+      "grounded": 12,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    },
+    "invoice-1.pdf": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    },
+    "invoice-2.pdf": {
+      "expected": 18,
+      "exact": 18,
+      "grounded": 18,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": true
+    },
+    "invoice-3.pdf": {
+      "expected": 21,
+      "exact": 21,
+      "grounded": 21,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    }
+  },
+  "MinerU/03-invoices": {
+    "invoice-0.pdf": {
+      "expected": 12,
+      "exact": 12,
+      "grounded": 12,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    },
+    "invoice-1.pdf": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    },
+    "invoice-2.pdf": {
+      "expected": 18,
+      "exact": 18,
+      "grounded": 18,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": true
+    },
+    "invoice-3.pdf": {
+      "expected": 21,
+      "exact": 21,
+      "grounded": 21,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false
+    }
+  },
+  "04-scans": {
+    "contract-180.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 180,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "invoice-270.pdf": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 90,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "text_layer",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "invoice-tilt.png": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": -4.5,
+      "reason": "consensus",
+      "deskew": "corrected",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-90.png": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 270,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-soft.png": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-tilt.jpg": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": 3.5,
+      "reason": "consensus",
+      "deskew": "corrected",
+      "recovery": null,
+      "state": "succeeded"
+    }
+  },
+  "MinerU/04-scans": {
+    "contract-180.jpg": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 180,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "invoice-270.pdf": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 90,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "text_layer",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "invoice-tilt.png": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": -4.5,
+      "reason": "consensus",
+      "deskew": "corrected",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-90.png": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 270,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-soft.png": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": 0,
+      "reason": "consensus",
+      "deskew": "straight",
+      "recovery": null,
+      "state": "succeeded"
+    },
+    "receipt-tilt.jpg": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "extra": [],
+      "total_mismatch": false,
+      "orientation": 0,
+      "angle": 3.5,
+      "reason": "consensus",
+      "deskew": "corrected",
+      "recovery": null,
+      "state": "succeeded"
+    }
+  }
+}

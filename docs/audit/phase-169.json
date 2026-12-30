@@ -1,0 +1,12 @@
+{
+  "phase": 169,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_DEVELOPMENT_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 71, "postgres_skipped": 6, "frontend": 107, "chrome_local": 1},
+  "documents": 11, "pages": 81, "tables": 7, "cells": 224,
+  "affected_tables": 2, "unassigned_lines": 11, "overlap_links": 23,
+  "manual_accuracy": "NOT_RUN",
+  "package": "evidence/phase-169/package.json",
+  "release": "BLOCKED"
+}

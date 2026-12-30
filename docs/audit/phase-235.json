@@ -1,0 +1,10 @@
+{
+  "phase":235,
+  "mock":"PASS_MAC_INSTALL_RECOVERY",
+  "offline_real":"PASS_MAC_SSD_SDK_CHROME_BATCH_AND_RESET",
+  "public_assets":"PASS_HUGGING_FACE_PP_OCRV5_RANGE_FROM_1048576",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"passed":33,"jobs":3,"conflict_rows":32,"anchors":16},
+  "package":"evidence/phase-235/package.json"
+}

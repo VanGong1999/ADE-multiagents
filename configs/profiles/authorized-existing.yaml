@@ -1,0 +1,11 @@
+# Requires an approval file under configs/approvals/ (A1). Without it, E01-E05 stay non-dispatchable.
+name: authorized-existing
+scope: authorized_live
+engines: [E09, FIXTURE]
+requires_approval: A1
+concurrency: {global: 2, per_external_engine: 1, cpu_pool: 4, per_tenant: 1, per_workspace: 1, max_active_jobs_per_tenant: 100}
+limits: {max_file_bytes: 104857600, max_pages: 200, max_pixels: 25000000, max_document_pixels: 2000000000, max_render_seconds: 1800}
+storage: {var_budget_bytes: 21474836480, refuse_when_fs_used_ratio: 0.97}
+budgets: {default_job_cost_units: 5000, default_job_wall_seconds: 900}
+egress: {deepseek: disabled}
+auto_accept: false

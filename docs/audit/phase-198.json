@@ -1,0 +1,9 @@
+{
+  "phase": 198,
+  "mock": "PASS_LOCAL_HTTP_FIXTURE_AND_SERIAL_TRANSPORT",
+  "offline_real": "PASS_INSTALLED_CPU_E09_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "tests": {"trace_and_routing": 49, "sdk": 18, "web": 116, "manifest_verified": 4},
+  "package": "evidence/phase-198/package.json",
+  "release": "BLOCKED"
+}

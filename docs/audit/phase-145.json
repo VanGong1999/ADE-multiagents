@@ -1,0 +1,15 @@
+{
+  "phase": 145,
+  "code": ["4221b14"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "commands": [
+    {"command": "npm --prefix web run build", "exit_code": 0},
+    {"command": "npm --prefix web run typecheck", "exit_code": 0},
+    {"command": "npm --prefix web test -- filenameRules uploadCheck uploadResume uploadEngine", "exit_code": 0, "passed": 31},
+    {"command": "OMNIOCR_E2E_CHROME=1 npm run e2e -- production-ui.spec.ts -g 'filename rules preview|a mixed batch keeps|interrupted upload checks'", "cwd": "isolated web", "exit_code": 0, "passed": 3}
+  ],
+  "package": "evidence/phase-145/package.json"
+}

@@ -1,0 +1,69 @@
+{
+  "phase": 128,
+  "code": [
+    "79c76ca",
+    "90ca0b6"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py -k 'stamp_insert or disjoint_regions or symbol_changes'",
+      "exit_code": 1,
+      "result": "6 failures before implementation"
+    },
+    {
+      "command": "ruff check src/omniocr/operations/crosscheck.py tests/unit/test_crosscheck.py",
+      "exit_code": 1,
+      "result": "ambiguous local variable"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 1,
+      "result": "missing font helper type in previous stamp benchmark"
+    },
+    {
+      "command": "ruff check src tests tools examples && mypy",
+      "exit_code": 0,
+      "result": "317 sources checked by mypy"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py tests/unit/test_field_review.py tests/unit/test_cny*.py tests/unit/test_gross_cross_read.py tests/test_mineru4.py",
+      "exit_code": 0,
+      "result": "149 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "79 passed"
+    },
+    {
+      "command": "bash var/phase128/check.sh",
+      "exit_code": 0,
+      "result": "7 targeted Chrome tests passed in isolated copy"
+    },
+    {
+      "command": "python var/phase128/validate.py",
+      "exit_code": 0,
+      "result": "7 page status counts unchanged, identical multiset of 22 side, atom and number tuples, no remaining disjoint pairs"
+    },
+    {
+      "command": "bash var/phase128/buildverify.sh",
+      "exit_code": 0,
+      "result": "installed source and bundle match, workbench HTTP 200"
+    },
+    {
+      "command": "bash var/phase128/readback.sh",
+      "exit_code": 0,
+      "result": "Chrome reopened current batch, filtered numeric checks and navigated to a highlighted region"
+    }
+  ]
+}

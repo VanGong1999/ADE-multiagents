@@ -1,0 +1,38 @@
+{
+  "source": "https://guangxi.chinatax.gov.cn/xxgk/zfxxgk_22500/fdzdgknr/zcfg_22514/zcwj_22515/202012/P020240319563645968391.pdf",
+  "sha256": "122543cc1bad3376dbc9e80e5f2ac1ef4566fdd8e731e6c3e6deb35e3f097212",
+  "E04": {
+    "pages": 1,
+    "steps": 9,
+    "empty_fields": [
+      "invoice_code",
+      "invoice_no",
+      "issue_date",
+      "buyer_name",
+      "seller_name",
+      "amount_ex_tax",
+      "tax_rate",
+      "tax_amount",
+      "total"
+    ],
+    "ocr_candidates": 45,
+    "zip_verified": true
+  },
+  "E01": {
+    "pages": 1,
+    "steps": 9,
+    "empty_fields": [
+      "invoice_code",
+      "invoice_no",
+      "issue_date",
+      "buyer_name",
+      "seller_name",
+      "amount_ex_tax",
+      "tax_rate",
+      "tax_amount",
+      "total"
+    ],
+    "ocr_candidates": 21,
+    "zip_verified": true
+  }
+}

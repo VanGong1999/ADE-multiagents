@@ -1,0 +1,57 @@
+{
+  "invoice-24703.jpg": {
+    "exact": 21,
+    "expected": 21,
+    "extra": [],
+    "grounded": 21,
+    "misplaced": [],
+    "pages": 1,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-24800.jpg": {
+    "exact": 12,
+    "expected": 12,
+    "extra": [],
+    "grounded": 12,
+    "misplaced": [],
+    "pages": 1,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-24801.jpg": {
+    "exact": 15,
+    "expected": 15,
+    "extra": [],
+    "grounded": 15,
+    "misplaced": [],
+    "pages": 1,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-24802.jpg": {
+    "exact": 18,
+    "expected": 18,
+    "extra": [],
+    "grounded": 18,
+    "misplaced": [],
+    "pages": 1,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-24803.jpg": {
+    "exact": 21,
+    "expected": 21,
+    "extra": [],
+    "grounded": 21,
+    "misplaced": [],
+    "pages": 1,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "phase": 165,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_DEVELOPMENT_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "tests": {"backend": 13, "web_unit": 106, "chrome_synthetic": 1, "chrome_local": 1},
+  "contracts": 11,
+  "pages": 81,
+  "queries": 99,
+  "queries_with_quotes": 25,
+  "queries_with_leads_only": 23,
+  "quotes": 61,
+  "located_quotes_and_leads": 389,
+  "human_semantic_evaluation": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-165/package.json"
+}

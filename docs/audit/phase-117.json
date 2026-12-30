@@ -1,0 +1,80 @@
+{
+  "phase": 117,
+  "code": "c673d51",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "bash var/phase117/api.sh",
+      "exit_code": 0,
+      "result": "4 local reread tests, 3 deselected, includes restricted metadata"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "initial production build"
+    },
+    {
+      "command": "bash var/phase117/live.sh first",
+      "exit_code": 1,
+      "result": "first two jobs succeeded, disconnected driver terminated before second pass"
+    },
+    {
+      "command": "bash var/phase117/check.sh",
+      "exit_code": 0,
+      "result": "3 checks, disconnected worker stopped during teardown"
+    },
+    {
+      "command": "cd web && ./node_modules/.bin/vite build",
+      "exit_code": 0,
+      "result": "final assets"
+    },
+    {
+      "command": "bash var/phase117/verified.sh second",
+      "exit_code": 0,
+      "result": "sequential CPU reads, 2 pinned links"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase117/validate.py",
+      "exit_code": 0,
+      "result": "4 non-overlapping succeeded jobs, identical render digests, 21 field references per engine"
+    },
+    {
+      "command": "bash var/phase117/final.sh",
+      "exit_code": 0,
+      "result": "3 Chrome tests, including lost response, pause, resume and comparison retry"
+    },
+    {
+      "command": "bash var/phase117/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated wheel, source and assets checked, workbench HTTP 200"
+    },
+    {
+      "command": "npm --prefix web run typecheck",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "551 files"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "313 files"
+    }
+  ]
+}

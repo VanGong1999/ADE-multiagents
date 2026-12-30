@@ -1,0 +1,10 @@
+{
+  "phase": 200,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_PRIVATE_EXPORT_REPLAY_AND_INSTALLED_E09_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 84, "web": 116, "browser_limit_review": "PASS"},
+  "replayed": {"files": 13, "pages": 88, "open_fields": 26, "lookup_rows": 48, "without_keyword": 8, "limit_warnings": 1, "split_digits": 2, "unchanged_individual_workbooks": 13},
+  "package": "evidence/phase-200/package.json",
+  "release": "BLOCKED"
+}

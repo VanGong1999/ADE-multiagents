@@ -1,0 +1,37 @@
+{
+  "phase": 202,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_MAC_E04_FIXED_DEVELOPMENT_INPUTS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "dictionary": {
+    "equal": true,
+    "symbols": 18383,
+    "median_ms": {
+      "csafe": 19.77,
+      "index": 2.64
+    }
+  },
+  "first_pages": {
+    "pages": 13,
+    "lines": 252,
+    "identical": true,
+    "old_median_ms": 1476.9,
+    "new_median_ms": 1273.1,
+    "faster": 9,
+    "median_paired_delta_ms": -70.0
+  },
+  "regions": {
+    "regions": 24,
+    "lines": 203,
+    "identical": true,
+    "old_median_ms": 540.5,
+    "new_median_ms": 474.6,
+    "faster": 23,
+    "median_paired_delta_ms": -71.55
+  },
+  "tests": {
+    "targeted_passed": 131
+  },
+  "package": "evidence/phase-202/package.json"
+}

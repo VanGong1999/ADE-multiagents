@@ -1,0 +1,21 @@
+{
+  "scope": "mock_stage_recognize_tracemalloc",
+  "before": {
+    "peak_python_bytes": 37624023,
+    "job_status": "succeeded",
+    "error": null,
+    "receipts": 10,
+    "bytes": 35981168,
+    "pages": 10,
+    "render_digest": "642d0cac80b0ddd48fb075bb0df49aac4a1ae97f70e9a12c07bd72ce6c1f467a"
+  },
+  "after": {
+    "peak_python_bytes": 2669031,
+    "job_status": "succeeded",
+    "error": null,
+    "receipts": 10,
+    "bytes": 35981168,
+    "pages": 10,
+    "render_digest": "642d0cac80b0ddd48fb075bb0df49aac4a1ae97f70e9a12c07bd72ce6c1f467a"
+  }
+}

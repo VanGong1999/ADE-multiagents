@@ -1,0 +1,74 @@
+{
+  "business_license.jpg": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "business_license.pdf": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "PDF_TEXT"
+    ]
+  },
+  "certificate.jpg": {
+    "expected": 5,
+    "exact": 5,
+    "grounded": 5,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "certificate.pdf": {
+    "expected": 5,
+    "exact": 5,
+    "grounded": 5,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "PDF_TEXT"
+    ]
+  },
+  "red_header_notice.jpg": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "red_header_notice.pdf": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "PDF_TEXT"
+    ]
+  }
+}

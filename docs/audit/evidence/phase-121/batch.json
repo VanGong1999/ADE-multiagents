@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic_development",
+  "jobs": 4,
+  "non_overlapping": true,
+  "files": {
+    "multi.pdf": {
+      "counts": {
+        "matched": 135,
+        "changed": 2,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "changes": [
+        {
+          "page": 1,
+          "row": 3,
+          "column": 1,
+          "values": [
+            "1d",
+            "1"
+          ]
+        },
+        {
+          "page": 2,
+          "row": 1,
+          "column": 4,
+          "values": [
+            "金额（元）",
+            "金额(元)"
+          ]
+        }
+      ]
+    },
+    "p4.pdf": {
+      "counts": {
+        "matched": 15,
+        "changed": 1,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "changes": [
+        {
+          "page": 1,
+          "row": 1,
+          "column": 4,
+          "values": [
+            "金额（元）",
+            "金额(元)"
+          ]
+        }
+      ]
+    }
+  }
+}

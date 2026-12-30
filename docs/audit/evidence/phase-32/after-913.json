@@ -1,0 +1,954 @@
+{
+  "scope": "frozen synthetic test split, CPU Tesseract, languages=auto, dpi=200, native text disabled",
+  "batch_export": {
+    "files_verified": 10,
+    "fields_verified": 164,
+    "sha256": "a7608dd248e45406b967c1aa1847151847a0b1fbe898b4fe6a12d823f8facc90"
+  },
+  "dataset": "5e0d4e0453b24d5c334720ab9240db9e932230a33c6d509e9ecd39498f40d061",
+  "seed": 913,
+  "files": [
+    {
+      "sample": "contract-9130001-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 135,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7476930662264821
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8252057087646478
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract-9130001-small_font",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 135,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7587047012362407
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8311633774662924
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract-9130002-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 122,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7476930662264821
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8252057087646478
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract-9130002-small_font",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 122,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7587047012362407
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8268117367465736
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract-9130004-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 126,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7476930662264821
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "line"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8110030403912205
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW",
+            "LEADING_GLYPH_DROPPED"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract-9130004-small_font",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 126,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7587047012362407
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8268117367465736
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract_multipage-9132000-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 3,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 114,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0
+        },
+        {
+          "page": 2,
+          "reference_chars": 180,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0
+        },
+        {
+          "page": 3,
+          "reference_chars": 138,
+          "substitutions": 0,
+          "deletions": 3,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7504419377934913
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8286156497099563
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract_injection-9133000-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 242,
+          "substitutions": 9,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7476930662264821
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "line"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8326933837364432
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW",
+            "LEADING_GLYPH_DROPPED"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "contract_injection-9133001-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "purchase_contract",
+      "status": "succeeded",
+      "pages": 1,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 229,
+          "substitutions": 9,
+          "deletions": 1,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 2,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 1,
+        "predicted": 2,
+        "truth": 2,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "contract_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7504419377934913
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "amount",
+          "status": "correct",
+          "strict_match": false,
+          "cited_granularities": [
+            "line"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8282536348403734
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW",
+            "LEADING_GLYPH_DROPPED"
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "invoice_long-9135000-clean",
+      "initial_job_progress": {
+        "queued": {
+          "finished": 0,
+          "total": 9,
+          "stages": {
+            "ready": [
+              "inspect"
+            ]
+          }
+        },
+        "settled": {
+          "finished": 9,
+          "total": 9,
+          "stages": {}
+        }
+      },
+      "missing_critical_reviews": {},
+      "template": "vat_invoice",
+      "status": "succeeded",
+      "pages": 2,
+      "source_digest_matched": true,
+      "ocr_pages": [
+        {
+          "page": 1,
+          "reference_chars": 664,
+          "substitutions": 10,
+          "deletions": 34,
+          "insertions": 0
+        },
+        {
+          "page": 2,
+          "reference_chars": 726,
+          "substitutions": 13,
+          "deletions": 3,
+          "insertions": 0
+        }
+      ],
+      "critical": {
+        "correct": 3,
+        "wrong": 0,
+        "missing": 0,
+        "inserted": 0,
+        "absent": 0,
+        "strict_correct": 3,
+        "predicted": 3,
+        "truth": 3,
+        "unsupported": 0,
+        "role_errors": 0
+      },
+      "critical_fields": [
+        {
+          "path": "invoice_code",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7665711705713196
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "invoice_no",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "word"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.7531809034795827
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            1
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW"
+          ]
+        },
+        {
+          "path": "total",
+          "status": "correct",
+          "strict_match": true,
+          "cited_granularities": [
+            "line"
+          ],
+          "location": {
+            "status": "matched",
+            "best_iou": 0.8877820315292622
+          },
+          "evidence_refs": 1,
+          "verified_refs": 1,
+          "evidence_pages": [
+            2
+          ],
+          "reasons": [
+            "CRITICAL_FIELD_REQUIRES_REVIEW",
+            "LEADING_GLYPH_DROPPED"
+          ]
+        }
+      ]
+    }
+  ],
+  "ocr": {
+    "metric": "strict_cer_codepoint_visible_gt",
+    "errors": 141,
+    "reference_chars": 3059,
+    "micro_cer": 0.04609349460608042
+  },
+  "critical": {
+    "documents": 10,
+    "truth_fields": 21,
+    "predicted_fields": 21,
+    "correct": 21,
+    "strict_correct": 12,
+    "wrong": 0,
+    "missing": 0,
+    "inserted": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "exact_match": 1.0,
+    "strict_exact_match": 0.5714285714285714,
+    "unsupported_field_rate": 0.0,
+    "role_errors": 0,
+    "documents_evaluated": 10,
+    "documents_matched": 10,
+    "document_em": 1.0,
+    "evaluator": "fields-4"
+  }
+}

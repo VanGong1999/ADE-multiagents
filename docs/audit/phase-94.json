@@ -1,0 +1,72 @@
+{
+  "phase": 94,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/test_document_brackets.py",
+      "exit": 2,
+      "scope": "initial missing function"
+    },
+    {
+      "command": "pytest -q tests/test_document_brackets.py tests/test_paddle_mobile.py tests/security/test_trust_boundaries.py",
+      "exit": 0,
+      "passed": 25
+    },
+    {
+      "command": "pytest -q tests/integration/test_notice_brackets.py",
+      "exit": 0,
+      "passed": 1
+    },
+    {
+      "command": "python -m tools.check_form_batch --engine E04 --cli .venv/bin/omniocr",
+      "exit": 1,
+      "scope": "before final crop adjustment",
+      "grounded": 33,
+      "expected": 34
+    },
+    {
+      "command": "python -m tools.check_form_batch --engine E04 --cli .venv/bin/omniocr",
+      "exit": 0,
+      "grounded": 34,
+      "expected": 34
+    },
+    {
+      "command": "python var/phase94/controls.py",
+      "exit": 0,
+      "scope": "development only, exact line match is reported separately from no harmful replacements",
+      "original": 18,
+      "selected": 21,
+      "total": 24
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase94-preview --report docs/audit/evidence/phase-94/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase94-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase94-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 6,
+      "grounded": 34,
+      "expected": 34
+    },
+    {
+      "command": "python -m tools.check_mixed_batch --cli var/phase94-env/bin/omniocr",
+      "exit": 0,
+      "files": 9,
+      "pages": 12
+    },
+    {
+      "command": "python -m tools.check_invoice_batch --cli var/phase94-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 4,
+      "grounded": 66,
+      "expected": 66
+    }
+  ]
+}

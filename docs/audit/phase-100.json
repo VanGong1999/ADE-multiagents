@@ -1,0 +1,114 @@
+{
+  "phase": 100,
+  "mock": "PASS_TARGETED",
+  "offline_real": "LOCAL_CPU_AND_CHROME",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement_layout.py",
+      "scope": "before repair, first 17 tests",
+      "exit": 1,
+      "failed": 4,
+      "passed": 13
+    },
+    {
+      "command": "python -m pytest -q tests/integration/test_cny_comparison.py -k advisory",
+      "scope": "before reference font fix",
+      "exit": 1,
+      "failed": 2
+    },
+    {
+      "command": "python -m pytest -q tests/integration/test_cny_comparison.py",
+      "scope": "after reference font fix",
+      "exit": 0,
+      "passed": 3
+    },
+    {
+      "command": "python -m pytest -q tests/unit tests/integration/test_repair.py tests/integration/test_cny_comparison.py tests/test_document_brackets.py -m 'not live and not pg and not performance'",
+      "exit": 0,
+      "passed": 990
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_procurement_layout.py tests/unit/test_template_route.py",
+      "exit": 0,
+      "passed": 39
+    },
+    {
+      "command": "python -m pytest -m 'not pg' -q tests/integration/test_retry_policy.py",
+      "exit": 0,
+      "passed": 6,
+      "deselected": 1
+    },
+    {
+      "command": "bash var/phase100/package.sh",
+      "exit": 0,
+      "package": "evidence/phase-100/package.json",
+      "public": "evidence/phase-100/public.json"
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase100/real.py",
+      "scope": "initial default option value assertion before submit",
+      "exit": 1
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase100/real.py",
+      "scope": "default label and actual provider verified",
+      "exit": 0,
+      "files": 6,
+      "rows": "evidence/phase-100/browser.json"
+    },
+    {
+      "command": "python var/phase100/launcher.py",
+      "exit": 0,
+      "http": 200,
+      "jobs": 0,
+      "engines": [
+        "E01",
+        "E04",
+        "E09"
+      ],
+      "server_exit_after_sigterm": 143
+    },
+    {
+      "command": "bash var/phase100/old.sh",
+      "exit": 0,
+      "report": "evidence/phase-100/previous.json"
+    },
+    {
+      "command": "python -m tools.build_sample_pack --cli var/phase100-env/bin/omniocr --compare-mineru var/phase100/OmniOCR-25.zip",
+      "exit": 0,
+      "inputs": 25,
+      "pages": 28,
+      "formats": 6,
+      "engines": [
+        "E04",
+        "E01"
+      ],
+      "report": "evidence/phase-100/checks.json"
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase100/verify_pack.py",
+      "exit": 0,
+      "bytes": 2198617,
+      "sha256": "4989ea8fd8fd8ee4aeab3160d10b8b9b36cf054db9c6230acfabe43a494f3449",
+      "manifest": "evidence/phase-100/manifest.json"
+    },
+    {
+      "command": "node var/phase100/browser.cjs",
+      "exit": 0,
+      "tabs": 6,
+      "images": 8,
+      "download_verified": true
+    },
+    {
+      "command": "bash var/phase100/mineru.sh && python var/phase100/mineru_score.py",
+      "exit": 0,
+      "report": "evidence/phase-100/mineru.json"
+    },
+    {
+      "command": "bash var/phase89/explicit.sh E01 manualMinerU100 var/phase100-env/bin/omniocr auto && python var/phase100/manual.py",
+      "exit": 0,
+      "report": "evidence/phase-100/manual-mineru.json"
+    }
+  ]
+}

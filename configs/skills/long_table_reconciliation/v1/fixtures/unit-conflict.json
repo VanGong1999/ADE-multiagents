@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "first_header": "金额（元）",
+  "second_header": "金额（万元）",
+  "expect": {"continuation": false, "reason": "UNIT_CONFLICT"},
+  "negative": "same header text with a different unit must not be joined"
+}

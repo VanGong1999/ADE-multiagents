@@ -1,0 +1,11 @@
+{
+  "phase": 223,
+  "mock": "PASS_CACHE_IDENTITY_AND_VERSION_CHECKS",
+  "offline_real": "PASS_MAC_DUAL_E04_E09_CNY_REPLAY_AND_PACKAGE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "initial_regression": {"passed": 120, "failed": 1, "skipped": 3, "deselected": 8},
+  "post_fix_overlapping": [17, 9],
+  "reports": ["evidence/phase-223/cache.json"],
+  "package": "evidence/phase-223/package.json"
+}

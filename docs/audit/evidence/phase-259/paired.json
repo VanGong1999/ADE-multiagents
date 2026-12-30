@@ -1,0 +1,606 @@
+{
+  "258": [
+    {
+      "ms": 868.5,
+      "stages": {
+        "inspect": 67,
+        "render": 277,
+        "recognize": 387,
+        "reconcile": 18,
+        "ground": 7,
+        "extract": 6,
+        "verify": 18,
+        "repair": 16,
+        "finalize": 17
+      },
+      "calls": 1
+    },
+    {
+      "ms": 923.43,
+      "stages": {
+        "inspect": 76,
+        "render": 281,
+        "recognize": 428,
+        "reconcile": 19,
+        "ground": 7,
+        "extract": 7,
+        "verify": 19,
+        "repair": 15,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1029.18,
+      "stages": {
+        "inspect": 79,
+        "render": 302,
+        "recognize": 461,
+        "reconcile": 22,
+        "ground": 13,
+        "extract": 12,
+        "verify": 30,
+        "repair": 23,
+        "finalize": 22
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1331.38,
+      "stages": {
+        "inspect": 90,
+        "render": 411,
+        "recognize": 625,
+        "reconcile": 28,
+        "ground": 14,
+        "extract": 10,
+        "verify": 28,
+        "repair": 26,
+        "finalize": 21
+      },
+      "calls": 1
+    },
+    {
+      "ms": 801.98,
+      "stages": {
+        "inspect": 66,
+        "render": 259,
+        "recognize": 369,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 13,
+        "repair": 12,
+        "finalize": 12
+      },
+      "calls": 1
+    },
+    {
+      "ms": 737.71,
+      "stages": {
+        "inspect": 62,
+        "render": 233,
+        "recognize": 339,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 14,
+        "repair": 12,
+        "finalize": 11
+      },
+      "calls": 1
+    },
+    {
+      "ms": 762.51,
+      "stages": {
+        "inspect": 65,
+        "render": 230,
+        "recognize": 354,
+        "reconcile": 14,
+        "ground": 6,
+        "extract": 5,
+        "verify": 14,
+        "repair": 13,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 709.14,
+      "stages": {
+        "inspect": 64,
+        "render": 230,
+        "recognize": 312,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 13,
+        "repair": 12,
+        "finalize": 12
+      },
+      "calls": 1
+    },
+    {
+      "ms": 762.63,
+      "stages": {
+        "inspect": 63,
+        "render": 238,
+        "recognize": 338,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 6,
+        "verify": 16,
+        "repair": 14,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 825.15,
+      "stages": {
+        "inspect": 77,
+        "render": 271,
+        "recognize": 353,
+        "reconcile": 13,
+        "ground": 6,
+        "extract": 8,
+        "verify": 16,
+        "repair": 15,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 734.9,
+      "stages": {
+        "inspect": 62,
+        "render": 239,
+        "recognize": 326,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 13,
+        "repair": 12,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 849.12,
+      "stages": {
+        "inspect": 64,
+        "render": 246,
+        "recognize": 405,
+        "reconcile": 17,
+        "ground": 7,
+        "extract": 6,
+        "verify": 18,
+        "repair": 15,
+        "finalize": 17
+      },
+      "calls": 1
+    },
+    {
+      "ms": 773.26,
+      "stages": {
+        "inspect": 71,
+        "render": 242,
+        "recognize": 338,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 6,
+        "verify": 15,
+        "repair": 15,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 975.43,
+      "stages": {
+        "inspect": 67,
+        "render": 265,
+        "recognize": 490,
+        "reconcile": 20,
+        "ground": 9,
+        "extract": 7,
+        "verify": 21,
+        "repair": 17,
+        "finalize": 17
+      },
+      "calls": 1
+    },
+    {
+      "ms": 905.71,
+      "stages": {
+        "inspect": 76,
+        "render": 279,
+        "recognize": 393,
+        "reconcile": 16,
+        "ground": 7,
+        "extract": 38,
+        "verify": 17,
+        "repair": 13,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 779.44,
+      "stages": {
+        "inspect": 69,
+        "render": 240,
+        "recognize": 351,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 5,
+        "verify": 15,
+        "repair": 13,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 938.11,
+      "stages": {
+        "inspect": 84,
+        "render": 284,
+        "recognize": 429,
+        "reconcile": 17,
+        "ground": 8,
+        "extract": 6,
+        "verify": 18,
+        "repair": 16,
+        "finalize": 15
+      },
+      "calls": 1
+    },
+    {
+      "ms": 984.35,
+      "stages": {
+        "inspect": 77,
+        "render": 304,
+        "recognize": 454,
+        "reconcile": 19,
+        "ground": 7,
+        "extract": 7,
+        "verify": 19,
+        "repair": 17,
+        "finalize": 17
+      },
+      "calls": 1
+    },
+    {
+      "ms": 867.82,
+      "stages": {
+        "inspect": 116,
+        "render": 260,
+        "recognize": 347,
+        "reconcile": 16,
+        "ground": 6,
+        "extract": 6,
+        "verify": 23,
+        "repair": 16,
+        "finalize": 17
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1084.52,
+      "stages": {
+        "inspect": 130,
+        "render": 339,
+        "recognize": 453,
+        "reconcile": 19,
+        "ground": 9,
+        "extract": 8,
+        "verify": 21,
+        "repair": 19,
+        "finalize": 21
+      },
+      "calls": 1
+    }
+  ],
+  "259": [
+    {
+      "ms": 759.83,
+      "stages": {
+        "inspect": 69,
+        "render": 239,
+        "recognize": 339,
+        "reconcile": 13,
+        "ground": 6,
+        "extract": 5,
+        "verify": 14,
+        "repair": 13,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 921.77,
+      "stages": {
+        "inspect": 83,
+        "render": 319,
+        "recognize": 398,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 5,
+        "verify": 15,
+        "repair": 13,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 954.99,
+      "stages": {
+        "inspect": 71,
+        "render": 287,
+        "recognize": 448,
+        "reconcile": 19,
+        "ground": 8,
+        "extract": 7,
+        "verify": 22,
+        "repair": 16,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1115.92,
+      "stages": {
+        "inspect": 107,
+        "render": 343,
+        "recognize": 460,
+        "reconcile": 44,
+        "ground": 11,
+        "extract": 11,
+        "verify": 24,
+        "repair": 21,
+        "finalize": 21
+      },
+      "calls": 1
+    },
+    {
+      "ms": 903.16,
+      "stages": {
+        "inspect": 97,
+        "render": 304,
+        "recognize": 383,
+        "reconcile": 14,
+        "ground": 5,
+        "extract": 5,
+        "verify": 14,
+        "repair": 12,
+        "finalize": 12
+      },
+      "calls": 1
+    },
+    {
+      "ms": 765.1,
+      "stages": {
+        "inspect": 65,
+        "render": 240,
+        "recognize": 343,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 14,
+        "repair": 14,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 755.58,
+      "stages": {
+        "inspect": 64,
+        "render": 240,
+        "recognize": 338,
+        "reconcile": 14,
+        "ground": 6,
+        "extract": 6,
+        "verify": 14,
+        "repair": 12,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 749.31,
+      "stages": {
+        "inspect": 62,
+        "render": 225,
+        "recognize": 343,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 6,
+        "verify": 15,
+        "repair": 13,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 731.44,
+      "stages": {
+        "inspect": 69,
+        "render": 246,
+        "recognize": 310,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 5,
+        "verify": 12,
+        "repair": 12,
+        "finalize": 12
+      },
+      "calls": 1
+    },
+    {
+      "ms": 792.71,
+      "stages": {
+        "inspect": 63,
+        "render": 237,
+        "recognize": 369,
+        "reconcile": 16,
+        "ground": 6,
+        "extract": 6,
+        "verify": 16,
+        "repair": 13,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 753.92,
+      "stages": {
+        "inspect": 71,
+        "render": 247,
+        "recognize": 324,
+        "reconcile": 13,
+        "ground": 5,
+        "extract": 9,
+        "verify": 13,
+        "repair": 12,
+        "finalize": 12
+      },
+      "calls": 1
+    },
+    {
+      "ms": 953.62,
+      "stages": {
+        "inspect": 74,
+        "render": 279,
+        "recognize": 455,
+        "reconcile": 18,
+        "ground": 7,
+        "extract": 8,
+        "verify": 18,
+        "repair": 16,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 817.49,
+      "stages": {
+        "inspect": 78,
+        "render": 270,
+        "recognize": 346,
+        "reconcile": 14,
+        "ground": 6,
+        "extract": 7,
+        "verify": 15,
+        "repair": 15,
+        "finalize": 13
+      },
+      "calls": 1
+    },
+    {
+      "ms": 913.26,
+      "stages": {
+        "inspect": 81,
+        "render": 287,
+        "recognize": 418,
+        "reconcile": 15,
+        "ground": 6,
+        "extract": 8,
+        "verify": 15,
+        "repair": 14,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 877.69,
+      "stages": {
+        "inspect": 68,
+        "render": 306,
+        "recognize": 373,
+        "reconcile": 16,
+        "ground": 6,
+        "extract": 7,
+        "verify": 17,
+        "repair": 16,
+        "finalize": 15
+      },
+      "calls": 1
+    },
+    {
+      "ms": 880.58,
+      "stages": {
+        "inspect": 71,
+        "render": 268,
+        "recognize": 368,
+        "reconcile": 18,
+        "ground": 7,
+        "extract": 7,
+        "verify": 21,
+        "repair": 16,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1181.39,
+      "stages": {
+        "inspect": 105,
+        "render": 452,
+        "recognize": 470,
+        "reconcile": 19,
+        "ground": 10,
+        "extract": 7,
+        "verify": 19,
+        "repair": 17,
+        "finalize": 16
+      },
+      "calls": 1
+    },
+    {
+      "ms": 912.75,
+      "stages": {
+        "inspect": 82,
+        "render": 290,
+        "recognize": 403,
+        "reconcile": 19,
+        "ground": 7,
+        "extract": 7,
+        "verify": 17,
+        "repair": 15,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 881.86,
+      "stages": {
+        "inspect": 75,
+        "render": 285,
+        "recognize": 387,
+        "reconcile": 17,
+        "ground": 6,
+        "extract": 5,
+        "verify": 17,
+        "repair": 14,
+        "finalize": 14
+      },
+      "calls": 1
+    },
+    {
+      "ms": 1745.15,
+      "stages": {
+        "inspect": 110,
+        "render": 486,
+        "recognize": 859,
+        "reconcile": 39,
+        "ground": 14,
+        "extract": 16,
+        "verify": 35,
+        "repair": 35,
+        "finalize": 36
+      },
+      "calls": 1
+    }
+  ]
+}

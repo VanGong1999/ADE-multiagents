@@ -1,0 +1,13 @@
+{
+  "installed_cpu_batch": {
+    "prefix_review": {
+      "source_sha256": "959bc3cf26c0e5ba5de398f819fbbbfb27f66bb43f45b20a70ff3d436124f1bf",
+      "split_pages": 4,
+      "source_pages_reused": true,
+      "proposal_matches_truth": true,
+      "normalized_held": true,
+      "pending_in_workbook": true,
+      "auto_accepted": false
+    }
+  }
+}

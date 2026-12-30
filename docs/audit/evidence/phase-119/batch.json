@@ -1,0 +1,18 @@
+{
+  "synthetic": [
+    {
+      "pages": {
+        "different": 1
+      },
+      "matched_by_both": 6
+    },
+    {
+      "pages": {
+        "different": 1
+      },
+      "matched_by_both": 15
+    }
+  ],
+  "jobs": 4,
+  "non_overlapping": true
+}

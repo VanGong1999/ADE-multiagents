@@ -1,0 +1,17 @@
+{
+  "phase": 157,
+  "code": ["ced8b65"],
+  "mock": "PASS_TARGETED",
+  "pytest_groups_overlap": true,
+  "passed_by_group": {"focused":8,"regression":332,"final_tax":46,"chrome":1},
+  "offline_real": "PASS_SYNTHETIC_CPU_OCR",
+  "pdf_count": 2,
+  "native_text": "off",
+  "dpi": 200,
+  "written_checks": {"E09":["unreadable","unreadable"],"E04":["match","mismatch"]},
+  "tax_mismatches_detected": 4,
+  "normalized_amounts_released": 0,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-157/package.json"
+}

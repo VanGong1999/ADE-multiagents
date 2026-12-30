@@ -1,0 +1,96 @@
+{
+  "phase": 132,
+  "code": [
+    "ae84b7d",
+    "384b297",
+    "b43fcc5",
+    "4855eeb"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "commands": [
+    {
+      "command": "python tools/check_cpu_readings.py",
+      "exit_code": 0,
+      "result": "7 synthetic fixtures, E09 macOS 5.5.5"
+    },
+    {
+      "command": "bash var/phase132/native.sh",
+      "exit_code": 0,
+      "result": "15 passed, macOS"
+    },
+    {
+      "command": "PYTHONPATH=$PWD python var/phase132/tsv.py",
+      "exit_code": 0,
+      "result": "4 cases with original word boxes"
+    },
+    {
+      "command": "uv run pytest -q tests/integration/test_amount_digit_alert.py tests/integration/test_contract_line.py tests/integration/test_table_grid_pipeline.py",
+      "exit_code": 0,
+      "result": "GitHub Actions 158367826524, 16 passed on Ubuntu"
+    },
+    {
+      "command": "python -m pytest -q -m 'not live and not pg and not performance' -p no:cacheprovider --cov=omniocr --cov-report=json:var/phase132/coverage.json --durations=10",
+      "exit_code": 0,
+      "result": "2555 passed, 16 skipped, 116 deselected, macOS, started at 7869620"
+    },
+    {
+      "command": "python tools/coverage_gate.py var/phase132/coverage.json",
+      "exit_code": 1,
+      "result": "macOS parent only"
+    },
+    {
+      "command": "python tools/measure_parser_coverage.py var/phase132/.coverage var/phase132/parser",
+      "exit_code": 0,
+      "result": "68 passed, 1 deselected, 329 worker records"
+    },
+    {
+      "command": "python tools/coverage_gate.py var/phase132/parser/coverage.json",
+      "exit_code": 0,
+      "result": "core 91.11%, global 91.64%"
+    },
+    {
+      "command": "bash var/phase132/local.sh",
+      "exit_code": 0,
+      "result": "14 passed, 3 pg skipped, 6 local CPU integration files"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_parser_coverage.py",
+      "exit_code": 0,
+      "result": "2 passed"
+    },
+    {
+      "command": "python tools/measure_parser_coverage.py var/phase132/.coverage var/phase132/parser2",
+      "exit_code": 0,
+      "result": "68 passed, 329 worker observations"
+    },
+    {
+      "command": "python tools/coverage_gate.py var/phase132/parser2/coverage.json",
+      "exit_code": 0,
+      "result": "identical to first macOS supplemental report"
+    },
+    {
+      "command": "make coverage",
+      "exit_code": 2,
+      "result": "job failed before instrumentation, 2556 passed, 131 skipped, core 86.76%"
+    },
+    {
+      "command": "make coverage",
+      "exit_code": 0,
+      "result": "158379753873, 2558 passed, 131 skipped, 335 workers, core 91.70%, global 91.83%"
+    },
+    {
+      "command": "make web-check",
+      "exit_code": 0,
+      "result": "158379753384, 80 unit and 79 browser tests passed"
+    },
+    {
+      "command": "make supply-chain",
+      "exit_code": 2,
+      "result": "158379753795, Pillow 13.0.0 GHSA-rr9w-vmjp-9cg9, npm clean"
+    }
+  ],
+  "github_run": 51272299622
+}

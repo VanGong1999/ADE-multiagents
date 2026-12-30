@@ -1,0 +1,16 @@
+{
+  "phase":81,
+  "mock":"PASS",
+  "offline_real":"PUBLIC_AND_SYNTHETIC",
+  "authorized_live":"NOT_RUN",
+  "commands":[
+    {"command":"pytest -q tests/test_mineru4.py tests/test_paddle_mobile.py tests/unit/test_{extraction,wrapped_price,template_route,price_roles,service_price,contract_names,price_band,receipts,ir,classify_split}.py tests/integration/test_{auto_templates,fusion,record_split,mineru,schema_extraction_pipeline}.py tests/grounding","exit":0,"passed":365,"skipped":1,"skip_reason":"OMNIOCR_PG_DSN unset"},
+    {"command":"pytest -q tests/integration/test_mobile_cpu.py","exit":0,"passed":2},
+    {"command":"npm --prefix web test","exit":0,"passed":42},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase81-preview --report docs/audit/evidence/phase-81/package.json","exit":0},
+    {"command":"python tools/check_mixed_batch.py --cli var/phase81-env/bin/omniocr","exit":0},
+    {"command":"python var/public81/review.py","exit":0},
+    {"command":"python var/public81/report.py","exit":0}
+  ]
+}

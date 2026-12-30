@@ -1,0 +1,10 @@
+{
+  "phase": 241,
+  "mock": "PASS_WORKER_LIMIT_AND_PAGE_GUARDS",
+  "offline_real": "PASS_MAC_CPU_E04_E09_SYNTHETIC_IMAGES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"passed": 89, "warnings": 1, "timed_batches": 8, "memory_batches": 4, "zip_verified": 24},
+  "reports": ["evidence/phase-241/dual.json", "evidence/phase-241/batch.json", "evidence/phase-241/memory.json"],
+  "package": "evidence/phase-241/package.json"
+}

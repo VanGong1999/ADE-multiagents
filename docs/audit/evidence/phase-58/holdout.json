@@ -1,0 +1,1486 @@
+{
+  "group": "holdout",
+  "options": {
+    "schema": {
+      "template": "purchase_contract"
+    },
+    "languages": "auto",
+    "engines": [
+      "E09"
+    ],
+    "native_text": "off",
+    "dpi": 250,
+    "scan_recovery": true,
+    "repair": "auto",
+    "scan_recovery_version": "scan-recovery-v4"
+  },
+  "engine": "tesseract 4.1.1",
+  "rules": "rules/4",
+  "counts": {
+    "exact": 66,
+    "wrong_or_conflict": 1,
+    "miss": 1,
+    "abstain": 4
+  },
+  "rows": [
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "contract_no",
+      "expected": "HT-2034-4081",
+      "observed": "HT-2034-4081",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "amount",
+      "expected": "16480.95",
+      "observed": "16480.95",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "party_a",
+      "expected": "新城运输有限公司",
+      "observed": "新城运输有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "party_b",
+      "expected": "和盛贸易有限公司",
+      "observed": "和盛贸易有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "0-clear",
+      "sha256": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "field": "signer",
+      "expected": "田华",
+      "observed": "田华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "contract_no",
+      "expected": "HT-2034-4081",
+      "observed": "HT-2034-4081",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "amount",
+      "expected": "16480.95",
+      "observed": "16480.95",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "party_a",
+      "expected": "新城运输有限公司",
+      "observed": "新城运输有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "party_b",
+      "expected": "和盛贸易有限公司",
+      "observed": "和盛贸易有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "0-compound",
+      "sha256": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "field": "signer",
+      "expected": "田华",
+      "observed": "田华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "contract_no",
+      "expected": "HT-2034-4082",
+      "observed": "HT-2034-4082",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "amount",
+      "expected": "37980.53",
+      "observed": "37980.53",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "party_a",
+      "expected": "飞达电气有限公司",
+      "observed": "人达电气有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "wrong_or_conflict",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "party_b",
+      "expected": "永盛材料有限公司",
+      "observed": "永盛材料有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "1-clear",
+      "sha256": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "field": "signer",
+      "expected": "张军",
+      "observed": "张军",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "contract_no",
+      "expected": "HT-2034-4082",
+      "observed": "HT-2034-4082",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "amount",
+      "expected": "37980.53",
+      "observed": "37980.53",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "party_a",
+      "expected": "飞达电气有限公司",
+      "observed": "飞达电气有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "party_b",
+      "expected": "永盛材料有限公司",
+      "observed": "永盛材料有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "1-compound",
+      "sha256": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "field": "signer",
+      "expected": "张军",
+      "observed": "张军",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "contract_no",
+      "expected": "HT-2034-4083",
+      "observed": "HT-2034-4083",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "amount",
+      "expected": "68402.19",
+      "observed": "68402.19",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "party_a",
+      "expected": "海天科技有限公司",
+      "observed": "海天科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "party_b",
+      "expected": "安泰机械有限公司",
+      "observed": "安泰机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "2-clear",
+      "sha256": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "field": "signer",
+      "expected": "王涛",
+      "observed": "王涛",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "contract_no",
+      "expected": "HT-2034-4083",
+      "observed": "HT-2034-4083",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "amount",
+      "expected": "68402.19",
+      "observed": "68402.19",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "party_a",
+      "expected": "海天科技有限公司",
+      "observed": "海天科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "party_b",
+      "expected": "安泰机械有限公司",
+      "observed": "安泰机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "2-compound",
+      "sha256": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "field": "signer",
+      "expected": "王涛",
+      "observed": "王涛",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "contract_no",
+      "expected": "HT-2034-4084",
+      "observed": "HT-2034-4084",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "amount",
+      "expected": "81362.87",
+      "observed": "81362.87",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "party_a",
+      "expected": "荣华商贸有限公司",
+      "observed": "荣华商贸有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "party_b",
+      "expected": "旭日建材有限公司",
+      "observed": "旭日建材有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "3-clear",
+      "sha256": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "field": "signer",
+      "expected": "张红",
+      "observed": "张红",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "contract_no",
+      "expected": "HT-2034-4084",
+      "observed": "HT-2034-4084",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "amount",
+      "expected": "81362.87",
+      "observed": "81362.87",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "party_a",
+      "expected": "荣华商贸有限公司",
+      "observed": "荣华商贸有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "party_b",
+      "expected": "旭日建材有限公司",
+      "observed": "旭日建材有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "3-compound",
+      "sha256": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "field": "signer",
+      "expected": "张红",
+      "observed": "张红",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "contract_no",
+      "expected": "HT-2034-4085",
+      "observed": "HT-2034-4085",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "amount",
+      "expected": "19567.29",
+      "observed": null,
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "NUMBER_UNPARSEABLE"
+      ],
+      "verdict": "miss",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "party_b",
+      "expected": "嘉明电子有限公司",
+      "observed": "嘉明电子有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "4-clear",
+      "sha256": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "field": "signer",
+      "expected": "杜华",
+      "observed": "杜华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "contract_no",
+      "expected": "HT-2034-4085",
+      "observed": "HT-2034-4085",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "amount",
+      "expected": "19567.29",
+      "observed": "19567.29",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "party_b",
+      "expected": "嘉明电子有限公司",
+      "observed": "嘉明电子有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "4-compound",
+      "sha256": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "field": "signer",
+      "expected": "杜华",
+      "observed": "杜华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "contract_no",
+      "expected": "HT-2034-4086",
+      "observed": "HT-2034-4086",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "amount",
+      "expected": "46075.33",
+      "observed": "46075.33",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "party_a",
+      "expected": "鸿远工程有限公司",
+      "observed": "鸿远工程有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-clear",
+      "sha256": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "field": "signer",
+      "expected": "林军",
+      "observed": "林军",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "contract_no",
+      "expected": "HT-2034-4086",
+      "observed": "HT-2034-4086",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "amount",
+      "expected": "46075.33",
+      "observed": "46075.33",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": false
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact",
+      "disposition": "provisional",
+      "name_review": false
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "party_a",
+      "expected": "鸿远工程有限公司",
+      "observed": "鸿远工程有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-compound",
+      "sha256": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "field": "signer",
+      "expected": "林军",
+      "observed": "林军",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "COMPOUND_SCAN_NAME"
+      ],
+      "verdict": "exact",
+      "disposition": "needs_review",
+      "name_review": true
+    }
+  ],
+  "probes": {
+    "0-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "6feaf772a895b89ec695ec7e5b4f9e5c8e238712d4f1f497de384d35b846f8af",
+      "ocr": null
+    },
+    "0-compound": {
+      "angle": 3.5,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "horizontal",
+        "length": 15,
+        "support": 0.4758,
+        "ringing": 0.0,
+        "red_pixels": 28187,
+        "contrast": {
+          "x": 375,
+          "y": 662,
+          "width": 563,
+          "height": 552,
+          "changed": 772,
+          "opacity": 0.7216,
+          "residual": 0.9322
+        }
+      },
+      "source": "16cf30b3c269c41ce6b1609dd5144edb15e61fc56d37bb9ad357695518faffca",
+      "ocr": "453f35407aef98d2fce597bfe310a854bd55072ef9b7f63ee6c62e4859f912d7"
+    },
+    "1-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "fdfb936776a0f01504fa4241477dcbf112a5e8fead64f80a6bbb68addddabd1d",
+      "ocr": null
+    },
+    "1-compound": {
+      "angle": -3.85,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "vertical",
+        "length": 13,
+        "support": 0.3534,
+        "ringing": 0.0,
+        "red_pixels": 28072,
+        "contrast": {
+          "x": 351,
+          "y": 768,
+          "width": 586,
+          "height": 597,
+          "changed": 692,
+          "opacity": 0.7294,
+          "residual": 0.7813
+        },
+        "partial_ink": true
+      },
+      "source": "0e271107feb00fce3353194beb65c0333d7984227f785162766892ccdf03f8a7",
+      "ocr": "29df06dfea92c4b4244a2133c5e11d47e0674d4576d68256d0cf7dbabf88539c"
+    },
+    "2-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "d6f3d1f9c08afaaaa99658b6edc4691eea38d0bfb10feef016f307c8b348f3c3",
+      "ocr": null
+    },
+    "2-compound": {
+      "angle": 4.95,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "horizontal",
+        "length": 19,
+        "support": 0.4595,
+        "ringing": 0.00049,
+        "red_pixels": 35590,
+        "contrast": {
+          "x": 475,
+          "y": 763,
+          "width": 635,
+          "height": 619,
+          "changed": 1178,
+          "opacity": 0.7098,
+          "residual": 1.0501
+        },
+        "partial_ink": true
+      },
+      "source": "8020df881aa35256897a605b4f23e060f60a391145d210d2d6cc2a127c861bb0",
+      "ocr": "344038de506eb69665adeab19bb1d30e399c22d8157002313b37272b749dd956"
+    },
+    "3-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "32d376d9b7014d3eec8af069be6914f25121dd0a4a658d8d34356155658f0ee5",
+      "ocr": null
+    },
+    "3-compound": {
+      "angle": -3.6,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "vertical",
+        "length": 17,
+        "support": 0.3569,
+        "ringing": 0.0,
+        "red_pixels": 32715,
+        "contrast": {
+          "x": 351,
+          "y": 770,
+          "width": 598,
+          "height": 611,
+          "changed": 1029,
+          "opacity": 0.7255,
+          "residual": 1.044
+        },
+        "partial_ink": true
+      },
+      "source": "13f15d3a20a916a0b38069332caca0f1392b8b8aece2f63161066d634dd4a665",
+      "ocr": "fafbbf08a5baf8b24463067921ee372673f2bd4c6a88dc0aa278cec716a45ff0"
+    },
+    "4-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "19b420d1092f609394de2ba946e92cd6e14331828d30daf58c8dc1f08cf80bd6",
+      "ocr": null
+    },
+    "4-compound": {
+      "angle": 5.5,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "horizontal",
+        "length": 13,
+        "support": 0.4435,
+        "ringing": 0.0,
+        "red_pixels": 25755,
+        "contrast": {
+          "x": 428,
+          "y": 664,
+          "width": 550,
+          "height": 540,
+          "changed": 624,
+          "opacity": 0.7412,
+          "residual": 0.7922
+        }
+      },
+      "source": "165a2e5d70b4178b2745dfc77c987b21c9537ee9206af87a8da3ce2795051fda",
+      "ocr": "43f214b02d786c4585e1ebc2c10a629a917fbca0bb4d86e47740d4fc6b7c206e"
+    },
+    "5-clear": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "f0513c5ba4440645168203cd47b6ceb82c4b58ff127fcdd0bc5f6e77308192b8",
+      "ocr": null
+    },
+    "5-compound": {
+      "angle": -4.5,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "vertical",
+        "length": 15,
+        "support": 0.3612,
+        "ringing": 0.0,
+        "red_pixels": 32239,
+        "contrast": {
+          "x": 389,
+          "y": 844,
+          "width": 632,
+          "height": 644,
+          "changed": 884,
+          "opacity": 0.7137,
+          "residual": 0.8807
+        },
+        "partial_ink": true
+      },
+      "source": "52eb88889946ef2fe4db914e63a00fe3b57d246ba6dbcbb454fd52881e286f0b",
+      "ocr": "70ad54d0aaf47d9c9ea1fec5486bf309f0ca292aac572b4f19953eaad5c86638"
+    }
+  },
+  "method": "scan-recovery-v4"
+}

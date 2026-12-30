@@ -1,0 +1,75 @@
+{
+  "phase": 119,
+  "code": "396053e",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": ".venv/bin/python -m pytest -q tests/unit/{test_crosscheck,test_ade_roundtrip}.py",
+      "exit_code": 1,
+      "result": "initial 3 failures, 18 passed"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q tests/unit/{test_crosscheck,test_ade_roundtrip,test_repaired_transcript,test_export_formats}.py",
+      "exit_code": 1,
+      "result": "31 passed, 1 failure: synthetic cell fixture lacked candidate reference"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q tests/unit/{test_crosscheck,test_ade_roundtrip,test_repaired_transcript,test_export_formats}.py",
+      "exit_code": 0,
+      "result": "32 passed after supplying candidate id in the fixture"
+    },
+    {
+      "command": "bash var/phase119/test.sh",
+      "exit_code": 0,
+      "result": "56 passed, 1 dependency warning"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "76 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production assets"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase119/replay.py",
+      "exit_code": 0,
+      "result": "previous synthetic batch; numbers aligned and amounts in TXT, Markdown, projection"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase114/real.py",
+      "exit_code": 0,
+      "result": "offline replay, 7 pages, 34 numeric differences, 37 source snippets"
+    },
+    {
+      "command": "bash var/phase119/measure.sh",
+      "exit_code": 0,
+      "result": "2 score tests, 3 synthetic files rescored; Ruff, 551 formatted, mypy 313"
+    },
+    {
+      "command": "bash var/phase119/verified.sh second",
+      "exit_code": 0,
+      "result": "Chrome and real CPU; 2 pinned comparisons; 4 invoice amounts in order once each"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase119/validate.py",
+      "exit_code": 0,
+      "result": "4 sequential jobs, 21 fields per engine; invoice grid and plain exports checked"
+    },
+    {
+      "command": "bash var/phase119/check.sh",
+      "exit_code": 0,
+      "result": "4 Chrome tests"
+    },
+    {
+      "command": "bash var/phase119/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated installation, sources and built web assets verified, launcher HTTP 200"
+    }
+  ]
+}

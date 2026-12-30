@@ -1,0 +1,11 @@
+{
+  "phase": 218,
+  "mock": "PASS_SUPPLY_CHAIN_REGRESSION",
+  "offline_real": "PASS_MAC_PACKAGE_CPU_BATCH_AND_WHEEL_METADATA",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "G6": "BLOCKED",
+  "tests": {"passed": 30},
+  "audit": "evidence/phase-218/audit.json",
+  "package": "evidence/phase-218/package.json"
+}

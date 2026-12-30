@@ -1,0 +1,50 @@
+{
+  "phase": 105,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "known_failures": "phase-101.json",
+  "commands": [
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "built"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "67 passed"
+    },
+    {
+      "command": "pytest tests/unit/test_mineru_memory.py",
+      "exit_code": 0,
+      "result": "1 passed"
+    },
+    {
+      "command": "Playwright e2e/upload-check.spec.ts",
+      "exit_code": 0,
+      "result": "5 passed"
+    },
+    {
+      "command": "bash var/phase105/buildverify.sh",
+      "exit_code": 0,
+      "result": "wheel assets checked, launcher HTTP 200, no active jobs"
+    },
+    {
+      "command": "python var/phase105/compare.py mineru2",
+      "exit_code": 0,
+      "result": "2 succeeded, 7 pages, E01 only, ZIP verified"
+    },
+    {
+      "command": "bash var/phase105/results.sh",
+      "exit_code": 0,
+      "result": "evidence and XLSX checked"
+    },
+    {
+      "command": "python var/phase105/report.py && node var/phase104/check-report.cjs",
+      "exit_code": 0,
+      "result": "8 distinct, 45 pages, 4 downloads"
+    }
+  ]
+}

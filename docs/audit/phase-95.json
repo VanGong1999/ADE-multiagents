@@ -1,0 +1,40 @@
+{
+  "phase": 95,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_SYNTHETIC_WITH_RECORDED_FAILURES",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/unit/test_contract_line.py",
+      "exit": 1,
+      "scope": "before repair",
+      "passed": 8,
+      "failed": 2
+    },
+    {
+      "command": "pytest -q tests/unit/test_contract_line.py tests/unit/test_repair_policy.py",
+      "exit": 0,
+      "passed": 31
+    },
+    {
+      "command": "pytest -q tests/integration/test_repair.py tests/integration/test_amount_digit_alert.py -m 'not pg'",
+      "exit": 1,
+      "passed": 13,
+      "failed": 3
+    },
+    {
+      "command": "pytest -q var/phase95/test_mac.py -k 'ambiguous_prefix or skewed_currency or reread_invoice'",
+      "exit": 1,
+      "passed": 1,
+      "failed": 3,
+      "scope": "before local supplemental raw expectations, not the original suite"
+    },
+    {
+      "command": "pytest -q var/phase95/test_mac.py -k 'ambiguous_prefix or skewed_currency or reread_invoice'",
+      "exit": 0,
+      "passed": 4,
+      "failed": 0,
+      "scope": "after local supplemental raw expectations, not the original suite"
+    }
+  ]
+}

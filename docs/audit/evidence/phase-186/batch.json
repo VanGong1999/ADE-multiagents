@@ -1,0 +1,48 @@
+{
+  "source": "synthetic",
+  "seed": 820,
+  "engine": "E04",
+  "dpi": 200,
+  "native_text": false,
+  "results": [
+    {
+      "file": "original.pdf",
+      "amounts": [
+        "4544.40",
+        "1779.86",
+        "3386.39"
+      ],
+      "printed_net": "9710.65",
+      "computed_net": "9710.65",
+      "printed_total": "10973.03",
+      "alert": null,
+      "export_verified": true
+    },
+    {
+      "file": "cent.pdf",
+      "amounts": [
+        "4544.41",
+        "1779.86",
+        "3386.39"
+      ],
+      "printed_net": "9710.65",
+      "computed_net": "9710.66",
+      "printed_total": "10973.03",
+      "alert": "INVOICE_NET_MISMATCH",
+      "export_verified": true
+    },
+    {
+      "file": "blank.pdf",
+      "amounts": [
+        null,
+        "1779.86",
+        "3386.39"
+      ],
+      "printed_net": "9710.65",
+      "computed_net": null,
+      "printed_total": "10973.03",
+      "alert": "INVOICE_ROWS_INCOMPLETE",
+      "export_verified": true
+    }
+  ]
+}

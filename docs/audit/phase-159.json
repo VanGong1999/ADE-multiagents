@@ -1,0 +1,17 @@
+{
+  "phase": 159,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_REPLAY_AND_REVIEW",
+  "contracts": 11,
+  "pages": 81,
+  "two_party_labels": 4,
+  "one_party_label": 2,
+  "changed_fields": 0,
+  "chrome_contracts": 1,
+  "verified_xlsx_sources": 2,
+  "pytest_passed_after_fix": 47,
+  "vitest_passed": 3,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-159/package.json"
+}

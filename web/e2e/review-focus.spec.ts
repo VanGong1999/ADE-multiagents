@@ -1,0 +1,34 @@
+import {expect,test} from "@playwright/test";
+import {login,state,uploadJob,waitJob} from "./helpers";
+
+test("from a disputed field to its revision-bound review, back and out to the queue",async ({page},info)=>{
+  page.setDefaultTimeout(12000);
+  const s=state();
+  const id=await uploadJob(s.keys.operator,s.files.contract_conflict,{schema:{template:"purchase_contract"}});
+  expect(await waitJob(s.keys.operator,id)).toBe("succeeded");
+  await login(page,s.keys.reviewer);
+  await page.goto(s.base+"/app/#/jobs/"+id);
+  await page.locator(".field-name .mono").filter({hasText:/^amount$/}).click();
+  const open=page.getByRole("button",{name:/Open field review.*amount/});
+  const request=page.waitForResponse(r=>new URL(r.url()).searchParams.get("field_path")==="amount");
+  await open.click();
+  const response=await request;
+  const params=new URL(response.url()).searchParams;
+  expect([params.get("job_id"),params.get("revision")]).toEqual([id,"1"]);
+  expect((await response.json()).reviews.map((r:{target:string})=>r.target)).toEqual(["field:amount"]);
+  const scope=page.locator(".review-scope");
+  await expect(scope).toContainText("Revision 1");
+  const panel=page.locator(".review-panel");
+  await panel.getByRole("button",{name:"Load evidence"}).click();
+  await expect(panel.getByRole("heading",{name:"Compare conflicting sources"})).toBeVisible();
+  await page.getByRole("button",{name:"中文"}).click();
+  await expect(scope).toContainText("版本 1");
+  await page.screenshot({path:info.outputPath("amount-review-zh.png")});
+  await page.getByRole("button",{name:"English"}).click();
+  await scope.getByRole("button",{name:"Back to field"}).click();
+  await expect(open).toBeVisible();
+  await open.click();
+  await scope.getByRole("button",{name:"Job review queue"}).click();
+  await expect(scope).toHaveCount(0);
+  await expect(page.getByRole("button",{name:"amount",exact:true})).toBeVisible();
+});

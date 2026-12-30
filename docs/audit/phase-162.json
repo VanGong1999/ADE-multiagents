@@ -1,0 +1,21 @@
+{
+  "phase": 162,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_XFUND_DEVELOPMENT_DIAGNOSTIC",
+  "authorized_live": "NOT_RUN",
+  "dataset": "XFUND v1 zh.val 0-9",
+  "images": 10,
+  "regions": 701,
+  "chars": 6335,
+  "single_exact": 434,
+  "dual_original_exact": 427,
+  "dual_combined_exact": 429,
+  "initial_fusion_replays": 10,
+  "reprocessed_after_change": ["zh_val_5"],
+  "dual_gains_vs_single": 7,
+  "dual_losses_vs_single": 12,
+  "tests": {"initial_pass": 165, "initial_fail": 1, "fixed_retest": 1, "dual": 14, "score": 4, "chrome": 1},
+  "test_groups_overlap": true,
+  "release": "BLOCKED",
+  "package": "evidence/phase-162/package.json"
+}

@@ -1,0 +1,79 @@
+{
+  "phase": 83,
+  "mock": "PASS",
+  "offline_real": "CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/unit/test_export_formats.py -k 'aggregate_limit or without_template'",
+      "exit": 1,
+      "failed": 2,
+      "note": "Before implementing grid-first workbooks and a combined cell limit."
+    },
+    {
+      "command": "pytest -q tests/unit/test_export_formats.py tests/integration/test_record_split.py tests/contract/test_api.py -k 'xlsx or workbook or export or split'",
+      "exit": 0,
+      "passed": 17,
+      "skipped": 2,
+      "note": "PostgreSQL DSN unavailable."
+    },
+    {
+      "command": "pytest -q tests/unit/test_export_formats.py",
+      "exit": 0,
+      "passed": 10,
+      "note": "Rechecked after limiting column width sampling."
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit": 0,
+      "passed": 50
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "playwright test e2e/workbench.spec.ts -g 'expert details'",
+      "exit": 1,
+      "note": "Bundled Chromium absent. Installed Chrome was selected, then the full spec was run to create the job required by expert details."
+    },
+    {
+      "command": "playwright test -c ../var/phase83/chrome.config.ts e2e/workbench.spec.ts",
+      "exit": 0,
+      "passed": 10
+    },
+    {
+      "command": "OMNIOCR_E2E_CHROME=1 OMNIOCR_E2E_CPU=1 OMNIOCR_E2E_TESS_BIN=$PWD/../var/phase79/tess/bin playwright test e2e/amount.cpu.ts -g 'split records in one PDF'",
+      "exit": 0,
+      "passed": 1
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase83/verify.py <temporary browser workspace>",
+      "exit": 0,
+      "evidence": "evidence/phase-83/browser.json"
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase83-preview --report docs/audit/evidence/phase-83/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase83-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "OMNIOCR_E2E_CHROME=1 playwright test e2e/production-ui.spec.ts -g 'batch|import|ADE'",
+      "exit": 0,
+      "passed": 11
+    },
+    {
+      "command": "python var/phase83/check.py",
+      "exit": 0,
+      "http": 200,
+      "available": [
+        "E01",
+        "E04",
+        "E09"
+      ]
+    }
+  ]
+}

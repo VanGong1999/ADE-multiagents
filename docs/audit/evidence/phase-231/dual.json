@@ -1,0 +1,86 @@
+{
+  "change-0.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "change-1.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "change-2.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "change-3.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "change-4.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "change-5.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  }
+}

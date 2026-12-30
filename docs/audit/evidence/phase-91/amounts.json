@@ -1,0 +1,230 @@
+{
+  "5.5.5-macOS-fonts": {
+    "samples": {
+      "small.pdf": {
+        "target": "135788.40",
+        "read": "135,788.40",
+        "normalized": "135788.40",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "prefix.pdf": {
+        "target": "107340.19",
+        "read": "107,340.19",
+        "normalized": "107340.19",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "tilt.jpeg": {
+        "target": "118169.14",
+        "read": "118,169.14",
+        "normalized": "118169.14",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "0-clear.png": {
+        "target": "18600.00",
+        "read": "站18,600.00",
+        "normalized": "18600.00",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "2-tilted.png": {
+        "target": "18600.00",
+        "read": "18,600.00",
+        "normalized": "18600.00",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "1-clear.png": {
+        "target": "37980.53",
+        "read": "光37,980.53",
+        "normalized": "37980.53",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "4-clear.png": {
+        "target": "19567.29",
+        "read": "19,567.29",
+        "normalized": "19567.29",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      }
+    },
+    "exact": 7,
+    "held_empty": 0
+  },
+  "5.5.5-reference-fonts": {
+    "samples": {
+      "small.pdf": {
+        "target": "135788.40",
+        "read": "后35,788.40",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_DIGIT_COUNT_MISMATCH",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "prefix.pdf": {
+        "target": "107340.19",
+        "read": "半L07,340.19",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_PREFIX_AMBIGUOUS",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      },
+      "tilt.jpeg": {
+        "target": "118169.14",
+        "read": "闻L118,169.14",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      },
+      "0-clear.png": {
+        "target": "18600.00",
+        "read": "半1L8,600.00",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_PREFIX_AMBIGUOUS",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      },
+      "2-tilted.png": {
+        "target": "18600.00",
+        "read": "半18,600.00",
+        "normalized": "18600.00",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "1-clear.png": {
+        "target": "37980.53",
+        "read": "人37,980.53",
+        "normalized": "37980.53",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "4-clear.png": {
+        "target": "19567.29",
+        "read": "站L19,567.29",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_PREFIX_AMBIGUOUS",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      }
+    },
+    "exact": 2,
+    "held_empty": 5
+  },
+  "5.3.0-reference-fonts": {
+    "samples": {
+      "small.pdf": {
+        "target": "135788.40",
+        "read": "35,788.40",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_DIGIT_COUNT_MISMATCH",
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "prefix.pdf": {
+        "target": "107340.19",
+        "read": "107,340.19",
+        "normalized": "107340.19",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW"
+        ]
+      },
+      "tilt.jpeg": {
+        "target": "118169.14",
+        "read": "站L18,169.14",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_PREFIX_AMBIGUOUS",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      },
+      "0-clear.png": {
+        "target": "18600.00",
+        "read": "半18,600.00",
+        "normalized": "18600.00",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "2-tilted.png": {
+        "target": "18600.00",
+        "read": "半18,600.00",
+        "normalized": "18600.00",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "1-clear.png": {
+        "target": "37980.53",
+        "read": "人37,980.53",
+        "normalized": "37980.53",
+        "disposition": "needs_review",
+        "reasons": [
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "LEADING_GLYPH_DROPPED"
+        ]
+      },
+      "4-clear.png": {
+        "target": "19567.29",
+        "read": "站L19,567.29",
+        "normalized": null,
+        "disposition": "needs_review",
+        "reasons": [
+          "AMOUNT_PREFIX_AMBIGUOUS",
+          "CRITICAL_FIELD_REQUIRES_REVIEW",
+          "NUMBER_UNPARSEABLE"
+        ]
+      }
+    },
+    "exact": 4,
+    "held_empty": 3
+  }
+}

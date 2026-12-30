@@ -1,0 +1,58 @@
+[
+  {
+    "format": ".pdf",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".png",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".jpg",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".bmp",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".webp",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".tiff",
+    "page": 1,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  },
+  {
+    "format": ".tiff",
+    "page": 2,
+    "title": true,
+    "reference": true,
+    "date": true,
+    "amount": true
+  }
+]

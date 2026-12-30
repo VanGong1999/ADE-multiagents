@@ -1,0 +1,100 @@
+# Only repository fixtures. No private grants, business data or shared services.
+name: ci
+# Optional maintainer check. Local installs and checks run without GitHub.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked
+      - name: Install reference fonts and bilingual OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-droid-fallback fonts-dejavu-core fonts-noto-cjk tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-eng
+          test -r /usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf
+          test -r /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+      - run: make lint type trace
+      - run: make coverage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-${{ github.sha }}
+          path: var/coverage.json
+          if-no-files-found: error
+  ocr-reference:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked
+      - name: Install reference fonts and bilingual OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-droid-fallback fonts-dejavu-core fonts-noto-cjk tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-eng
+          test -r /usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf
+          test -r /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+      - name: Report synthetic readings and check repair behavior
+        run: |
+          uv run python tools/check_cpu_readings.py
+          uv run pytest -q tests/integration/test_amount_digit_alert.py tests/integration/test_contract_line.py tests/integration/test_table_grid_pipeline.py
+  web:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: uv sync --locked
+      - run: npm --prefix web ci
+      - name: Install fonts for the synthetic document server
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-droid-fallback fonts-dejavu-core
+      - run: npx --prefix web playwright install --with-deps chromium
+      - run: npm --prefix web test && npm --prefix web run build
+      - name: Workbench scenarios
+        run: npm --prefix web run e2e
+      - name: Install CPU OCR prerequisites on ephemeral runner
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-eng fonts-noto-cjk
+          tesseract --list-langs | grep -Fx chi_sim
+          tesseract --list-langs | grep -Fx eng
+      - name: CPU scenarios
+        run: OMNIOCR_E2E_CPU=1 npm --prefix web run e2e
+  supply-chain:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: uv sync --locked --extra ppocr
+      - run: npm --prefix web ci && npm --prefix web run build
+      - run: make supply-chain
+      - name: Check source and wheel together
+        run: |
+          uv build --out-dir var/candidate
+          uv run python tools/release_manifest.py var/candidate
+          git diff --exit-code -- docs/licenses
+      - name: Exercise the installed candidate with duplicate filenames and mixed OCR routes
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng fonts-noto-cjk
+          uv venv --python 3.12 "$RUNNER_TEMP/wheel"
+          python_bin="$RUNNER_TEMP/wheel/bin/python"
+          uv export --frozen --no-dev --no-emit-project --output-file "$RUNNER_TEMP/deps.txt" >/dev/null
+          uv pip install --python "$python_bin" -r "$RUNNER_TEMP/deps.txt"
+          uv pip install --python "$python_bin" --no-deps var/candidate/*.whl
+          cd "$RUNNER_TEMP"
+          "$python_bin" -I "$GITHUB_WORKSPACE/tools/verify_release_install.py"
+          "$python_bin" -I "$GITHUB_WORKSPACE/tools/verify_batch_fields.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidate-evidence-${{ github.sha }}
+          path: var/candidate/manifest.json
+          if-no-files-found: error

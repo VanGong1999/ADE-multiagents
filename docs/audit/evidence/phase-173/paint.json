@@ -1,0 +1,81 @@
+{
+  "normal": {
+    "pixels_match_control": true,
+    "expected": [
+      "TOTAL 128.50"
+    ],
+    "before": [
+      "TOTAL 128.50"
+    ],
+    "after": [
+      "TOTAL 128.50"
+    ]
+  },
+  "ghost": {
+    "pixels_match_control": true,
+    "expected": [
+      "TOTAL 128.50"
+    ],
+    "before": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "after": [
+      "TOTAL 128.50"
+    ]
+  },
+  "clip": {
+    "pixels_match_control": true,
+    "expected": [
+      "TOTAL 128.50"
+    ],
+    "before": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "after": [
+      "TOTAL 128.50"
+    ]
+  },
+  "outline": {
+    "pixels_match_control": true,
+    "expected": [
+      "TOTAL 128.50"
+    ],
+    "before": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "after": [
+      "TOTAL 128.50"
+    ]
+  },
+  "both": {
+    "pixels_match_control": false,
+    "expected": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "before": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "after": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ]
+  },
+  "both0": {
+    "pixels_match_control": true,
+    "expected": [
+      "TOTAL 128.50"
+    ],
+    "before": [
+      "TOTAL 128.50",
+      "TOTAL 9128.50"
+    ],
+    "after": [
+      "TOTAL 128.50"
+    ]
+  }
+}

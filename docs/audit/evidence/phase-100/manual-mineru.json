@@ -1,0 +1,21 @@
+{
+  "sz": {
+    "sha256": "d6747fae4aeb6cd1feb3bd456b4874081fa49c669a9d7deafc67033f4a3600ee",
+    "engine": "E01",
+    "status": "succeeded",
+    "reason": null,
+    "pages": 7,
+    "matched": [
+      "party_a",
+      "party_b"
+    ],
+    "missing": [
+      "amount"
+    ],
+    "wrong": [
+      "contract_no"
+    ],
+    "cny_check": null,
+    "zip_verified": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "before": {
+    "contract": {
+      "render_sha256": "c8a6dd0620da877598d76460881ceca749856cc8f7407c87b2b7de01e721142e",
+      "zip_verified": true,
+      "version": 3,
+      "expected": 3,
+      "exact": 2,
+      "grounded": 2,
+      "unmatched": [
+        "amount"
+      ],
+      "wrong": [],
+      "total_mismatch": false,
+      "unscored": [
+        "contract_no",
+        "sign_date",
+        "signer"
+      ],
+      "disposition": "needs_review"
+    },
+    "supply": {
+      "render_sha256": "c703c252339bb5f1ab3fb3d623f10d7d4b5b47eed2b64631a14c999adc84e6fb",
+      "zip_verified": true,
+      "version": 3,
+      "expected": 3,
+      "exact": 2,
+      "grounded": 2,
+      "unmatched": [
+        "amount"
+      ],
+      "wrong": [],
+      "total_mismatch": false,
+      "unscored": [
+        "contract_no",
+        "sign_date",
+        "signer"
+      ],
+      "disposition": "needs_review"
+    },
+    "blank": {
+      "render_sha256": "dd8960e026818c6fa4d824c199f6bcb20718415b6c5193df2b6efe3674781214",
+      "zip_verified": true,
+      "version": 3,
+      "empty": 9
+    }
+  },
+  "after": {
+    "contract": {
+      "render_sha256": "c8a6dd0620da877598d76460881ceca749856cc8f7407c87b2b7de01e721142e",
+      "zip_verified": true,
+      "version": 4,
+      "expected": 3,
+      "exact": 3,
+      "grounded": 3,
+      "unmatched": [],
+      "wrong": [],
+      "total_mismatch": false,
+      "unscored": [
+        "contract_no",
+        "sign_date",
+        "signer"
+      ],
+      "disposition": "needs_review",
+      "rereads": 4,
+      "corroborating_reads": 2,
+      "written_match": true
+    },
+    "supply": {
+      "render_sha256": "c703c252339bb5f1ab3fb3d623f10d7d4b5b47eed2b64631a14c999adc84e6fb",
+      "zip_verified": true,
+      "version": 4,
+      "expected": 3,
+      "exact": 3,
+      "grounded": 3,
+      "unmatched": [],
+      "wrong": [],
+      "total_mismatch": false,
+      "unscored": [
+        "contract_no",
+        "sign_date",
+        "signer"
+      ],
+      "disposition": "needs_review",
+      "rereads": 4,
+      "corroborating_reads": 2,
+      "written_match": true
+    },
+    "blank": {
+      "render_sha256": "dd8960e026818c6fa4d824c199f6bcb20718415b6c5193df2b6efe3674781214",
+      "zip_verified": true,
+      "version": 4,
+      "empty": 9
+    }
+  }
+}

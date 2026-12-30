@@ -1,0 +1,21 @@
+{
+  "phase": 236,
+  "mock": "PASS_SIDE_METADATA_AND_EVIDENCE_EXCLUSION",
+  "offline_real": "PASS_MAC_E04_AND_E04_E09_FORM_BATCH_AND_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {
+    "passed": 1844,
+    "deselected": 1,
+    "warnings": 1,
+    "focused_with_overlap": 52,
+    "full_offline": "INTERRUPTED"
+  },
+  "reports": [
+    "evidence/phase-236/before.json",
+    "evidence/phase-236/after.json",
+    "evidence/phase-236/dual.json",
+    "evidence/phase-236/replay.json"
+  ],
+  "package": "evidence/phase-236/package.json"
+}

@@ -1,0 +1,119 @@
+{
+  "nm": {
+    "source": "https://ccgp-neimenggu.gov.cn/uploader/upload/commoninfo/2025/5/26/1748229004444_7619.pdf",
+    "sha256": "9e112d4a722cb256541c71a3c686e61e59ffd1fe768afe33a6ae894d45f9f0cf",
+    "auto93": {
+      "pages": 4,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "cover",
+        "same_number",
+        "footer",
+        "footer"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    }
+  },
+  "sh": {
+    "source": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1035IC/c3eb97c9-408d-4143-befd-7d9076d2c91e.pdf",
+    "sha256": "49433a5812e4794ff7b81a8449f89b97f9eb45ccd924f88deb647d27add15659",
+    "auto93": {
+      "pages": 9,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [
+        "pagination",
+        "pagination",
+        "pagination",
+        "pagination",
+        "pagination",
+        "pagination",
+        "pagination",
+        "pagination"
+      ],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    }
+  },
+  "sz": {
+    "source": "https://www.szft.gov.cn/attachment/0/812/812412/9047696.pdf",
+    "sha256": "d6747fae4aeb6cd1feb3bd456b4874081fa49c669a9d7deafc67033f4a3600ee",
+    "auto93": {
+      "pages": 7,
+      "engines": [
+        "E04"
+      ],
+      "status": "partial",
+      "reason": "NO_SIGNAL",
+      "links": [],
+      "matched": [],
+      "source_pages": [],
+      "missing": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "wrong": [],
+      "zip_verified": true
+    },
+    "explicit93": {
+      "pages": 7,
+      "engines": [
+        "E04"
+      ],
+      "status": "succeeded",
+      "reason": null,
+      "links": [],
+      "matched": [
+        "contract_no",
+        "party_a",
+        "party_b",
+        "amount"
+      ],
+      "source_pages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing": [],
+      "wrong": [],
+      "zip_verified": true
+    }
+  }
+}

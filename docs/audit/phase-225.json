@@ -1,0 +1,12 @@
+{
+  "phase": 225,
+  "mock": "PASS_CROSSCHECK_AND_BROWSER",
+  "offline_real": "PASS_MAC_LOCAL_REREAD_SAVED_DUAL_REPLAY_AND_PACKAGE",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "python": {"passed":246,"skipped":2,"deselected":3},
+  "frontend_tests": 132,
+  "browser_scenarios": 4,
+  "reports": ["evidence/phase-225/dual.json"],
+  "package": "evidence/phase-225/package.json"
+}

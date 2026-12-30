@@ -1,0 +1,80 @@
+{
+  "phase": 121,
+  "code": "f514a68",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": ".venv/bin/python -m pytest -q tests/unit/test_crosscheck.py",
+      "exit_code": 1,
+      "result": "before implementation: 8 expected failures, 14 passed"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q tests/unit/test_crosscheck.py",
+      "exit_code": 0,
+      "result": "22 passed before adding cap and excerpt coverage"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "first production build"
+    },
+    {
+      "command": ".venv/bin/mypy",
+      "exit_code": 1,
+      "result": "missing annotation on diff list, corrected"
+    },
+    {
+      "command": "bash var/phase121/verified.sh batch",
+      "exit_code": 0,
+      "result": "Chrome, serial E04 to E01, refresh after 202; batch stats, pinned comparisons and current cell highlighted; before long excerpt refinement"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase121/contracts.py",
+      "exit_code": 0,
+      "result": "7 real development pages replayed, 34 numeric differences; no matching tables"
+    },
+    {
+      "command": ".venv/bin/python -m tools.score_ocr_pair var/phase112",
+      "exit_code": 0,
+      "result": "3 synthetic files rescored"
+    },
+    {
+      "command": ".venv/bin/python -m pytest -q -p no:cacheprovider tests/unit/{test_crosscheck,test_score_ocr_pair,test_ade_roundtrip}.py",
+      "exit_code": 0,
+      "result": "34 passed"
+    },
+    {
+      "command": ".venv/bin/ruff check src tests tools examples && .venv/bin/ruff format --check src tests tools examples && .venv/bin/mypy",
+      "exit_code": 0,
+      "result": "552 formatted, 314 typed"
+    },
+    {
+      "command": "npm --prefix web run typecheck && npm --prefix web test",
+      "exit_code": 0,
+      "result": "76 passed"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase121/validate.py",
+      "exit_code": 0,
+      "result": "current implementation on 4 stored revisions, addresses, values and cells checked, 153 cells"
+    },
+    {
+      "command": "cd web && ./node_modules/.bin/vite build",
+      "exit_code": 0,
+      "result": "final assets"
+    },
+    {
+      "command": "bash var/phase121/check.sh",
+      "exit_code": 0,
+      "result": "6 Chrome checks"
+    },
+    {
+      "command": "bash var/phase121/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated installation and asset comparison, startup 200"
+    }
+  ]
+}

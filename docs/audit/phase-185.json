@@ -1,0 +1,12 @@
+{
+  "phase": 185,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_OCR_AND_CONTEXT_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 407, "deselected": 2, "warnings": 1},
+  "replay": "evidence/phase-185/replay.json",
+  "batch": "evidence/phase-185/batch.json",
+  "package": "evidence/phase-185/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

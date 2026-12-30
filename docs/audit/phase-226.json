@@ -1,0 +1,12 @@
+{
+  "phase": 226,
+  "mock": "PASS_MAC_UPLOAD_RECOVERY_AND_RECEIPTS",
+  "offline_real": "PASS_MAC_PACKAGE_CPU_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "frontend_tests": 135,
+  "backend_tests": 2,
+  "browser_scenarios": 3,
+  "screenshot": "evidence/phase-226/recovery-zh.png",
+  "package": "evidence/phase-226/package.json"
+}

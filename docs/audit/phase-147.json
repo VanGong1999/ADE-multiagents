@@ -1,0 +1,18 @@
+{
+  "phase": 147,
+  "code": ["7e44dfd"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_DEVELOPMENT_REVISION_REPLAY_ONLY",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest_targeted": 15,
+  "web_unit": 35,
+  "chrome": 3,
+  "replay": {
+    "documents": 11,
+    "selected": 3,
+    "selected_pages": 43,
+    "held": {"NO_SIGNAL": 4, "AMBIGUOUS": 2, "MIXED_DOCUMENT": 2}
+  },
+  "package": "evidence/phase-147/package.json"
+}

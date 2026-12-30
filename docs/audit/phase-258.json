@@ -1,0 +1,1 @@
+{"phase":258,"mock":"PASS","offline_real":"MAC_INSTALLED_CPU_SYNTHETIC_PASS","authorized_live":"NOT_RUN","linux":"NOT_RUN","frontend_tests":154,"chrome_upload":15,"chrome_targeted_rerun":3,"release":"BLOCKED","reports":["evidence/phase-258/package.json","evidence/phase-258/installed.json"]}

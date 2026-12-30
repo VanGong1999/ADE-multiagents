@@ -1,0 +1,15 @@
+{
+  "phase": 192,
+  "mock": "PASS_TARGETED",
+  "offline_real": "MACOS_CPU_RENDER_AND_E09",
+  "authorized_live": "NOT_RUN",
+  "tests": {
+    "passed": 67,
+    "skipped": 1,
+    "additional_pillow_guard": 1
+  },
+  "package": "evidence/phase-192/package.json",
+  "performance": "evidence/phase-192/performance.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

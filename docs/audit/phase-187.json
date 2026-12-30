@@ -1,0 +1,12 @@
+{
+  "phase": 187,
+  "mock": "PASS_TARGETED",
+  "offline_real": "SYNTHETIC_MIXED_BATCH_EXPECTED_PARTIAL",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 534, "deselected": 4, "warnings": 3, "cli_rerun_passed": 24},
+  "preflight": "evidence/phase-187/preflight.json",
+  "batch": "evidence/phase-187/batch.json",
+  "package": "evidence/phase-187/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

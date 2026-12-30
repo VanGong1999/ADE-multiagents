@@ -1,0 +1,12 @@
+{
+  "phase": 174,
+  "mock": "PASS_TARGETED",
+  "offline_real": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "tests": {"web": 110, "chrome_initial": 8, "chrome_final_targeted": 3},
+  "same_bytes": {"input_rows": 5, "plans": 3, "retained_before": 1, "retained_after": 3},
+  "same_name": {"distinct_inputs": 2, "renamed_copy": 1, "retained": 2},
+  "package": "evidence/phase-174/package.json",
+  "server": "DEFERRED",
+  "release": "BLOCKED"
+}

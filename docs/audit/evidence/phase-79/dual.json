@@ -1,0 +1,51 @@
+{
+  "p3.pdf": {
+    "candidates": 51,
+    "same_candidates": true,
+    "normalized_matches_single": true,
+    "total": 6,
+    "normalized_before": 6,
+    "normalized_after": 6,
+    "restored": []
+  },
+  "receipt-0.pdf": {
+    "candidates": 91,
+    "same_candidates": true,
+    "normalized_matches_single": true,
+    "total": 19,
+    "normalized_before": 5,
+    "normalized_after": 19,
+    "restored": [
+      "subtotal",
+      "total",
+      "line_items[0].name",
+      "line_items[0].quantity",
+      "line_items[0].unit_price",
+      "line_items[0].amount",
+      "line_items[1].name",
+      "line_items[1].quantity",
+      "line_items[1].unit_price",
+      "line_items[1].amount",
+      "line_items[2].name",
+      "line_items[2].quantity",
+      "line_items[2].unit_price",
+      "line_items[2].amount"
+    ]
+  },
+  "p4.pdf": {
+    "candidates": 138,
+    "same_candidates": true,
+    "normalized_matches_single": true,
+    "total": 15,
+    "normalized_before": 9,
+    "normalized_after": 15,
+    "restored": [
+      "line_items[0].name",
+      "line_items[0].quantity",
+      "line_items[0].amount",
+      "line_items[1].name",
+      "line_items[1].quantity",
+      "line_items[1].amount"
+    ]
+  }
+}

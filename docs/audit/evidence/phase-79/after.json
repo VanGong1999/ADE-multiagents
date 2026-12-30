@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "rows": 26,
+    "ordered_rows": 26,
+    "expected": 159,
+    "exact": 159,
+    "located": 159,
+    "unexpected_fields": 0,
+    "empty": 1,
+    "false_fills": 0,
+    "conflicts": 2,
+    "held": 2
+  },
+  "files": [
+    {
+      "seed": 0,
+      "source": "a625103f219a86d4da83be096c579f59d6b6f3595f5e24d495ba7e9d496dd674",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 19,
+      "exact": 19,
+      "located": 19,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 1,
+      "source": "4f54c813777a811fe794c60b5fe1cc4dc450b6c6e09c011f78f7ea1d66beabac",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 19,
+      "exact": 19,
+      "located": 19,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 2,
+      "source": "5e936989441b44195eaf8db92f871a04e6514f4d21c35d3a7e2b268895f5d5a3",
+      "rows": 4,
+      "ordered_rows": 4,
+      "expected": 23,
+      "exact": 23,
+      "located": 23,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 3,
+      "source": "f2b3bde34c8f13e9da3ba4c3da11d84fdcdbec3a4b01003f4c360049ee25d31a",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 18,
+      "exact": 18,
+      "located": 18,
+      "empty": 1,
+      "false_fills": 0,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 4,
+      "source": "fc290794d9d86317fa327b6fed7ddf6b1aec85139ad780b5381c6fb43ee378c4",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 19,
+      "exact": 19,
+      "located": 19,
+      "unexpected_fields": 0,
+      "conflicts": 1,
+      "held": 1
+    },
+    {
+      "seed": 5,
+      "source": "680650ed02e451e4592a1006ed0bd0a894ef2995db4c0925881682226ca05c08",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 19,
+      "exact": 19,
+      "located": 19,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 6,
+      "source": "4db54d734df2bf998357df91ec968bee9ecbdb6795632ee5bd4bc07feb2cf903",
+      "rows": 4,
+      "ordered_rows": 4,
+      "expected": 23,
+      "exact": 23,
+      "located": 23,
+      "unexpected_fields": 0
+    },
+    {
+      "seed": 7,
+      "source": "978d99391026db75bf4e9d1377c1be81054aac891301b3791947a6a9ae198f81",
+      "rows": 3,
+      "ordered_rows": 3,
+      "expected": 19,
+      "exact": 19,
+      "located": 19,
+      "unexpected_fields": 0,
+      "conflicts": 1,
+      "held": 1
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "phase": 167,
+  "mock": "PASS_TARGETED",
+  "tests": 45,
+  "offline_real": "PASS_SSD_VERIFICATION_AND_LOCAL_TRANSPORT_REPLAY",
+  "local_assets": {"ppocrv5": 4, "mineru4": 13},
+  "mineru_replay": {"resume_offset": 268435456, "bytes_read": 591263297, "peak_rss_bytes": 47661056},
+  "authorized_live": "PASS_PUBLIC_MODEL_DOWNLOAD_ONLY",
+  "huggingface": {"status": 206, "start": 400, "end": 902, "total": 903},
+  "external_inference": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-167/package.json"
+}

@@ -1,0 +1,493 @@
+{
+  "series": "confirmation",
+  "advisory": {
+    "offered": 0,
+    "correct": 0
+  },
+  "scope": "Synthetic paired controls in existing template families. CPU E09, native off. Automatic orientation. No target angle supplied.",
+  "upright": true,
+  "correct_views": 9,
+  "rows": [
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "a70a46c00b7d1fd7b5efdc1546013c0f1f5b2835d4924ef81a2fe8351ca55873",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          14,
+          0,
+          0,
+          0
+        ],
+        "bands": 3,
+        "distinct_shapes": 4,
+        "aligned": 63,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731601,
+      "extension": "pdf",
+      "rotation": 0,
+      "template": "purchase_contract",
+      "targets": [
+        "contract_no",
+        "amount"
+      ],
+      "sha256": "ecb86a8e432ccc298376f3d18e4aa7347a23ad6845a6dc2f76a5fcd515df3c81",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "af608982722ede0b784de8e660994e22efa71f2f87a969d512bfc06f3dccdf30",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          32,
+          0,
+          0,
+          0
+        ],
+        "bands": 8,
+        "distinct_shapes": 4,
+        "aligned": 107,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731602,
+      "extension": "pdf",
+      "rotation": 0,
+      "template": "vat_invoice",
+      "targets": [
+        "invoice_no",
+        "total"
+      ],
+      "sha256": "ab88b1f35d3f02899b40f1a5755e0fba121984f3f5c263829f51e475b8ca4d61",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "d100e641b8457198d9f30407b062245d5de66f6b9c44b6407c73b31a2ecf75c5",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          20,
+          0,
+          0,
+          0
+        ],
+        "bands": 7,
+        "distinct_shapes": 4,
+        "aligned": 81,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731603,
+      "extension": "pdf",
+      "rotation": 0,
+      "template": "purchase_receipt",
+      "targets": [
+        "receipt_no",
+        "subtotal",
+        "total"
+      ],
+      "sha256": "275438ccc2f1b64306534f1c07a91a0077e1a459b79e6f00fd08512f133317f6",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "3647dc64b55ea39d6732537eaca029fd9e400326ac798d816285bc256cbf38b4",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          11,
+          0,
+          0,
+          0
+        ],
+        "bands": 3,
+        "distinct_shapes": 4,
+        "aligned": 54,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731604,
+      "extension": "png",
+      "rotation": 0,
+      "template": "purchase_contract",
+      "targets": [
+        "contract_no",
+        "amount"
+      ],
+      "sha256": "71928e0c3ab8f5913313a35ad99ccff1ea63e6aa464b35cf037f6964f4afc5ef",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "0c6b067c49b34e13501ef95150b7731f9cbc07c2aac550c5f1e97e3a3cff0f39",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          26,
+          0,
+          0,
+          0
+        ],
+        "bands": 9,
+        "distinct_shapes": 4,
+        "aligned": 102,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731605,
+      "extension": "png",
+      "rotation": 0,
+      "template": "vat_invoice",
+      "targets": [
+        "invoice_no",
+        "total"
+      ],
+      "sha256": "71aeefa063ae4149017d15c72d764c6ff14cfc4c2bd2efade2e178b46724c994",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "9014ee83d7b1666b45a1828f32d39e457d5af55d53936917f7dab129c1430198",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          19,
+          0,
+          0,
+          0
+        ],
+        "bands": 7,
+        "distinct_shapes": 4,
+        "aligned": 81,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731606,
+      "extension": "png",
+      "rotation": 0,
+      "template": "purchase_receipt",
+      "targets": [
+        "receipt_no",
+        "subtotal",
+        "total"
+      ],
+      "sha256": "64977558f33ab19ac9d623e746b40debd38fdb9ee46f0a93d29fcc4f5087b554",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "524768559422eaf5e03351a2f130c3132da27391d55b3aaba6c88fbb1e74fca2",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          12,
+          0,
+          0,
+          0
+        ],
+        "bands": 3,
+        "distinct_shapes": 3,
+        "aligned": 64,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731607,
+      "extension": "jpeg",
+      "rotation": 0,
+      "template": "purchase_contract",
+      "targets": [
+        "contract_no",
+        "amount"
+      ],
+      "sha256": "be2465cfcf2d57b887736a7ebba101ce20c28782ae89c72b01717fc63ffe28be",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "contract_no",
+          "amount"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "d541d45110b1c6df0290a0f6d6ac60a79cd20a0d02991f128cfa235961354123",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          32,
+          0,
+          0,
+          0
+        ],
+        "bands": 9,
+        "distinct_shapes": 4,
+        "aligned": 118,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731608,
+      "extension": "jpeg",
+      "rotation": 0,
+      "template": "vat_invoice",
+      "targets": [
+        "invoice_no",
+        "total"
+      ],
+      "sha256": "81792fc348bf24058a56c76d46181ae2b6af68c2960ed01f5a7c5351818a885b",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "invoice_no",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    },
+    {
+      "orientation": {
+        "method": "cv01-numeric-v1",
+        "original_sha256": "79dbf1c1ed43535a4263c9cf99365921edfc6deb2ab4dc1b36115bc85bd31b74",
+        "width": 2067,
+        "height": 2924,
+        "probe_width": 1272,
+        "probe_height": 1800,
+        "votes": [
+          25,
+          0,
+          0,
+          0
+        ],
+        "bands": 7,
+        "distinct_shapes": 4,
+        "aligned": 77,
+        "reason": "consensus",
+        "clockwise": 0
+      },
+      "expected_turn": 0,
+      "correct_view": true,
+      "seed": 731609,
+      "extension": "jpeg",
+      "rotation": 0,
+      "template": "purchase_receipt",
+      "targets": [
+        "receipt_no",
+        "subtotal",
+        "total"
+      ],
+      "sha256": "881af6f64dab544b215511a80b60f18a9067378aa3af0367370116bb3d1269dc",
+      "advisory": {},
+      "before": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      },
+      "after": {
+        "template": true,
+        "matched": [
+          "receipt_no",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "applied_turn": 0
+      }
+    }
+  ],
+  "targets": 21,
+  "totals": {
+    "before": {
+      "matched": 21,
+      "wrong": 0,
+      "templates": 9
+    },
+    "after": {
+      "matched": 21,
+      "wrong": 0,
+      "templates": 9
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "phase": 220,
+  "mock": "PASS_CHROME_UPLOAD_RECOVERY",
+  "offline_real": "PASS_MAC_PACKAGE_CPU_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"vitest": 120, "browser_regressions": 6, "missing_status_browser": 1},
+  "package": "evidence/phase-220/package.json"
+}

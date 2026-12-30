@@ -1,0 +1,50 @@
+{
+  "receipt-90.png": {
+    "expected": 19,
+    "exact": 19,
+    "grounded": 19,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "invoice-tilt.png": {
+    "expected": 15,
+    "exact": 15,
+    "grounded": 15,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "contract-180.jpg": {
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "E04"
+    ]
+  },
+  "invoice-270.pdf": {
+    "expected": 15,
+    "exact": 15,
+    "grounded": 15,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "engines": [
+      "PDF_TEXT"
+    ]
+  }
+}

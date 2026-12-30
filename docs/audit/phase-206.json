@@ -1,0 +1,19 @@
+{
+  "phase": 206,
+  "mock": "PASS_EXTRACTION_REVIEW_AND_WEB",
+  "offline_real": "PASS_MAC_LOCAL_CONTRACT_REPLAY_AND_BROWSER",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"backend": 114, "deselected": 20, "web": 116},
+  "development_replay": {
+    "documents": 13,
+    "fields": 78,
+    "changed_fields": 0,
+    "missing_signers": 13,
+    "first_signature_line_before": 5,
+    "first_signature_line_after": 8,
+    "browser_list": 6,
+    "browser_field_filter": 2
+  },
+  "package": "evidence/phase-206/package.json"
+}

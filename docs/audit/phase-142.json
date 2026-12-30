@@ -1,0 +1,28 @@
+{
+  "phase": 142,
+  "code": [
+    "4092052"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED_MLX",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-142/package.json",
+  "test_count": 35,
+  "models": {
+    "glm": "97f587506984cc92fa69b2694b4128e53db6b081",
+    "paddle": "7bdffc598cde0149a4101ea9fe4cc71cbfd33351",
+    "hunyuan": "796ce6de67d0bc421a27c9feb3fa904937ff43f5"
+  },
+  "inventory": {
+    "before": 191,
+    "after": 103,
+    "unique_items": 3
+  },
+  "contract": {
+    "files": 1,
+    "pages": 2,
+    "dual_pages": 2,
+    "human_accuracy": null
+  }
+}

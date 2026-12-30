@@ -1,0 +1,13 @@
+{
+  "phase": 173,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_CPU_SYNTHETIC_PDF",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 61, "web": 107, "chrome": 1},
+  "cpu_batch": {"documents": 6, "unexpected_hidden_amounts_before": 4, "unexpected_hidden_amounts_after": 0},
+  "controls": "evidence/phase-173/paint.json",
+  "package": "evidence/phase-173/package.json",
+  "server": "DEFERRED",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

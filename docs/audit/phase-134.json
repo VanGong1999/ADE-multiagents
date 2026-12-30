@@ -1,0 +1,15 @@
+{
+  "phase": 134,
+  "code": [
+    "e7a2277"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_ENGINES",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 81,
+  "chrome_targeted": 5,
+  "package": "evidence/phase-134/package.json",
+  "installed_targets": 4,
+  "offline_samples": 3
+}

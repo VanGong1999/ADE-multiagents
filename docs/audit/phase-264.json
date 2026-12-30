@@ -1,0 +1,13 @@
+{
+  "phase": 264,
+  "mock": "PASS",
+  "offline_real": "MAC_E04_SYNTHETIC_AND_LOCAL_CROP_PROBE",
+  "authorized_live": "NOT_RUN",
+  "linux": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest": 213,
+  "reports": [
+    "evidence/phase-264/package.json",
+    "evidence/phase-264/amounts.json"
+  ]
+}

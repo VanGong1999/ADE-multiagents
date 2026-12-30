@@ -1,0 +1,22 @@
+{
+  "scope": "development_replay_same_render_only",
+  "base": "E04",
+  "other": "E01",
+  "totals": {
+    "documents": 4,
+    "pages": 14,
+    "pages_with_cny_review": 1,
+    "resolved_quotes": 8,
+    "base_unreadable": 4,
+    "other_match": 4
+  },
+  "cues": {
+    "fee": 1,
+    "net": 1,
+    "equivalent": 1,
+    "percentage": 1
+  },
+  "checks": {
+    "single": 4
+  }
+}

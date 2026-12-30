@@ -1,0 +1,78 @@
+{
+  "240": {
+    "seconds": 7.302,
+    "files": {
+      "contract-0.png": {
+        "zip_verified": true,
+        "candidates": 60,
+        "expected": 6,
+        "exact": 6,
+        "grounded": 6,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-2.png": {
+        "zip_verified": true,
+        "candidates": 91,
+        "expected": 19,
+        "exact": 19,
+        "grounded": 19,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-1.png": {
+        "zip_verified": true,
+        "candidates": 142,
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      }
+    }
+  },
+  "239": {
+    "seconds": 6.732,
+    "files": {
+      "contract-0.png": {
+        "zip_verified": true,
+        "candidates": 60,
+        "expected": 6,
+        "exact": 6,
+        "grounded": 6,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-2.png": {
+        "zip_verified": true,
+        "candidates": 91,
+        "expected": 19,
+        "exact": 19,
+        "grounded": 19,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-1.png": {
+        "zip_verified": true,
+        "candidates": 142,
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      }
+    }
+  }
+}

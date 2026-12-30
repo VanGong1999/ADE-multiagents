@@ -1,0 +1,13 @@
+{
+  "phase": 181,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED_OCR_AND_LOCAL_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python_initial": 783, "python_overlapping": 762, "numeric_final": 150, "web": 113},
+  "normalizer": "10",
+  "synthetic_image_fields": {"exact_and_located": 6, "total": 6},
+  "development_replay": {"documents": 11, "pages": 81, "unchanged": 33, "compared": 33},
+  "package": "evidence/phase-181/package.json",
+  "independent_contract_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

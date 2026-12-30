@@ -1,0 +1,932 @@
+{
+  "group": "holdout",
+  "options": {
+    "schema": {
+      "template": "purchase_contract"
+    },
+    "languages": "auto",
+    "engines": [
+      "E09"
+    ],
+    "native_text": "off",
+    "dpi": 250,
+    "scan_recovery": true,
+    "repair": "auto",
+    "scan_recovery_version": "scan-recovery-v4"
+  },
+  "engine": "tesseract 4.1.1",
+  "rules": "rules/4",
+  "counts": {
+    "miss": 46,
+    "abstain": 2
+  },
+  "rows": [
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "contract_no",
+      "expected": "HT-2037-5101",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "amount",
+      "expected": "23370.23",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "party_a",
+      "expected": "新湖金属有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "party_b",
+      "expected": "汇康商贸有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "0-horizontal",
+      "sha256": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "field": "signer",
+      "expected": "蒋平",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "contract_no",
+      "expected": "HT-2037-5102",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "amount",
+      "expected": "25735.25",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "party_a",
+      "expected": "云州食品有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "party_b",
+      "expected": "佳胜机电有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "1-vertical",
+      "sha256": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "field": "signer",
+      "expected": "刘晨",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "contract_no",
+      "expected": "HT-2037-5103",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "amount",
+      "expected": "28100.27",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "party_a",
+      "expected": "松华设备有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "party_b",
+      "expected": "欣荣建材有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "2-horizontal",
+      "sha256": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "field": "signer",
+      "expected": "杨凯",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "contract_no",
+      "expected": "HT-2037-5104",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "amount",
+      "expected": "30465.29",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "party_a",
+      "expected": "金源运输有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "party_b",
+      "expected": "顺通机械有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "3-vertical",
+      "sha256": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "field": "signer",
+      "expected": "林敏",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "contract_no",
+      "expected": "HT-2037-5105",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "amount",
+      "expected": "32830.31",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "party_b",
+      "expected": "辉达材料有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "4-horizontal",
+      "sha256": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "field": "signer",
+      "expected": "赵涵",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "contract_no",
+      "expected": "HT-2037-5106",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "amount",
+      "expected": "35195.33",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "party_a",
+      "expected": "丰禾商贸有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "5-vertical",
+      "sha256": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "field": "signer",
+      "expected": "韩梅",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "contract_no",
+      "expected": "HT-2037-5107",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "amount",
+      "expected": "37560.35",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "party_a",
+      "expected": "星月工程有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "party_b",
+      "expected": "青河电气有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "6-horizontal",
+      "sha256": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "field": "signer",
+      "expected": "周旭",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "contract_no",
+      "expected": "HT-2037-5108",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "amount",
+      "expected": "39925.37",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "FIELD_NOT_FOUND",
+        "REQUIRED_FIELD_MISSING"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "party_a",
+      "expected": "西林水务有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "party_b",
+      "expected": "长青化工有限公司",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    },
+    {
+      "case": "7-vertical",
+      "sha256": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "field": "signer",
+      "expected": "程雪",
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "miss",
+      "disposition": "missing",
+      "name_review": false
+    }
+  ],
+  "probes": {
+    "0-horizontal": {
+      "angle": -3.3,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "3ba0c4735aa0e21a66bc26d7271b84d77d99496ea235d19d1f51abef53bdb2f9",
+      "ocr": null
+    },
+    "1-vertical": {
+      "angle": 4.1,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "18ca0ca558ae36debd8acca846b474739c0cea4ed5027d0aeb99fb465a72bdc6",
+      "ocr": null
+    },
+    "2-horizontal": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "a3edd74bcdca6a8adaf54c2190bdbe1e5d2fff2d229a5fa403a3b5b2b89a4087",
+      "ocr": null
+    },
+    "3-vertical": {
+      "angle": 3.1,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "1eea725c40cd9b0d49edd0a9b4018df0b802be403363b7b912753c31ff497e3d",
+      "ocr": null
+    },
+    "4-horizontal": {
+      "angle": 5.5,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "f720de017ba0a5e0bb284d78ad2bd9197e1e200962c325cd92c3ba6357f26fe8",
+      "ocr": null
+    },
+    "5-vertical": {
+      "angle": -4.55,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "648a7009a52769830bf9e3755860102fd919393a812a03be41382c2a1db81885",
+      "ocr": null
+    },
+    "6-horizontal": {
+      "angle": 0.0,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "60ed5147e6a7cd327a7d35a06ceaf5a69b256417b6838c154e61600aacd85188",
+      "ocr": null
+    },
+    "7-vertical": {
+      "angle": -3.65,
+      "recovery": {
+        "method": "scan-recovery-v4",
+        "reason": "color",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "source": "a1a2e8dbe8ca2368e26705846e1c19fb6f0f6e908b5399f3793693777b7e4709",
+      "ocr": null
+    }
+  },
+  "method": "scan-recovery-v4"
+}

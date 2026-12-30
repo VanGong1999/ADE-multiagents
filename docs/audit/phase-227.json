@@ -1,0 +1,11 @@
+{
+  "phase": 227,
+  "mock": "PASS_DECODE_RECORD_AND_FRAME_LIMITS",
+  "offline_real": "PASS_MAC_RASTER_INSPECTION_RENDER_AND_DUAL_CPU_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"passed":557,"skipped":1,"warnings":3},
+  "focused_with_overlap": 19,
+  "reports": ["evidence/phase-227/inspect.json", "evidence/phase-227/render.json", "evidence/phase-227/repeat.json", "evidence/phase-227/dual.json", "evidence/phase-227/dual-reverse.json"],
+  "package": "evidence/phase-227/package.json"
+}

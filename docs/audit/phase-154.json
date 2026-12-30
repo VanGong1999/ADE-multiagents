@@ -1,0 +1,19 @@
+{
+  "phase": 154,
+  "code": ["67a70b5"],
+  "mock": "PASS_TARGETED",
+  "pytest_passed": 435,
+  "vitest_passed": 6,
+  "chrome": 2,
+  "offline_real": "PASS_TRANSCRIPT_REPLAY",
+  "development_contracts": 11,
+  "development_pages": 81,
+  "raw_amount_documents": 5,
+  "normalized_amount_documents": 2,
+  "changed_amount_records": 0,
+  "paired_pages": 7,
+  "paired_numeric_differences": [21, 15],
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-154/package.json"
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "synthetic E04 offline CPU",
+  "files": [
+    {
+      "file": "receipt.png",
+      "status": "succeeded",
+      "label": "purchase_receipt",
+      "reason": null,
+      "raw": "350.00",
+      "unit": null,
+      "export_verified": true
+    },
+    {
+      "file": "pair.tiff",
+      "status": "partial",
+      "label": null,
+      "reason": "MULTIPLE_RECORDS",
+      "raw": null,
+      "unit": null,
+      "export_verified": true
+    },
+    {
+      "file": "yuan.png",
+      "status": "succeeded",
+      "label": "purchase_receipt",
+      "reason": null,
+      "raw": "CNY 490.00",
+      "unit": "CNY",
+      "export_verified": true
+    },
+    {
+      "file": "usd.png",
+      "status": "succeeded",
+      "label": "purchase_receipt",
+      "reason": null,
+      "raw": "USD 620.00",
+      "unit": null,
+      "export_verified": true
+    },
+    {
+      "file": "weak.png",
+      "status": "partial",
+      "label": null,
+      "reason": "NO_SIGNAL",
+      "raw": null,
+      "unit": null,
+      "export_verified": true
+    }
+  ],
+  "split_stages": [
+    "extract",
+    "finalize",
+    "verify"
+  ],
+  "split": [
+    {
+      "record": 0,
+      "raw": "150.00",
+      "page": 0,
+      "held": true
+    },
+    {
+      "record": 1,
+      "raw": "250.00",
+      "page": 1,
+      "held": true
+    }
+  ]
+}

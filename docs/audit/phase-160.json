@@ -1,0 +1,16 @@
+{
+  "phase": 160,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_E04_AND_DEVELOPMENT_REPLAY",
+  "synthetic_pdfs": 3,
+  "prior_date_selected_before": 3,
+  "prior_date_selected_after": 0,
+  "development_contracts": 11,
+  "development_pages": 81,
+  "changed_development_fields": 0,
+  "pytest_groups_overlap": true,
+  "tests": {"focused": 56, "regression": 291, "label_group": 19, "chrome": 1},
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-160/package.json"
+}

@@ -1,0 +1,15 @@
+{
+  "phase": 79,
+  "mock": "PASS",
+  "offline_real": "PASS_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {"command":"bash var/phase79/tests.sh","exit":0,"passed":116,"skipped":14},
+    {"command":"bash var/phase79/tess-tests.sh","exit":0,"passed":81},
+    {"command":"pytest -q tests/integration/test_fusion.py tests/unit/test_native_vertical_groups.py","exit":0,"passed":26},
+    {"command":"pytest -q tests/integration/test_mobile_cpu.py","exit":0,"passed":2},
+    {"command":"npm --prefix web test","exit":0,"passed":40},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase79-preview --report docs/audit/evidence/phase-79/package.json","exit":0}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "phase": 152,
+  "code": ["1e5d7b5"],
+  "mock": "PASS_TARGETED",
+  "pytest_passed": 7,
+  "offline_real": "PASS_MANIFEST_ONLY",
+  "source_documents": 12,
+  "source_pages": 182,
+  "independent_human_scoring": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "synthetic_fixture": "evidence/phase-152/synthetic.json"
+}

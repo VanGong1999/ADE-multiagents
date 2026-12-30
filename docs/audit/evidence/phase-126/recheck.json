@@ -1,0 +1,22 @@
+{
+  "scope": "private_development_replay",
+  "documents": 2,
+  "versions": [
+    3,
+    4
+  ],
+  "page_counts": {
+    "digits": 4,
+    "unverified": 1,
+    "different": 1,
+    "missing": 1
+  },
+  "table_issue_pages": 1,
+  "issue_counts": {
+    "table_stream": 1,
+    "grid_mismatch": 1,
+    "cell_conflict": 4,
+    "stamp_no_text": 4
+  },
+  "first_regions_locatable": true
+}

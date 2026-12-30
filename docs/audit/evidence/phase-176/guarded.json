@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "name": "zh_val_0",
+      "same_inputs": true,
+      "regions": 71,
+      "off": 26,
+      "auto": 26,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 269,
+      "errors_auto": 269,
+      "attempts": 4,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_1",
+      "same_inputs": true,
+      "regions": 131,
+      "off": 86,
+      "auto": 86,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 131,
+      "errors_auto": 131,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_2",
+      "same_inputs": true,
+      "regions": 48,
+      "off": 13,
+      "auto": 13,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 119,
+      "errors_auto": 119,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_3",
+      "same_inputs": true,
+      "regions": 67,
+      "off": 48,
+      "auto": 48,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 96,
+      "errors_auto": 96,
+      "attempts": 1,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_4",
+      "same_inputs": true,
+      "regions": 45,
+      "off": 29,
+      "auto": 29,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 34,
+      "errors_auto": 34,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_5",
+      "same_inputs": true,
+      "regions": 53,
+      "off": 47,
+      "auto": 47,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 15,
+      "errors_auto": 15,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_6",
+      "same_inputs": true,
+      "regions": 47,
+      "off": 32,
+      "auto": 32,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 49,
+      "errors_auto": 49,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_7",
+      "same_inputs": true,
+      "regions": 58,
+      "off": 35,
+      "auto": 35,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 161,
+      "errors_auto": 161,
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_8",
+      "same_inputs": true,
+      "regions": 103,
+      "off": 78,
+      "auto": 78,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 94,
+      "errors_auto": 94,
+      "attempts": 3,
+      "accepted": 0
+    },
+    {
+      "name": "zh_val_9",
+      "same_inputs": true,
+      "regions": 78,
+      "off": 41,
+      "auto": 41,
+      "fixed": 0,
+      "regressed": 0,
+      "errors_off": 81,
+      "errors_auto": 81,
+      "attempts": 0,
+      "accepted": 0
+    }
+  ],
+  "total": {
+    "regions": 701,
+    "off": 435,
+    "auto": 435,
+    "fixed": 0,
+    "regressed": 0,
+    "errors_off": 1049,
+    "errors_auto": 1049,
+    "attempts": 8,
+    "accepted": 0
+  },
+  "delta_ci95": [
+    0.0,
+    0.0
+  ],
+  "seed": 176,
+  "replicates": 10000
+}

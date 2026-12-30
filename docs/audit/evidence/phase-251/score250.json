@@ -1,0 +1,186 @@
+{
+  "250": {
+    "seconds": 19.441,
+    "files": {
+      "contract-0.jpg": {
+        "zip_verified": true,
+        "candidates": 62,
+        "expected": 6,
+        "exact": 4,
+        "grounded": 4,
+        "unmatched": [
+          "party_a",
+          "party_b"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-0.tiff": {
+        "zip_verified": true,
+        "candidates": 129,
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-0.png": {
+        "zip_verified": true,
+        "candidates": 92,
+        "expected": 19,
+        "exact": 19,
+        "grounded": 19,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "contract-1.pdf": {
+        "zip_verified": true,
+        "candidates": 59,
+        "expected": 6,
+        "exact": 6,
+        "grounded": 6,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-1.jpg": {
+        "zip_verified": true,
+        "candidates": 142,
+        "expected": 15,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [
+          "buyer_name",
+          "seller_name",
+          "total"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-1.png": {
+        "zip_verified": true,
+        "candidates": 76,
+        "expected": 19,
+        "exact": 19,
+        "grounded": 19,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "contract-2.tiff": {
+        "zip_verified": true,
+        "candidates": 55,
+        "expected": 6,
+        "exact": 6,
+        "grounded": 6,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-2.jpg": {
+        "zip_verified": true,
+        "candidates": 147,
+        "expected": 18,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [
+          "buyer_name",
+          "line_items[1].amount",
+          "line_items[1].name"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-2.pdf": {
+        "zip_verified": true,
+        "candidates": 87,
+        "expected": 19,
+        "exact": 5,
+        "grounded": 5,
+        "unmatched": [
+          "line_items[0].amount",
+          "line_items[0].name",
+          "line_items[0].quantity",
+          "line_items[0].unit_price",
+          "line_items[1].amount",
+          "line_items[1].name",
+          "line_items[1].quantity",
+          "line_items[1].unit_price",
+          "line_items[2].amount",
+          "line_items[2].name",
+          "line_items[2].quantity",
+          "line_items[2].unit_price",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "contract-3.png": {
+        "zip_verified": true,
+        "candidates": 55,
+        "expected": 6,
+        "exact": 6,
+        "grounded": 6,
+        "unmatched": [],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "invoice-3.jpg": {
+        "zip_verified": true,
+        "candidates": 165,
+        "expected": 21,
+        "exact": 16,
+        "grounded": 16,
+        "unmatched": [
+          "buyer_name",
+          "line_items[0].amount",
+          "line_items[0].name",
+          "line_items[0].quantity",
+          "total"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      },
+      "receipt-3.jpg": {
+        "zip_verified": true,
+        "candidates": 72,
+        "expected": 19,
+        "exact": 5,
+        "grounded": 5,
+        "unmatched": [
+          "line_items[0].amount",
+          "line_items[0].name",
+          "line_items[0].quantity",
+          "line_items[0].unit_price",
+          "line_items[1].amount",
+          "line_items[1].name",
+          "line_items[1].quantity",
+          "line_items[1].unit_price",
+          "line_items[2].amount",
+          "line_items[2].name",
+          "line_items[2].quantity",
+          "line_items[2].unit_price",
+          "subtotal",
+          "total"
+        ],
+        "wrong": [],
+        "extra": [],
+        "total_mismatch": false
+      }
+    }
+  }
+}

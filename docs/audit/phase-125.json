@@ -1,0 +1,74 @@
+{
+  "phase": 125,
+  "code": [
+    "3b81931",
+    "fd28063"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest tests/contract/test_operations.py -q -k batch_reopens",
+      "exit_code": 1,
+      "result": "missing parent reference before implementation"
+    },
+    {
+      "command": "python -m pytest tests/contract/test_operations.py -q -k 'batch_reopens or batch_membership'",
+      "exit_code": 0,
+      "result": "2 passed"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py tests/unit/test_field_review.py tests/unit/test_cny*.py tests/unit/test_gross_cross_read.py",
+      "exit_code": 0,
+      "result": "119 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples && mypy",
+      "exit_code": 0,
+      "result": "316 sources checked by mypy"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "78 passed"
+    },
+    {
+      "command": "npm --prefix web run typecheck",
+      "exit_code": 0,
+      "result": "passed"
+    },
+    {
+      "command": "bash var/phase125/check.sh",
+      "exit_code": 0,
+      "result": "7 targeted production UI tests passed on Chrome in isolated copy"
+    },
+    {
+      "command": "bash var/phase125/buildverify.sh",
+      "exit_code": 0,
+      "result": "wheel installed, source and bundle matched, local workbench HTTP 200"
+    },
+    {
+      "command": "bash var/phase125/readback.sh",
+      "exit_code": 0,
+      "result": "read 2 historical comparisons, submit and compare sequentially, reopen without submitting"
+    },
+    {
+      "command": "python var/phase125/validate.py",
+      "exit_code": 0,
+      "result": "matched source and page render hashes across both engine directions"
+    },
+    {
+      "command": "python var/phase125/reasons.py",
+      "exit_code": 0,
+      "result": "grid and cell conflicts on one page, stamps only for MinerU on another"
+    }
+  ]
+}

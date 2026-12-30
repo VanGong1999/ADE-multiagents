@@ -1,0 +1,11 @@
+{
+  "phase": 214,
+  "mock": "PASS_INVOICE_REFERENCE_REVIEW",
+  "offline_real": "PASS_MAC_E04_SYNTHETIC_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"passed": 222, "deselected": 16, "web_passed": 116},
+  "development": {"documents": 4, "number_correct_before": 0, "number_correct_after": 4, "grounded_exact": 66, "expected": 66},
+  "results": "evidence/phase-214/references.json",
+  "package": "evidence/phase-214/package.json"
+}

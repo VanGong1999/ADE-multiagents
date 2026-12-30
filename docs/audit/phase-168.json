@@ -1,0 +1,16 @@
+{
+  "phase": 168,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_PDF_E04_E09",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 118, "web": 106, "chrome": 1},
+  "pdfs": 6,
+  "aligned_pairs": 4,
+  "unaligned_pairs": 2,
+  "amounts_flagged": 8,
+  "links_checked": 48,
+  "before": "evidence/phase-168/before.json",
+  "after": "evidence/phase-168/after.json",
+  "package": "evidence/phase-168/package.json",
+  "release": "BLOCKED"
+}

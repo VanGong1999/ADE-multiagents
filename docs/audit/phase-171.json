@@ -1,0 +1,10 @@
+{
+  "phase": 171,
+  "mock": "PASS_TARGETED",
+  "offline_real": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "tests": {"python": 18, "stale_build_exit_codes": [2, 2, 2]},
+  "web_files_verified": 140,
+  "release": "BLOCKED",
+  "package": "evidence/phase-171/package.json"
+}

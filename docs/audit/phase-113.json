@@ -1,0 +1,90 @@
+{
+  "phase": 113,
+  "code": "a0997e6",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "bash var/phase106/regression.sh",
+      "exit_code": 1,
+      "result": "Earlier tree, not live and not pg and not performance. 2429 passed, 11 skipped, 114 deselected, 1 failure change3-ImmatureSignatureError"
+    },
+    {
+      "command": "python var/phase113/delay.py",
+      "exit_code": 1,
+      "result": "Before fix, 65 minute collection delay simulation reproduced KeyError on response"
+    },
+    {
+      "command": "python var/phase113/delay.py",
+      "exit_code": 0,
+      "result": "After fix, 1 passed"
+    },
+    {
+      "command": "pytest -q -p no:cacheprovider -m 'not live and not pg and not performance' tests/security",
+      "exit_code": 0,
+      "result": "196 passed, 1 Darwin skip, 24 deselected"
+    },
+    {
+      "command": "pytest -q tests/unit/test_crosscheck.py",
+      "exit_code": 1,
+      "result": "Before fix, 2 failed and 7 passed"
+    },
+    {
+      "command": "pytest -q -p no:cacheprovider tests/unit/test_crosscheck.py tests/unit/test_score_ocr_pair.py",
+      "exit_code": 0,
+      "result": "10 passed"
+    },
+    {
+      "command": "python -m tools.score_ocr_pair var/phase112",
+      "exit_code": 0,
+      "result": "Byte identical to phase-112 paired.json"
+    },
+    {
+      "command": "bash var/phase113/check.sh",
+      "exit_code": 0,
+      "result": "6 Chrome workflows, started before final anchor correction"
+    },
+    {
+      "command": "bash var/phase113/api.sh",
+      "exit_code": 0,
+      "result": "4 passed, 3 deselected, local CPU engines"
+    },
+    {
+      "command": "bash var/phase113/buildverify.sh",
+      "exit_code": 0,
+      "result": "Installed wheel, assets and Python sources match, workbench HTTP 200"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "uv lock --check",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "python tools/sbom.py --check",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "bash var/phase113/changed.sh",
+      "exit_code": 0,
+      "result": "73 passed, 3 deselected, 1 warning in 103.39s (0:01:43)"
+    }
+  ]
+}

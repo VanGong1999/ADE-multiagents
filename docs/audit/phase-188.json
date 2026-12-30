@@ -1,0 +1,12 @@
+{
+  "phase": 188,
+  "mock": "PASS_TARGETED",
+  "offline_real": "SYNTHETIC_SHORT_RECEIPTS_EXPECTED_PARTIAL",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 385, "deselected": 16, "additional_split_passed": 1, "web_passed": 113},
+  "browser": "PASS_BILINGUAL_AND_CONFIRMED_SPLIT",
+  "batch": "evidence/phase-188/batch.json",
+  "package": "evidence/phase-188/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

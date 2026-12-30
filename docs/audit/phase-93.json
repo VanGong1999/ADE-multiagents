@@ -1,0 +1,76 @@
+{
+  "phase": 93,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_WITH_RECORDED_FAILURES",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/unit tests/security -m 'not live and not pg and not performance'",
+      "exit": 0,
+      "passed": 1137,
+      "skipped": 1,
+      "deselected": 24,
+      "scope": "started before final year-only case and grounding changes"
+    },
+    {
+      "command": "pytest -q tests/unit/test_procurement_clause.py",
+      "exit": 1,
+      "scope": "initial cases before changes",
+      "failed": 5,
+      "passed": 7
+    },
+    {
+      "command": "pytest -q tests/unit/test_procurement_clause.py",
+      "exit": 1,
+      "scope": "added year-only negative case before grounding fix",
+      "failed": 1,
+      "passed": 12
+    },
+    {
+      "command": "pytest -q tests/unit/test_{procurement_clause,cny*,contract*,template_route}.py",
+      "exit": 0,
+      "passed": 251
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase93-preview --report docs/audit/evidence/phase-93/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase93-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_mixed_batch --cli var/phase93-env/bin/omniocr",
+      "exit": 0,
+      "files": 9,
+      "pages": 12
+    },
+    {
+      "command": "python -m tools.check_invoice_batch --cli var/phase93-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 4,
+      "grounded": 66,
+      "expected": 66
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase93-env/bin/omniocr --engine E04",
+      "exit": 1,
+      "grounded": 33,
+      "expected": 34
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase93-env/bin/omniocr --engine E01",
+      "exit": 0,
+      "grounded": 34,
+      "expected": 34
+    },
+    {
+      "command": "var/phase93-env/bin/omniocr parse --profile cpu --engine E04 --var $WORK --out $OUT --template purchase_contract --native-text auto --languages auto --dpi 200 sz.pdf",
+      "exit": 0
+    },
+    {
+      "command": "var/phase93-env/bin/omniocr parse --profile cpu --engine E04 --var $WORK --out $OUT --auto-template --native-text auto --languages auto --dpi 200 nm.pdf sh.pdf sz.pdf",
+      "exit": 0
+    }
+  ]
+}

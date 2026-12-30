@@ -1,0 +1,14 @@
+{
+  "failed": 5,
+  "passed": 2389,
+  "skipped": 10,
+  "deselected": 113,
+  "warnings": 3,
+  "failures": [
+    "tests/integration/test_amount_digit_alert.py::test_ambiguous_prefix_is_a_scoped_review_proposal[True]",
+    "tests/integration/test_amount_digit_alert.py::test_ambiguous_prefix_is_a_scoped_review_proposal[False]",
+    "tests/integration/test_amount_digit_alert.py::test_skewed_currency_prefix_retains_raw_and_suggests_only_in_review",
+    "tests/integration/test_contract_line.py::test_contract_rereads_preserve_observations_and_review_limits",
+    "tests/integration/test_invoice_label.py::test_reread_invoice_label_preserves_both_observations_and_review"
+  ]
+}

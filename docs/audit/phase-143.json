@@ -1,0 +1,14 @@
+{
+  "phase": 143,
+  "code": ["ea27683"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_INSTALLED_UPLOAD_RECEIPTS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 26,
+  "chrome_targeted": 3,
+  "pytest_targeted": 15,
+  "postgres_skipped": 3,
+  "installed_files": ["png", "pdf"],
+  "package": "evidence/phase-143/package.json"
+}

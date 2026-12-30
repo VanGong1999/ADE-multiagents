@@ -1,0 +1,329 @@
+{
+  "/api/v1/artifacts/{artifact_id}": [
+    "GET"
+  ],
+  "/api/v1/audit": [
+    "GET"
+  ],
+  "/api/v1/auth/logout": [
+    "POST"
+  ],
+  "/api/v1/auth/oidc/callback": [
+    "GET"
+  ],
+  "/api/v1/auth/oidc/login": [
+    "GET"
+  ],
+  "/api/v1/batches/resolve-uploads": [
+    "POST"
+  ],
+  "/api/v1/batches/{batch_id}/references": [
+    "GET"
+  ],
+  "/api/v1/batches/{batch_id}/references/export": [
+    "POST"
+  ],
+  "/api/v1/batches/{batch_id}/reviews": [
+    "GET"
+  ],
+  "/api/v1/batches/{batch_id}/reviews/files": [
+    "GET"
+  ],
+  "/api/v1/batches/{batch_id}/reviews/number-index/{document_id}": [
+    "POST"
+  ],
+  "/api/v1/benchmarks": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/benchmarks/{benchmark_id}": [
+    "GET"
+  ],
+  "/api/v1/capabilities": [
+    "GET"
+  ],
+  "/api/v1/cases": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/cases/consolidate": [
+    "POST"
+  ],
+  "/api/v1/cases/{case_id}/transitions": [
+    "POST"
+  ],
+  "/api/v1/dead-letters": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}": [
+    "DELETE"
+  ],
+  "/api/v1/documents/{document_id}/classify": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/compare": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/deletion-report": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/evaluate": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/evidence/query": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/exports": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/extract": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/fields/{field_name}/evidence": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/graph": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/graph/edits": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/graph/export": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/graph/neighbourhood": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/graph/views/{view}": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/inspect": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/legal-hold": [
+    "PUT"
+  ],
+  "/api/v1/documents/{document_id}/pages/{page_index}": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/pages/{page_index}/locate": [
+    "GET"
+  ],
+  "/api/v1/documents/{document_id}/parse": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/projections": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/reference": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/split": [
+    "POST"
+  ],
+  "/api/v1/documents/{document_id}/verify": [
+    "POST"
+  ],
+  "/api/v1/engines": [
+    "GET"
+  ],
+  "/api/v1/exports/batch": [
+    "POST"
+  ],
+  "/api/v1/exports/{export_id}": [
+    "GET"
+  ],
+  "/api/v1/health": [
+    "GET"
+  ],
+  "/api/v1/health/ready": [
+    "GET"
+  ],
+  "/api/v1/jobs": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/cancel": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/context": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/deskew": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/events": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/events/token": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/local-ocr": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/page-languages": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/page-turns": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/repairs": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/rerun": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/result": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/source-search": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/trace": [
+    "GET"
+  ],
+  "/api/v1/jobs/{job_id}/trace/replay": [
+    "POST"
+  ],
+  "/api/v1/jobs/{job_id}/usage": [
+    "GET"
+  ],
+  "/api/v1/lifecycle/purge": [
+    "POST"
+  ],
+  "/api/v1/me": [
+    "GET"
+  ],
+  "/api/v1/memory": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/memory/search": [
+    "POST"
+  ],
+  "/api/v1/memory/{entry_id}": [
+    "DELETE"
+  ],
+  "/api/v1/memory/{entry_id}/approve": [
+    "POST"
+  ],
+  "/api/v1/memory/{entry_id}/dependents": [
+    "GET"
+  ],
+  "/api/v1/memory/{entry_id}/publish": [
+    "POST"
+  ],
+  "/api/v1/memory/{entry_id}/revoke": [
+    "POST"
+  ],
+  "/api/v1/metrics": [
+    "GET"
+  ],
+  "/api/v1/review-corrections": [
+    "GET"
+  ],
+  "/api/v1/reviews": [
+    "GET"
+  ],
+  "/api/v1/reviews/{item_id}": [
+    "GET"
+  ],
+  "/api/v1/reviews/{item_id}/assignment": [
+    "POST"
+  ],
+  "/api/v1/reviews/{item_id}/claim": [
+    "POST"
+  ],
+  "/api/v1/reviews/{item_id}/decisions": [
+    "POST"
+  ],
+  "/api/v1/reviews/{item_id}/receipts/{receipt_id}/bands/{page_index}": [
+    "GET"
+  ],
+  "/api/v1/reviews/{item_id}/release": [
+    "POST"
+  ],
+  "/api/v1/schemas": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/schemas/drafts/acroform": [
+    "POST"
+  ],
+  "/api/v1/schemas/templates": [
+    "GET"
+  ],
+  "/api/v1/schemas/validate": [
+    "POST"
+  ],
+  "/api/v1/schemas/{schema_id}": [
+    "GET",
+    "PUT"
+  ],
+  "/api/v1/schemas/{schema_id}/archive": [
+    "POST"
+  ],
+  "/api/v1/schemas/{schema_id}/diff": [
+    "GET"
+  ],
+  "/api/v1/schemas/{schema_id}/preview": [
+    "GET"
+  ],
+  "/api/v1/schemas/{schema_id}/publish": [
+    "POST"
+  ],
+  "/api/v1/skills": [
+    "GET"
+  ],
+  "/api/v1/skills/releases": [
+    "POST"
+  ],
+  "/api/v1/skills/releases/{release_id}/activate": [
+    "POST"
+  ],
+  "/api/v1/skills/releases/{release_id}/approve": [
+    "POST"
+  ],
+  "/api/v1/skills/releases/{release_id}/revoke": [
+    "POST"
+  ],
+  "/api/v1/skills/{skill_id}/rollback": [
+    "POST"
+  ],
+  "/api/v1/sso/links": [
+    "POST"
+  ],
+  "/api/v1/uploads/receipts": [
+    "POST"
+  ],
+  "/api/v1/workspaces": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/workspaces/{ws_id}/audit-events": [
+    "GET"
+  ],
+  "/api/v1/workspaces/{ws_id}/keys": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/workspaces/{ws_id}/keys/{key_id}": [
+    "DELETE"
+  ],
+  "/api/v1/workspaces/{ws_id}/members": [
+    "GET",
+    "POST"
+  ],
+  "/api/v1/workspaces/{ws_id}/members/{member_id}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/api/v1/workspaces/{ws_id}/policy": [
+    "GET",
+    "PATCH"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "phase": 78,
+  "date": "2026-12-20",
+  "status": "LOCAL_PREVIEW",
+  "base": "0f0e461d00012bfa74fbf53cdfe4a051367e8860",
+  "uncommitted": true,
+  "mock": "PASS scoped",
+  "offline_real": "PASS synthetic CPU",
+  "authorized_live": "NOT_RUN",
+  "artifacts": {
+    "omniocr-0.1.0.dev0.tar.gz": "2c0f663c848cf5ecb9fb56f5d978547451953590887e0ef9ebaaa8d5d59245d9",
+    "omniocr-0.1.0.dev0-py3-none-any.whl": "710ec2f9562e729293a812b16c03de9c5918eb052200164b3c90e35f5f4d1c3f"
+  },
+  "checks": [
+    {
+      "command": "uv lock --check",
+      "exit": 0
+    },
+    {
+      "command": "ruff check src tests tools",
+      "exit": 0
+    },
+    {
+      "command": "mypy src/omniocr tools/sbom.py tools/evaluate_mobile.py tests/test_paddle_mobile.py",
+      "exit": 0
+    },
+    {
+      "command": "pytest -q tests/security/test_sandbox_limits.py tests/test_paddle_mobile.py tests/unit/test_synth.py tests/contract/test_provider_contract.py tests/contract/test_cold_disabled.py tests/integration/test_web_app.py tests/integration/test_batch_intake_guards.py tests/integration/test_upload_batch_clients.py tests/integration/test_batch_review_queue.py",
+      "exit": 0
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit": 0
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "python tools/sbom.py --check",
+      "exit": 0
+    },
+    {
+      "command": "python tools/secret_scan.py",
+      "exit": 0
+    },
+    {
+      "command": "python tools/evaluate_mobile.py \"$OMNIOCR_PADDLE_DIR\"",
+      "exit": 0
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase78-preview --report docs/audit/evidence/phase-78/package.json",
+      "exit": 0
+    }
+  ],
+  "pytest": {
+    "passed": 66,
+    "skipped": 4
+  },
+  "vitest": {
+    "passed": 40
+  },
+  "documents": {
+    "cli_images": 4,
+    "raw_matches_with_polygon": 20,
+    "missing_preserved": 4,
+    "installed_mixed_batch_files": 2,
+    "installed_mixed_batch_pages": 3,
+    "verified_exports": 2,
+    "conflicts": [
+      "contract_no",
+      "amount"
+    ]
+  },
+  "evidence": [
+    "evidence/phase-78/mobile.json",
+    "evidence/phase-78/package.json",
+    "evidence/phase-78/steps.png"
+  ],
+  "production_release": false
+}

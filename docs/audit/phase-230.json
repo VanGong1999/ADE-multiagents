@@ -1,0 +1,9 @@
+{
+  "phase": 230,
+  "mock": "PASS_CHROME_BATCH_DOWNLOAD_RETRY_AND_MANIFEST",
+  "offline_real": "PASS_MAC_PACKAGE_CPU_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"web_unit":135,"chrome":4},
+  "package": "evidence/phase-230/package.json"
+}

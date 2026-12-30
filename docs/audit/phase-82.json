@@ -1,0 +1,91 @@
+{
+  "phase": 82,
+  "mock": "PASS",
+  "offline_real": "LOCAL_CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/unit",
+      "exit": 1,
+      "passed": 894,
+      "failed": 8,
+      "note": "Two CLI failures resolved by putting the isolated Tesseract installation on PATH. Six missing-font failures resolved by loading a local decoder font in the test fixture."
+    },
+    {
+      "command": "pytest -q tests/unit tests/cv/test_ruled_tables.py tests/test_mineru4.py tests/grounding",
+      "exit": 0,
+      "passed": 959,
+      "note": "Before final vertical label change. Uses isolated Tesseract on PATH."
+    },
+    {
+      "command": "pytest -q tests/unit/test_long_arrays.py tests/unit/test_extraction.py tests/unit/test_cny_glyphs.py tests/cv/test_ruled_tables.py tests/integration/test_relation_graph.py tests/unit/test_export_formats.py tests/integration/test_record_split.py",
+      "exit": 0,
+      "passed": 94,
+      "skipped": 3,
+      "note": "After vertical label change. PostgreSQL DSN unavailable."
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit": 0,
+      "passed": 48
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit": 0,
+      "files": 523
+    },
+    {
+      "command": "ruff check src tools tests examples",
+      "exit": 0
+    },
+    {
+      "command": "mypy",
+      "exit": 0,
+      "files": 305
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase82-final --report docs/audit/evidence/phase-82/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase82-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase82/health.py",
+      "exit": 0,
+      "http": 200,
+      "engines": [
+        "E01",
+        "E04",
+        "E09"
+      ]
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase82/report.py",
+      "exit": 0,
+      "evidence": "evidence/phase-82/mixed-engines.json"
+    },
+    {
+      "command": "python tools/check_invoice_batch.py --engine E04 --cli var/phase82-env/bin/omniocr",
+      "exit": 0,
+      "grounded": 66,
+      "evidence": "evidence/phase-82/E04.json"
+    },
+    {
+      "command": "python tools/check_invoice_batch.py --engine E01 --cli var/phase82-env/bin/omniocr",
+      "exit": 0,
+      "grounded": 66,
+      "evidence": "evidence/phase-82/E01.json"
+    },
+    {
+      "command": "python tools/check_mixed_batch.py --cli var/phase82-env/bin/omniocr",
+      "exit": 0,
+      "evidence": "evidence/phase-82/mixed-files.json"
+    }
+  ]
+}

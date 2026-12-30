@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>OmniOCR · 首次解析 / First batch</title>
+<style>
+body{margin:auto;max-width:1100px;padding:32px 4%;background:#f1f5f9;color:#16304a;font:16px/1.55 system-ui,sans-serif}
+h1{margin:4px 0}h2{font-size:18px;margin:0 0 16px}p{max-width:80ch}nav{display:flex;flex-wrap:wrap;gap:12px}nav a{background:white;padding:8px 12px;border-radius:6px}header,a{font-weight:650;color:#08695d}
+section{display:grid;grid-template-columns:minmax(305px,2fr) 3fr;gap:24px;padding:24px;margin:24px 0;background:white;border:1px solid #d6e2eb;border-radius:16px}
+svg[hidden]{display:none}select{font:inherit;margin:0 0 12px}svg{width:100%;border:1px solid #dae1e6}button{display:block;width:100%;text-align:left;background:white;color:inherit;padding:14px;margin:0 0 14px;cursor:pointer;font:14px/1.6 system-ui;border:1px solid #cedbe5;border-radius:10px}
+button:hover{border-color:#08695d}button[aria-pressed=true]{background:#effbf7;border-color:#08695d;box-shadow:inset 4px 0 #08695d}
+button strong{display:block;font-size:22px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+span{float:right;color:#08695d}button[data-check] span{color:#9d4000;font-weight:bold}
+@media(max-width:780px){section{grid-template-columns:1fr}}
+</style>
+<header>OmniOCR / LOCAL · SYNTHETIC</header>
+<h1>首次批量解析 · First batch</h1>
+<p>点字段查看原页位置。相符表示读数、来源及定位均符合本次合成样本的检查条件，不代表审核通过。<br>
+Select a field to locate its source. A match checks this sample only. Critical fields still need review.</p>
+<p>FIXTURE · 模拟读数 / Mock　 PDF_TEXT · PDF 文字层 / Embedded text　 E04 · PP-OCRv5 Mobile / Image OCR</p>
+<p>样本中的指令式文字用于测试，不会执行。 / Instruction-like sample text is inert.</p>
+<nav aria-label="文档 · Documents"><!--links--></nav>
+<main><!--cards--></main>
+<script>
+for(const section of document.querySelectorAll('section')){
+ const buttons=section.querySelectorAll('button');
+ const select=section.querySelector('select');
+ const pages=section.querySelectorAll('svg');
+ const show=(page,box)=>{
+  select.value=page;
+  pages.forEach((image,i)=>image.toggleAttribute('hidden',i!==Number(page)));
+  pages[Number(page)].querySelector('polygon').setAttribute('points',box);
+ };
+ select.onchange=()=>{
+  for(const item of buttons)item.setAttribute('aria-pressed','false');
+  show(select.value,'');
+ };
+ for(const button of buttons){
+  button.onclick=()=>{
+   for(const item of buttons)item.setAttribute('aria-pressed',String(item===button));
+   show(button.dataset.page,button.dataset.box);
+  };
+ }
+ buttons[0].click();
+}
+</script>
+</html>

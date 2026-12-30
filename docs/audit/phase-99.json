@@ -1,0 +1,35 @@
+{
+  "phase": 99,
+  "mock": "PASS_PACK_TESTS",
+  "offline_real": "PASS_E04_AND_NATIVE",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "python -m tools.build_sample_pack --cli var/phase97-env/bin/omniocr var/phase99/OmniOCR-25.zip",
+      "exit": 0
+    },
+    {
+      "command": "python var/phase99/verify.py",
+      "exit": 0,
+      "inputs": 25,
+      "pages": 28,
+      "formats": 6,
+      "bytes": 2198418,
+      "sha256": "337ef06e19479e7fa522254f65e370163bf68bb03e74da69c23737c31aa9bca1"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_sample_pack.py",
+      "exit": 0,
+      "passed": 5
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase99/compare.py",
+      "exit": 0,
+      "report": "evidence/phase-99/E01.json"
+    }
+  ],
+  "evidence": [
+    "evidence/phase-99/manifest.json",
+    "evidence/phase-99/checks.json"
+  ]
+}

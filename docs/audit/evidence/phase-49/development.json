@@ -1,0 +1,247 @@
+{
+  "series": "development",
+  "scope": "synthetic, E09, 200 DPI, native text off, local OCR",
+  "version": "tesseract 4.1.1",
+  "decoder": "cny-glyph-v1",
+  "bank": "6cca1d9f66959b655d652aee916138ef0d276239ba150d7b0740628ab27870b0",
+  "rows": [
+    {
+      "format": "PDF14",
+      "case": 0,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 0,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 1,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 1,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 2,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 2,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 3,
+      "expected": "match",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "match",
+      "held": false,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 3,
+      "expected": "mismatch",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "mismatch",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 4,
+      "expected": "match",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "match",
+      "held": false,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF14",
+      "case": 4,
+      "expected": "mismatch",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "mismatch",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 0,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 0,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 1,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 1,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 2,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 2,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 3,
+      "expected": "match",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "match",
+      "held": false,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 3,
+      "expected": "mismatch",
+      "first": "correct",
+      "advisory": "missing",
+      "status": "mismatch",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 4,
+      "expected": "match",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    },
+    {
+      "format": "PDF18",
+      "case": 4,
+      "expected": "mismatch",
+      "first": "missing",
+      "advisory": "correct",
+      "status": "unreadable",
+      "held": true,
+      "disposition": "needs_review",
+      "has_words": true
+    }
+  ],
+  "counts": {
+    "first": {
+      "missing": 14,
+      "correct": 6
+    },
+    "advisory": {
+      "correct": 14,
+      "missing": 6
+    },
+    "status": {
+      "unreadable": 14,
+      "match": 3,
+      "mismatch": 3
+    },
+    "disposition": {
+      "needs_review": 20
+    }
+  }
+}

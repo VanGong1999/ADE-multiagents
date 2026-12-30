@@ -1,0 +1,32 @@
+{
+  "contract": {
+    "source": "https://www.ccgp-shaanxi.gov.cn/uploader-gpms/upload/commoninfo/2024/3/12/1710222951355_5693.pdf",
+    "sha256": "b63d85b903875b5ef03e6f42f0cc656a9af943548fda7da8606d177163137c4b",
+    "pages": 6,
+    "verified_zip": true,
+    "revision": 2,
+    "party_a": "provisional",
+    "party_b": "needs_review",
+    "amount": "needs_review",
+    "target_matches": 3
+  },
+  "supply": {
+    "source": "https://www.ccgp-shaanxi.gov.cn/gpx-bid-file/2023/8/21/8a69c43c899a7050018a178300945c08.pdf?accessCode=ced478e08f0164a34d4bc6c29c77fdb3",
+    "sha256": "5d84b69d94f1a49eb3d06219362c16383587f53defde9ff2065213f027bfd945",
+    "pages": 6,
+    "verified_zip": true,
+    "revision": 2,
+    "party_a": "provisional",
+    "party_b": "needs_review",
+    "amount": "needs_review",
+    "target_matches": 3
+  },
+  "blank": {
+    "source": "https://shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/swzsgl/202111/P020211130769989224984.pdf",
+    "sha256": "0ee166e73a690c19330225d9bd1d270260395fa1e38fd38ea96af629a34ce745",
+    "pages": 2,
+    "verified_zip": true,
+    "revision": 2,
+    "empty_fields": 18
+  }
+}

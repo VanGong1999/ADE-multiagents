@@ -1,0 +1,75 @@
+{
+  "phase": 127,
+  "code": [
+    "13235c3",
+    "acb57ea",
+    "f2dc0ac"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest tests/test_mineru4.py -k seal -q",
+      "exit_code": 1,
+      "result": "nine new tests failed before implementation"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 1,
+      "result": "region_atom optional keyword expansion required explicit localization"
+    },
+    {
+      "command": "mypy && ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "316 sources checked by mypy"
+    },
+    {
+      "command": "python -m pytest -q tests/test_mineru4.py tests/unit/test_crosscheck.py tests/unit/test_mineru_memory.py tests/unit/test_export_formats.py",
+      "exit_code": 0,
+      "result": "60 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "78 passed"
+    },
+    {
+      "command": "bash var/phase127/check.sh",
+      "exit_code": 0,
+      "result": "4 targeted Chrome tests passed in isolated copy"
+    },
+    {
+      "command": "bash var/phase127/buildverify.sh",
+      "exit_code": 0,
+      "result": "installed source and bundle match, workbench HTTP 200"
+    },
+    {
+      "command": "bash var/phase127/live.sh",
+      "exit_code": 0,
+      "result": "one four-page contract reprocessed, ten seal readings in Chrome and one search and navigation check"
+    },
+    {
+      "command": "python var/phase127/validate.py",
+      "exit_code": 0,
+      "result": "two-document raw replay, same source and renders, unchanged body, masked stamps absent"
+    },
+    {
+      "command": "ruff check tools/check_stamp_ocr.py",
+      "exit_code": 0,
+      "result": "passed"
+    },
+    {
+      "command": "python tools/check_stamp_ocr.py --font \"/System/Library/Fonts/STHeiti Medium.ttc\"",
+      "exit_code": 0,
+      "result": "4 of 4 clear synthetic seals at expected centers, both lines exact"
+    }
+  ]
+}

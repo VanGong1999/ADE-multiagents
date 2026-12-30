@@ -1,0 +1,53 @@
+{
+  "phase": 91,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_WITH_RECORDED_FAILURES",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q -m \"not live and not pg and not performance\"",
+      "exit": 1,
+      "passed": 2307,
+      "failed": 19,
+      "skipped": 9,
+      "deselected": 113,
+      "scope": "initial run before subsequent fixes"
+    },
+    {
+      "command": "pytest -q tests/unit/test_verified_digit_box.py tests/integration/test_native_text_layer.py tests/integration/test_coverage_ownership.py",
+      "exit": 0,
+      "passed": 27
+    },
+    {
+      "command": "pytest -q tests/integration/test_mobile_cpu.py tests/integration/test_local_scan_models.py -k 'E04 or raster_receipt'",
+      "exit": 0,
+      "passed": 3
+    },
+    {
+      "command": "pytest -q tests/integration/test_local_reread.py tests/integration/test_local_scan_models.py tests/integration/test_mineru4_cpu.py -m 'not pg' -k 'E01 or alternate_engine or basic_batch'",
+      "exit": 0,
+      "passed": 3
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase91-preview --report docs/audit/evidence/phase-91/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase91-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_mixed_batch --cli var/phase91-env/bin/omniocr",
+      "exit": 0,
+      "files": 9,
+      "pages": 12
+    },
+    {
+      "command": "python -m tools.check_invoice_batch --cli var/phase91-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 4,
+      "grounded": 66,
+      "expected": 66
+    }
+  ]
+}

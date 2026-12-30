@@ -1,0 +1,77 @@
+{
+  "phase": 86,
+  "mock": "PASS",
+  "offline_real": "CPU_PUBLIC_AND_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "pytest -q tests/test_paddle_mobile.py tests/unit/test_cny*.py",
+      "exit": 0,
+      "passed": 64
+    },
+    {
+      "command": "pytest -q tests/integration/test_cny_comparison.py",
+      "exit": 0,
+      "passed": 3
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase86-preview --report docs/audit/evidence/phase-86/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase86-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "bash var/phase86/public.sh prior var/phase85-env/bin/omniocr",
+      "exit": 0
+    },
+    {
+      "command": "bash var/phase86/public.sh final var/phase86-env/bin/omniocr",
+      "exit": 0
+    },
+    {
+      "command": "PYTHONPATH=. python var/phase86/score.py",
+      "exit": 0,
+      "verified_exports": 6,
+      "before": 4,
+      "after": 6,
+      "expected": 6,
+      "blank_fields": 9
+    },
+    {
+      "command": "python var/phase86/check.py",
+      "exit": 0,
+      "http": 200
+    },
+    {
+      "command": "ruff check src tools tests examples",
+      "exit": 0
+    },
+    {
+      "command": "ruff format --check src tools tests examples",
+      "exit": 0,
+      "files": 525
+    },
+    {
+      "command": "mypy",
+      "exit": 0,
+      "files": 306
+    },
+    {
+      "command": "uv lock --check",
+      "exit": 0
+    },
+    {
+      "command": "python tools/sbom.py --check",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_scan_batch --engine E04 --cli $PWD/var/phase86-env/bin/omniocr",
+      "exit": 0,
+      "expected": 93,
+      "grounded": 93,
+      "verified_exports": 6
+    }
+  ]
+}

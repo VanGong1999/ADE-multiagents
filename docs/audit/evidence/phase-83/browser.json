@@ -1,0 +1,58 @@
+{
+  "inputs": [
+    "table.pdf",
+    "multipage.tiff"
+  ],
+  "job_states": [
+    [
+      "partial",
+      1
+    ],
+    [
+      "partial",
+      1
+    ],
+    [
+      "succeeded",
+      2
+    ]
+  ],
+  "xlsx": {
+    "sheet": "p1_t1",
+    "cells": [
+      "项目 Item",
+      "数量 Qty",
+      "单价 Price",
+      "服务器维护服务",
+      "407",
+      "629",
+      "设备租赁",
+      "303",
+      "361",
+      "设备租赁",
+      "836",
+      ""
+    ],
+    "matches": 12
+  },
+  "split": {
+    "revision": 2,
+    "codes_and_source_indices": [
+      [
+        "records[0].contract_no",
+        "HT-2026-3782",
+        [
+          0
+        ]
+      ],
+      [
+        "records[1].contract_no",
+        "HT-2026-1234",
+        [
+          1
+        ]
+      ]
+    ],
+    "fields": 12
+  }
+}

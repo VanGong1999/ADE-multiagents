@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>OmniOCR Hub · Review Lab</title>
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="samples.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><strong>◩　OmniOCR Hub</strong><span>Review Lab</span><button id="lang"></button></div></header>
+<main class="wrap">
+  <div class="bar"><small id="tag"></small><span id="progress"></span></div>
+  <h1></h1>
+  <p id="hint"></p>
+  <nav></nav>
+  <div class="grid">
+    <section>
+      <div class="bar"><h2 id="source"></h2><button id="zoom"></button><a target="_blank" rel="noopener" id="full"></a></div>
+      <svg viewBox="96 195 1420 735" role="img">
+        <image id="scan"/>
+        <rect id="focus" stroke-width="6" rx="6" fill-opacity=".14"/>
+      </svg>
+      <p id="relation"></p>
+      <div class="chips"></div>
+    </section>
+    <section>
+      <h2 id="question"></h2>
+      <div id="choices"></div>
+      <p id="feedback" role="status"></p>
+      <button id="next"></button>
+    </section>
+  </div>
+  <footer class="bar"><span id="note"></span><button id="save"></button></footer>
+</main>
+</body>
+</html>

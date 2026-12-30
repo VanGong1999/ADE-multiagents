@@ -1,0 +1,16 @@
+{
+  "phase": 151,
+  "code": ["9f9e09e"],
+  "mock": "PASS_TARGETED",
+  "pytest_passed": 9,
+  "chrome": 1,
+  "exact_match_after_export": ["native", "hybrid", "forced"],
+  "offline_real": "PASS_LOCAL_REVISION_PDF_ROUNDTRIP",
+  "unique_contracts": 3,
+  "unique_pages": 9,
+  "readback_after_removing_whitespace": {"expected": 133, "found": 133},
+  "max_rgb_delta": 0,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-151/package.json"
+}

@@ -1,0 +1,31 @@
+# Disabled templates. Supply independent verification and grants before enabling.
+# credential_ref is a server-side variable name, never the value.
+providers:
+  - provider_id: DS-CHAT
+    transport_type: deepseek_chat
+    credential_ref: env:DEEPSEEK_API_KEY
+    allowed_origin: https://api.deepseek.com
+    allowed_path_ids: {chat: /chat/completions}
+    tenant_grants: []
+    workspace_grants: []
+    capability_versions: {chat: json_object}
+    approval_id: A4
+    kill_switch: configs/approvals/A4.disabled
+    allowed_prompt_ids: [field_extract_v1, field_extract_v2]
+    enabled: false
+  - provider_id: DS-VISION
+    transport_type: deepseek_chat_vision
+    credential_ref: env:DEEPSEEK_API_KEY
+    allowed_origin: https://api.deepseek.com
+    allowed_path_ids: {chat: /chat/completions}
+    approval_id: A4
+    kill_switch: configs/approvals/A4.disabled
+    enabled: false
+  - provider_id: DS-OCR
+    transport_type: deepseek_ocr
+    credential_ref: env:DEEPSEEK_API_KEY
+    allowed_origin: https://api.deepseek.com
+    allowed_path_ids: {ocr: /v1/tools/ocr}
+    approval_id: A4
+    kill_switch: configs/approvals/A4.disabled
+    enabled: false

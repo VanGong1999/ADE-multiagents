@@ -1,0 +1,102 @@
+{
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "engine": "axe-core",
+  "report": [
+    {
+      "locale": "zh-CN",
+      "page": "overview",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "upload",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "jobs",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "workbench",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "reviews",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "schemas",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "graph",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "benchmarks",
+      "violations": []
+    },
+    {
+      "locale": "zh-CN",
+      "page": "admin",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "overview",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "upload",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "jobs",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "workbench",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "reviews",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "schemas",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "graph",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "benchmarks",
+      "violations": []
+    },
+    {
+      "locale": "en-US",
+      "page": "admin",
+      "violations": []
+    }
+  ]
+}

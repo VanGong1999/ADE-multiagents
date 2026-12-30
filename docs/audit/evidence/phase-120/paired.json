@@ -1,0 +1,27 @@
+{
+  "E04": {
+    "previous_fields": 0,
+    "fields": 84,
+    "cells": 137,
+    "placed": 137,
+    "verbatim": 136,
+    "normalized": 136,
+    "matched": 84,
+    "with_source": 84,
+    "correct_cell": 75
+  },
+  "E01": {
+    "previous_fields": 0,
+    "fields": 84,
+    "cells": 137,
+    "placed": 137,
+    "verbatim": 136,
+    "normalized": 137,
+    "matched": 84,
+    "with_source": 84,
+    "correct_cell": 75
+  },
+  "crosscheck": {
+    "different": 2
+  }
+}

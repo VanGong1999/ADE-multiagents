@@ -1,0 +1,18 @@
+{
+  "phase": 204,
+  "mock": "PASS_BROWSER_UPLOAD_AND_API",
+  "offline_real": "PASS_MAC_ZIP_CPU_E04_SYNTHETIC_MIXED_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"web": 116, "browser_upload": 11, "browser_recheck": 4, "batch_api": 13},
+  "installed": {
+    "queue": 3,
+    "rejected_locally": 1,
+    "lost_responses": 1,
+    "upload_requests": 2,
+    "successful_after_restart": 2,
+    "verified_archive_sizes_in_files": [1, 2],
+    "excel_data_rows": 2
+  },
+  "package": "evidence/phase-204/package.json"
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use OmniOCR-Hub, please cite this version."
+license: MIT
+title: "OmniOCR-Hub"
+type: software
+authors:
+  - name: "OmniOCR-Hub contributors"
+version: "0.1.0.dev0"
+abstract: >-
+  Evidence-grounded document parsing and extraction: multi-engine OCR fusion, calibrated
+  review gating, schema-pinned field extraction with source coordinates, and a bilingual
+  review workbench. Offline CPU/mock by default.
+keywords:
+  - OCR
+  - document AI
+  - information extraction
+  - evidence grounding

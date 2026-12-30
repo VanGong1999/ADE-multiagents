@@ -1,0 +1,70 @@
+{
+  "phase": 123,
+  "code": [
+    "d38d42c",
+    "e5f8b07"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_REPLAY",
+  "fresh_inference": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_cny_review.py",
+      "exit_code": 1,
+      "result": "3 failed before implementation"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{cny_review,crosscheck}.py",
+      "exit_code": 0,
+      "result": "28 passed before adding rate conflict check"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{cny_review,crosscheck,service_price,procurement_clause,field_review}.py tests/contract/test_operations.py -k 'not test_parse_creates_next_revision and (compare or not contract)'",
+      "exit_code": 0,
+      "result": "86 passed, 24 deselected"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{cny_review,crosscheck,service_price,procurement_clause,field_review}.py",
+      "exit_code": 0,
+      "result": "87 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples && ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "556 formatted"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "316 sources"
+    },
+    {
+      "command": "npm --prefix web run build && npm --prefix web test",
+      "exit_code": 0,
+      "result": "76 passed"
+    },
+    {
+      "command": "bash var/phase123/check.sh",
+      "exit_code": 0,
+      "result": "6 Chrome scenarios in production-ui.spec.ts, including mocked CNY check and exact reading display"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase123/audit.py",
+      "exit_code": 0,
+      "result": "private offline replay of 4 development sources, 8 quotes resolved"
+    },
+    {
+      "command": "bash var/phase123/buildverify.sh",
+      "exit_code": 0,
+      "result": "wheel and web asset equivalence, clean installation, HTTP 200"
+    },
+    {
+      "command": "bash var/phase123/readback.sh",
+      "exit_code": 0,
+      "result": "installed preview, two real document comparisons, 4 rows and current version polygon"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"phase":257,"mock":"PASS","offline_real":"MAC_RENDER_EQUIVALENT","authorized_live":"NOT_RUN","G5":"FAIL","release":"BLOCKED","reports":["evidence/phase-257/before.json","evidence/phase-257/after.json","evidence/phase-257/comparison.json","evidence/phase-257/real.json"],"package":"evidence/phase-257/package.json"}

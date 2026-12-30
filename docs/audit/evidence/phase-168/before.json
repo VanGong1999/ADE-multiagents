@@ -1,0 +1,145 @@
+{
+  "builder": "relations@1",
+  "samples": [
+    {
+      "sample": "years",
+      "sha256": "a52100b7f4cef75006ffb91b0c97360ee75862a31d0a5dbedbf89d6b3d1b2b15",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 0
+        }
+      ],
+      "counts": {
+        "matched": 10,
+        "changed": 4,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "checked_links": 0
+    },
+    {
+      "sample": "teams",
+      "sha256": "f8216b6e33c8f2d139b5c6abf5ffe448d097fbb9b3a902eed3cc2c6e6a0d710b",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 0
+        }
+      ],
+      "counts": {
+        "matched": 10,
+        "changed": 4,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "checked_links": 0
+    },
+    {
+      "sample": "budget",
+      "sha256": "8d10fa2035f36baabafeeb3c9d1e194aeba1e4dd4f5a7e04820b67aa538b3502",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 0
+        }
+      ],
+      "counts": {
+        "matched": 10,
+        "changed": 4,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "checked_links": 0
+    },
+    {
+      "sample": "paid",
+      "sha256": "279ce73feea1e36ac172310a9641d42262d105c6f2731a8c391b59fb6fd757d2",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 0
+        }
+      ],
+      "counts": {
+        "matched": 10,
+        "changed": 4,
+        "unpaired": 0,
+        "unverified": 0
+      },
+      "checked_links": 0
+    },
+    {
+      "sample": "fiscal",
+      "sha256": "009afcce7470ebff6023b7dba3eedf55622b7265078557266c591ade87bb9b0d",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 0,
+          "header_links": 0,
+          "straddling": 1
+        }
+      ],
+      "counts": null,
+      "checked_links": 0
+    },
+    {
+      "sample": "dept",
+      "sha256": "42d4596298ed986729fed7de6762f84056258a40b3b979f48f66ae91f4c1daca",
+      "tables": [
+        {
+          "engine": "E04",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 0
+        },
+        {
+          "engine": "E09",
+          "levels": 1,
+          "header_links": 12,
+          "straddling": 1
+        }
+      ],
+      "counts": null,
+      "checked_links": 0
+    }
+  ]
+}

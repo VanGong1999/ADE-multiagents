@@ -1,0 +1,47 @@
+{
+  "phase": 210,
+  "mock": "PASS_CONFIGURATION_AND_LOCAL_CHAT_REGRESSION",
+  "offline_real": "PASS_MAC_MLX_THREE_READERS_AND_GLM_BATCH",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {
+    "backend": 16,
+    "web": 116,
+    "browser_registration": 2
+  },
+  "same_sample_matches": 3,
+  "glm_batch_files": 2,
+  "measurements": [
+    {
+      "repo": "mlx-community/PaddleOCR-VL-4bit",
+      "seconds": 2.49,
+      "mlx_peak_gib": 1.332,
+      "available_after_gib": 12.97
+    },
+    {
+      "repo": "hadeseus/HunyuanOCR-mlx-4bit",
+      "seconds": 8.02,
+      "mlx_peak_gib": 2.249,
+      "available_after_gib": 10.45
+    },
+    {
+      "repo": "mlx-community/GLM-OCR-4bit",
+      "seconds": 5.85,
+      "mlx_peak_gib": 1.858,
+      "available_after_gib": 8.79
+    },
+    {
+      "repo": "mlx-community/GLM-OCR-4bit",
+      "seconds": 6.31,
+      "mlx_peak_gib": 1.983,
+      "available_after_gib": 13.66
+    },
+    {
+      "repo": "mlx-community/GLM-OCR-4bit",
+      "seconds": 3.2,
+      "mlx_peak_gib": 1.947,
+      "available_after_gib": 13.54
+    }
+  ],
+  "package": "evidence/phase-210/package.json"
+}

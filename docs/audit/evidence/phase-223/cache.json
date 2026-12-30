@@ -1,0 +1,66 @@
+{
+  "engines": [
+    "E04",
+    "E09"
+  ],
+  "unique_render_sha256_count": 1,
+  "all_succeeded": true,
+  "repeat_equal_fields": {
+    "222": [
+      "page_index",
+      "text"
+    ],
+    "223": [
+      "page_index",
+      "text",
+      "polygon",
+      "engine_id"
+    ]
+  },
+  "runs": {
+    "222": [
+      {
+        "rows": 60,
+        "cache_per_engine": [
+          "miss"
+        ]
+      },
+      {
+        "rows": 120,
+        "cache_per_engine": [
+          "hit",
+          "hit"
+        ]
+      },
+      {
+        "rows": 120,
+        "cache_per_engine": [
+          "hit",
+          "hit"
+        ]
+      }
+    ],
+    "223": [
+      {
+        "rows": 60,
+        "cache_per_engine": [
+          "miss"
+        ]
+      },
+      {
+        "rows": 120,
+        "cache_per_engine": [
+          "miss",
+          "miss"
+        ]
+      },
+      {
+        "rows": 120,
+        "cache_per_engine": [
+          "hit",
+          "hit"
+        ]
+      }
+    ]
+  }
+}

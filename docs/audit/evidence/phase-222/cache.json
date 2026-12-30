@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic_cache_only",
+  "items": 96,
+  "payload_bytes_per_result": 1572864,
+  "observations_per_result": 150,
+  "221": {
+    "retained": 96,
+    "estimated_bytes": null,
+    "rss_delta_bytes": [
+      157745152,
+      157712384,
+      157777920
+    ],
+    "median_rss_delta_bytes": 157745152
+  },
+  "222": {
+    "retained": 39,
+    "estimated_bytes": 66471015,
+    "rss_delta_bytes": [
+      135217152,
+      105824256,
+      104235008
+    ],
+    "median_rss_delta_bytes": 105824256
+  }
+}

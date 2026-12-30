@@ -1,0 +1,10 @@
+{
+  "phase": 193,
+  "mock": "PASS_TARGETED",
+  "offline_real": "NOT_RUN",
+  "authorized_live": "NOT_RUN",
+  "tests": {"web_passed": 114, "browser_cases_passed": 3, "browser_worker_cleanup": "MANUAL", "mixed_queue": "PASS", "unique_uploads": 5},
+  "browser": "evidence/phase-193/attention.png",
+  "package": "evidence/phase-193/package.json",
+  "release": "BLOCKED"
+}

@@ -1,0 +1,1 @@
+{"phase": 262, "mock": "PASS", "offline_real": "MAC_E04_E09_CHROME_SYNTHETIC_PASS", "authorized_live": "NOT_RUN", "linux": "NOT_RUN", "release": "BLOCKED", "integration": 51, "unit": 12, "frontend": 154, "chrome": 1, "reports": ["evidence/phase-262/package.json", "evidence/phase-262/quantity.png"]}

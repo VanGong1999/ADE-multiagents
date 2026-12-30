@@ -1,0 +1,15 @@
+{
+  "phase":80,
+  "mock":"PASS",
+  "offline_real":"PASS_SYNTHETIC",
+  "authorized_live":"NOT_RUN",
+  "commands":[
+    {"command":"bash var/mineru4/regress.sh","passed":209,"skipped":1,"exit":0},
+    {"command":"npm --prefix web test","passed":40,"exit":0},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase80-preview --report docs/audit/evidence/phase-80/package.json","exit":0},
+    {"command":"bash var/mineru4/cli.sh installed var/phase80-env/bin/omniocr","exit":0},
+    {"command":"PYTHONPATH=. .venv/bin/python var/mineru4/report.py","exit":0},
+    {"command":"python var/mineru4/health.py","exit":0}
+  ]
+}

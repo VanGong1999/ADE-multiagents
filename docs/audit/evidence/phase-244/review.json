@@ -1,0 +1,12 @@
+[
+  {
+    "reason": "number",
+    "reviewed": 3,
+    "source_boxes": 9
+  },
+  {
+    "reason": "text",
+    "reviewed": 2,
+    "source_boxes": 6
+  }
+]

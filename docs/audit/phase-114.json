@@ -1,0 +1,80 @@
+{
+  "phase": 114,
+  "code": "cb49b3a",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "pytest -q tests/unit/test_crosscheck.py",
+      "exit_code": 1,
+      "result": "Before implementation 3 failed, 9 passed"
+    },
+    {
+      "command": "pytest -q tests/unit/test_crosscheck.py tests/unit/test_score_ocr_pair.py",
+      "exit_code": 0,
+      "result": "13 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples",
+      "exit_code": 0,
+      "result": "pass"
+    },
+    {
+      "command": "ruff format --check src tests tools examples",
+      "exit_code": 0,
+      "result": "551 files"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "313 files"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "Typecheck and production build before raising display cap"
+    },
+    {
+      "command": "cd web && ./node_modules/.bin/vite build",
+      "exit_code": 0,
+      "result": "Production bundle with revised cap"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "73 passed"
+    },
+    {
+      "command": "bash var/phase114/api.sh",
+      "exit_code": 0,
+      "result": "4 passed, 3 deselected, CPU models"
+    },
+    {
+      "command": "bash var/phase114/check.sh",
+      "exit_code": 0,
+      "result": "6 chrome flows, synthetic comparison fixture"
+    },
+    {
+      "command": "python var/phase114/real.py",
+      "exit_code": 0,
+      "result": "7 pages replayed, 34 rows, 37 anchored readings, 31 unmatched sides"
+    },
+    {
+      "command": "python var/phase114/report.py",
+      "exit_code": 0,
+      "result": "local private review"
+    },
+    {
+      "command": "node var/phase114/check.cjs",
+      "exit_code": 0,
+      "result": "34 selections, 54 polygons, 7 links and images"
+    },
+    {
+      "command": "bash var/phase114/buildverify.sh",
+      "exit_code": 0,
+      "result": "isolated installation, source and bundle verified, HTTP 200"
+    }
+  ]
+}

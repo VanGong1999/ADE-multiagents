@@ -1,0 +1,13 @@
+{
+  "phase": 190,
+  "mock": "PASS_TARGETED",
+  "offline_real": "E04_CPU_TWO_CONTRACT_PAGES",
+  "authorized_live": "NOT_RUN",
+  "tests": {
+    "passed": 502
+  },
+  "package": "evidence/phase-190/package.json",
+  "readings": "evidence/phase-190/readings.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

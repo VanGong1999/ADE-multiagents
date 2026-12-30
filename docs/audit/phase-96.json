@@ -1,0 +1,57 @@
+{
+  "phase": 96,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_SYNTHETIC",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {
+      "command": "npm --prefix web run e2e -- template-preview.cpu.ts",
+      "exit": 1,
+      "failed": 1,
+      "scope": "CPU, before preview, after adding missing table fixture"
+    },
+    {
+      "command": "npm --prefix web run e2e -- template-preview.cpu.ts",
+      "exit": 0,
+      "passed": 2,
+      "scope": "CPU, Chrome"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit": 0,
+      "passed": 63
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit": 0
+    },
+    {
+      "command": "python tools/check_preview_package.py --out-dir var/phase96-preview --report docs/audit/evidence/phase-96/package.json",
+      "exit": 0
+    },
+    {
+      "command": "uv pip check --python var/phase96-env/bin/python",
+      "exit": 0
+    },
+    {
+      "command": "python -m tools.check_form_batch --cli var/phase96-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 6,
+      "grounded": 34,
+      "expected": 34
+    },
+    {
+      "command": "python -m tools.check_mixed_batch --cli var/phase96-env/bin/omniocr",
+      "exit": 0,
+      "files": 9,
+      "pages": 12
+    },
+    {
+      "command": "python -m tools.check_invoice_batch --cli var/phase96-env/bin/omniocr --engine E04",
+      "exit": 0,
+      "files": 4,
+      "grounded": 66,
+      "expected": 66
+    }
+  ]
+}

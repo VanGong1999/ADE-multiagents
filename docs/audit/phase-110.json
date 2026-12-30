@@ -1,0 +1,89 @@
+{
+  "phase": 110,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PARTIAL",
+  "authorized_live": "NOT_RUN",
+  "release": "SUPERSEDED",
+  "commands": [
+    {
+      "command": "pytest tests/unit/test_retrieve.py",
+      "exit_code": 1,
+      "result": "missing matched_cells, 1 failed 6 passed"
+    },
+    {
+      "command": "pytest tests/unit/test_retrieve.py tests/unit/test_ade_roundtrip.py tests/unit/test_export_formats.py",
+      "exit_code": 0,
+      "result": "23 passed"
+    },
+    {
+      "command": "pytest tests/unit/test_crosscheck.py tests/contract/test_operations.py -k \"crosscheck or compare\" -m \"not pg and not live\"",
+      "exit_code": 0,
+      "result": "9 passed, 21 deselected"
+    },
+    {
+      "command": "pytest tests/test_mineru4.py tests/unit/test_crosscheck.py tests/grounding/test_visual_elements.py",
+      "exit_code": 0,
+      "result": "26 passed"
+    },
+    {
+      "command": "pytest tests/integration/test_trace_replay.py tests/integration/test_parse_projection.py tests/unit/test_replay_options.py tests/unit/test_raster_receipt.py -m \"not pg and not live\"",
+      "exit_code": 0,
+      "result": "23 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "production build"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "72 passed"
+    },
+    {
+      "command": "bash var/phase110/browser.sh",
+      "exit_code": 1,
+      "result": "1 failed on one-page fixture, 2 passed"
+    },
+    {
+      "command": "bash var/phase110/browser2.sh",
+      "exit_code": 0,
+      "result": "3 passed"
+    },
+    {
+      "command": "bash var/phase110/browser3.sh",
+      "exit_code": 0,
+      "result": "2 passed"
+    },
+    {
+      "command": "python var/phase110/realdiff.py",
+      "exit_code": 0,
+      "result": "7/7 pages have digit sequence differences"
+    },
+    {
+      "command": "python var/phase110/checkregions.py",
+      "exit_code": 0,
+      "result": "16 seal regions, 1 image region"
+    },
+    {
+      "command": "bash var/phase110/model.sh",
+      "exit_code": 0,
+      "result": "3 synthetic documents, real CPU, 1 passed"
+    },
+    {
+      "command": "bash var/phase110/buildverify.sh",
+      "exit_code": 1,
+      "result": "verification script missing new file in old package"
+    },
+    {
+      "command": "bash var/phase110/finish.sh",
+      "exit_code": 0,
+      "result": "installed wheel, HTTP 200"
+    },
+    {
+      "command": "bash var/phase110/live.sh",
+      "exit_code": 1,
+      "result": "2 real jobs INVALID_HANDOFF"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "4": {
+    "previous": {
+      "dpi": 183,
+      "pixels": 1550925,
+      "rows": 25,
+      "matched": 10,
+      "total": 50
+    },
+    "current": {
+      "dpi": 207,
+      "pixels": 1983750,
+      "rows": 25,
+      "matched": 42,
+      "total": 50
+    }
+  },
+  "5": {
+    "previous": {
+      "dpi": 183,
+      "pixels": 1550925,
+      "rows": 25,
+      "matched": 45,
+      "total": 50
+    },
+    "current": {
+      "dpi": 207,
+      "pixels": 1983750,
+      "rows": 25,
+      "matched": 50,
+      "total": 50
+    }
+  },
+  "6": {
+    "previous": {
+      "dpi": 183,
+      "pixels": 1550925,
+      "rows": 25,
+      "matched": 50,
+      "total": 50
+    },
+    "current": {
+      "dpi": 207,
+      "pixels": 1983750,
+      "rows": 25,
+      "matched": 50,
+      "total": 50
+    }
+  },
+  "8": {
+    "previous": {
+      "dpi": 183,
+      "pixels": 1550925,
+      "rows": 25,
+      "matched": 50,
+      "total": 50
+    },
+    "current": {
+      "dpi": 207,
+      "pixels": 1983750,
+      "rows": 25,
+      "matched": 50,
+      "total": 50
+    }
+  }
+}

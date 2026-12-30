@@ -1,0 +1,9 @@
+{
+  "phase":234,
+  "mock":"PASS_MAC_LOCATION_AND_INSTALLER_TESTS",
+  "offline_real":"PASS_MAC_SSD_RELOCATION_SDK_CHROME_AND_RESET",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"passed":28,"jobs":3,"conflict_rows":32,"anchors":16},
+  "package":"evidence/phase-234/package.json"
+}

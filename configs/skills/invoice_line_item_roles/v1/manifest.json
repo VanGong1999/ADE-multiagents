@@ -1,0 +1,30 @@
+{
+  "skill_id": "invoice_line_item_roles",
+  "version": 1,
+  "locales": [
+    "zh-CN",
+    "en"
+  ],
+  "triggers": {
+    "schema_template": "vat_invoice"
+  },
+  "input_schema_ref": "skill-input-extraction-context@1",
+  "output_schema_ref": "skill-output-extraction-proposals@1",
+  "allowed_tool_refs": [
+    "extract.fields@1",
+    "egress.deepseek@1"
+  ],
+  "budget": {
+    "max_tool_calls": 64,
+    "max_provider_calls": 64,
+    "max_context_bytes": 4096
+  },
+  "excluded_conditions": [
+    "SOURCE_DELETED",
+    "ACL_REVOKED"
+  ],
+  "approval_path": "workspace_skill_maintainer_and_independent_approver",
+  "eval_suite": "fixture-invoice-line-item-roles@1",
+  "owner": "platform_builtin",
+  "content_digest": "sha256:2fac4cc6276b548bafdfa02b7f363b10a36a5e1f3a951cbedf0f4cbd05322d08"
+}

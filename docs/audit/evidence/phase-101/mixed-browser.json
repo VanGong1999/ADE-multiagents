@@ -1,0 +1,11 @@
+{
+  "files": 9,
+  "pages": 12,
+  "partial": [
+    "multipage.tiff",
+    "table.pdf"
+  ],
+  "summary_rows": 9,
+  "field_rows": 90,
+  "verified": true
+}

@@ -1,0 +1,17 @@
+{
+  "phase": 208,
+  "mock": "PASS_LAUNCHER_AND_CLI",
+  "offline_real": "PASS_MAC_ZIP_SSD_MOVE_CPU_E04_E09",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "tests": {"launcher_distribution_cli": 27, "launcher_recheck": 3, "overlap": 2},
+  "installed": {
+    "before_move_exit_on_legacy_relocation": 126,
+    "preserved_jobs": 1,
+    "new_uploads": 2,
+    "ocr_conflict_rows": 32,
+    "source_anchors": 16,
+    "successful_after_restart": 3
+  },
+  "package": "evidence/phase-208/package.json"
+}

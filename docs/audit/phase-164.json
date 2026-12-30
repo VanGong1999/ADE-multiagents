@@ -1,0 +1,35 @@
+{
+  "phase": 164,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_SYNTHETIC_BATCH_E04",
+  "authorized_live": "NOT_RUN",
+  "tests": {
+    "boundaries": 30,
+    "pipeline_security": 65
+  },
+  "mixed_batch": {
+    "files": 3,
+    "pages": 5,
+    "matched_numbers": 5,
+    "matched_amounts": 5
+  },
+  "tiff": {
+    "pages": 16,
+    "width": 1152,
+    "height": 1440,
+    "macos_peak_rss_bytes": {
+      "inspect": {
+        "before": 212434944,
+        "after": 130351104
+      },
+      "render_index_13": {
+        "before": 239009792,
+        "after": 128991232
+      }
+    },
+    "identical_render": true,
+    "searchable_pdf_matching_pages": 16
+  },
+  "release": "BLOCKED",
+  "package": "evidence/phase-164/package.json"
+}

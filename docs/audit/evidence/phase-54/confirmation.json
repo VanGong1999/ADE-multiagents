@@ -1,0 +1,449 @@
+{
+  "scope": "synthetic CPU controls",
+  "group": "confirmation",
+  "method": "scan-recovery-v1",
+  "version": "tesseract 4.1.1",
+  "options": {
+    "native_text": "off",
+    "languages": "auto",
+    "dpi": 300,
+    "schema": {
+      "template": "purchase_contract"
+    }
+  },
+  "baseline_sha256": null,
+  "rows": [
+    {
+      "source": 854020,
+      "variant": "original",
+      "source_dpi": 220,
+      "font": 13,
+      "length": null,
+      "angle": null,
+      "sha256": "64fddfb7493f68229bb9fe6d9db8dc70b7c4f62b0307a07338d09046fb685d7c",
+      "before": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": null,
+      "accepted": 0
+    },
+    {
+      "source": 854020,
+      "variant": "motion_blur",
+      "source_dpi": 220,
+      "font": 13,
+      "length": 13,
+      "angle": null,
+      "sha256": "7e7c7d818452629e27d8df84cd9e0707629087fee2842c044e942c6e7bbc689a",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "horizontal",
+        "length": 13,
+        "support": 0.4739,
+        "ringing": 0.00071,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "01c63292d3b55d5f2612ef8b1921e46b24830b3e63e5e9ec27ec28230e5d91e2",
+      "accepted": 0
+    },
+    {
+      "source": 854020,
+      "variant": "vertical",
+      "source_dpi": 220,
+      "font": 13,
+      "length": 13,
+      "angle": null,
+      "sha256": "5e3445c9d0ccdc6c6f81bd41738f80b8057aa919947b25ce9b9b3cc8024bf74a",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "vertical",
+        "length": 13,
+        "support": 0.3272,
+        "ringing": 0.0,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "8edcda94873d9b27a235fd0eeb722a808528c0dba264f62e4e38075c65c5d814",
+      "accepted": 0
+    },
+    {
+      "source": 854020,
+      "variant": "stamp",
+      "source_dpi": 220,
+      "font": 13,
+      "length": null,
+      "angle": null,
+      "sha256": "875625a7a9f858ad44ed0f2cccabc5f4efdcc004c1a0cff142c748c4b530fa8f",
+      "before": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "red_stamp",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 12591
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "e5ac96f00126f0e048a9c4318fa5c8a11593c9b98a9fd5693e5194200f12b122",
+      "accepted": 0
+    },
+    {
+      "source": 854020,
+      "variant": "rotation",
+      "source_dpi": 220,
+      "font": 13,
+      "length": null,
+      "angle": 2.5,
+      "sha256": "20fa0a5b1096b8caa9fe826ebed00cb269ed7b8eeeb2f505c9d8bfea9d31445d",
+      "before": {
+        "contract_no": "held",
+        "amount": "exact"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": -2.6,
+      "input_sha256": null,
+      "accepted": 0
+    },
+    {
+      "source": 854021,
+      "variant": "original",
+      "source_dpi": 250,
+      "font": 15,
+      "length": null,
+      "angle": null,
+      "sha256": "ac772e0ed4fcb1ee81bc295d87db1d9a0cf573a4d28dc05c5aac14eb26e9ec3a",
+      "before": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": null,
+      "accepted": 0
+    },
+    {
+      "source": 854021,
+      "variant": "motion_blur",
+      "source_dpi": 250,
+      "font": 15,
+      "length": 19,
+      "angle": null,
+      "sha256": "614251ca8a0b22ad902c5691d00f978737a1240b28adf3b303e06038766ffa26",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "horizontal",
+        "length": 19,
+        "support": 0.4567,
+        "ringing": 0.00075,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "bfb5ae0e3ad4c387837a50f71e3139fde486eca85e2d30fce9faac2b1dbd4291",
+      "accepted": 0
+    },
+    {
+      "source": 854021,
+      "variant": "vertical",
+      "source_dpi": 250,
+      "font": 15,
+      "length": 19,
+      "angle": null,
+      "sha256": "5ffba0b0d14a63fbb7ec8d2c100ae4ce4d3d6a00cf065e967c6e6d3ac2fae4b6",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "vertical",
+        "length": 19,
+        "support": 0.3646,
+        "ringing": 2e-05,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "831b750182bf25d59dc736c652859521a7755a41be73ca5cc4f87c29f8ef64fa",
+      "accepted": 0
+    },
+    {
+      "source": 854021,
+      "variant": "stamp",
+      "source_dpi": 250,
+      "font": 15,
+      "length": null,
+      "angle": null,
+      "sha256": "32c0d63a9dacdd0a7dc357ab88f1e21c9fdfce794df4c79a4f81c68aa1ef22b6",
+      "before": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "red_stamp",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 14041
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "94da1c87954cbf1dd734911c30aca6883b6767a417ba1f940339846d9d7e7eef",
+      "accepted": 0
+    },
+    {
+      "source": 854021,
+      "variant": "rotation",
+      "source_dpi": 250,
+      "font": 15,
+      "length": null,
+      "angle": -4.0,
+      "sha256": "4346b81167c60db77c9b3738903354daffb3e4eb9f7c4e552bc04ed67cb585db",
+      "before": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": 3.85,
+      "input_sha256": null,
+      "accepted": 0
+    },
+    {
+      "source": 854022,
+      "variant": "original",
+      "source_dpi": 300,
+      "font": 14,
+      "length": null,
+      "angle": null,
+      "sha256": "69090fcaf3128f5c6e2a13595e0dae822a1e4d4c131b795f5de10ce2d35fe185",
+      "before": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "clear",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": null,
+      "accepted": 0
+    },
+    {
+      "source": 854022,
+      "variant": "motion_blur",
+      "source_dpi": 300,
+      "font": 14,
+      "length": 27,
+      "angle": null,
+      "sha256": "442fde0a1436b427e58bb87d14926954394ba92ed1ea553fc00dd8432cfedde1",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "horizontal",
+        "length": 27,
+        "support": 0.4792,
+        "ringing": 0.00323,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "bcb4cc8100cc157e456e5fbd0ec951b070552d4e43c3d2051b77e9864f99dbc2",
+      "accepted": 0
+    },
+    {
+      "source": 854022,
+      "variant": "vertical",
+      "source_dpi": 300,
+      "font": 14,
+      "length": 27,
+      "angle": null,
+      "sha256": "ef9842873ac085e765e0c3a499a6fbdb2e7336404053b086e06783bc7f74a02b",
+      "before": {
+        "contract_no": "held",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "vertical",
+        "length": 27,
+        "support": 0.3695,
+        "ringing": 0.00054,
+        "red_pixels": 0
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "f7b977cf38d3f35f61188fc4e273c8e83dc17cdfac0ef79eb242f3917e1bec4b",
+      "accepted": 0
+    },
+    {
+      "source": 854022,
+      "variant": "stamp",
+      "source_dpi": 300,
+      "font": 14,
+      "length": null,
+      "angle": null,
+      "sha256": "baf99c5272ecd613579b4057bbd8ec054fb378425f59a79f030e15b245d06efd",
+      "before": {
+        "contract_no": "exact",
+        "amount": "held"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "red_stamp",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 16601
+      },
+      "angle_ccw": 0.0,
+      "input_sha256": "351aa14740d555c8c72cb51c109286c7ad6ce4cd55c8075f9f7015cf900c497c",
+      "accepted": 0
+    },
+    {
+      "source": 854022,
+      "variant": "rotation",
+      "source_dpi": 300,
+      "font": 14,
+      "length": null,
+      "angle": 6.5,
+      "sha256": "8c9f10c914b45d45f186965aedfe44f0728ba59471943ac982c6181dd86379ed",
+      "before": {
+        "contract_no": "held",
+        "amount": "wrong"
+      },
+      "after": {
+        "contract_no": "exact",
+        "amount": "exact"
+      },
+      "recovery": {
+        "method": "scan-recovery-v1",
+        "reason": "limit",
+        "length": null,
+        "support": null,
+        "ringing": null,
+        "red_pixels": 0
+      },
+      "angle_ccw": -6.4,
+      "input_sha256": null,
+      "accepted": 0
+    }
+  ],
+  "totals": {
+    "before": {
+      "exact": 12,
+      "held": 17,
+      "wrong": 1
+    },
+    "after": {
+      "exact": 30
+    },
+    "gained": 18,
+    "lost": 0
+  }
+}

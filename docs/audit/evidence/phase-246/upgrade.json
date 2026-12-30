@@ -1,0 +1,15 @@
+{
+  "platform":"macOS",
+  "client":"Chrome, installed wheel",
+  "source":"Phase 244 XFUND zh validation 7 and 9, isolated SQLite backup",
+  "schema":["0019","0020"],
+  "pending_files":[2,1,0],
+  "numeric_groups":[1,2,3],
+  "browser_index_requests":2,
+  "processed_groups":[6,5],
+  "derived":{"checked":9,"match":2,"unavailable":0},
+  "reload_and_reauthenticate":true,
+  "repeat_api_request_processed":0,
+  "operator_status":403,
+  "unchanged":["jobs","candidates","revisions","review_decisions","review_items.id,version,reason_codes,status,assigned_to,claim_expires_at"]
+}

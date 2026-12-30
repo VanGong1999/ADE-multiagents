@@ -1,0 +1,24 @@
+{
+  "255": {
+    "documents": 13,
+    "pages": 88,
+    "clue_price_hint": 2,
+    "adjacent_hints": 2,
+    "clue_wrapped_digits": 2,
+    "clue_service_fee": 1,
+    "clue_price_limit": 1,
+    "synthetic_negative_cases": 11,
+    "synthetic_unsafe_hints": 9
+  },
+  "256": {
+    "documents": 13,
+    "pages": 88,
+    "clue_price_hint": 2,
+    "adjacent_hints": 2,
+    "clue_wrapped_digits": 2,
+    "clue_service_fee": 1,
+    "clue_price_limit": 1,
+    "synthetic_negative_cases": 11,
+    "synthetic_unsafe_hints": 0
+  }
+}

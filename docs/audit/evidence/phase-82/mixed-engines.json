@@ -1,0 +1,591 @@
+{
+  "seeds": [
+    820,
+    821,
+    822,
+    823
+  ],
+  "comparison": {
+    "auto": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 250,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 250,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 17,
+        "grounded": 17,
+        "unmatched": [
+          "total"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 250,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 20,
+        "grounded": 20,
+        "unmatched": [
+          "seller_name"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 250,
+        "engines": [
+          "E09"
+        ]
+      }
+    },
+    "cn": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 18,
+        "grounded": 18,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E09"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 7,
+        "grounded": 7,
+        "unmatched": [
+          "buyer_name",
+          "line_items[0].amount",
+          "line_items[0].name",
+          "line_items[0].quantity",
+          "line_items[1].amount",
+          "line_items[1].name",
+          "line_items[1].quantity",
+          "line_items[2].amount",
+          "line_items[2].name",
+          "line_items[2].quantity",
+          "line_items[3].amount",
+          "line_items[3].name",
+          "line_items[3].quantity",
+          "seller_name"
+        ],
+        "wrong": [
+          "line_items[0].amount",
+          "line_items[1].amount"
+        ],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E09"
+        ]
+      }
+    },
+    "mobile": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [
+          "line_items[0].name",
+          "line_items[1].name",
+          "line_items[2].name"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 21,
+        "grounded": 21,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      }
+    },
+    "mineru": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 10,
+        "grounded": 10,
+        "unmatched": [
+          "line_items[0].amount",
+          "line_items[0].quantity"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 13,
+        "grounded": 13,
+        "unmatched": [
+          "line_items[0].amount",
+          "line_items[0].quantity"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 13,
+        "grounded": 13,
+        "unmatched": [
+          "line_items[0].amount",
+          "line_items[0].quantity",
+          "line_items[1].amount",
+          "line_items[2].amount",
+          "line_items[2].quantity"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [
+          "buyer_name",
+          "line_items[1].amount",
+          "line_items[2].amount",
+          "line_items[3].amount",
+          "line_items[3].quantity",
+          "seller_name"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      }
+    },
+    "mineru2": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 18,
+        "grounded": 18,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 19,
+        "grounded": 19,
+        "unmatched": [
+          "buyer_name",
+          "seller_name"
+        ],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      }
+    },
+    "mobile2": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 18,
+        "grounded": 18,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 21,
+        "grounded": 21,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E04"
+        ]
+      }
+    },
+    "mineru3": {
+      "invoice-0.pdf": {
+        "expected": 12,
+        "exact": 12,
+        "grounded": 12,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-1.pdf": {
+        "expected": 15,
+        "exact": 15,
+        "grounded": 15,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-2.pdf": {
+        "expected": 18,
+        "exact": 18,
+        "grounded": 18,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      },
+      "invoice-3.pdf": {
+        "expected": 21,
+        "exact": 21,
+        "grounded": 21,
+        "unmatched": [],
+        "wrong": [],
+        "unscored": [],
+        "dpi": 200,
+        "engines": [
+          "E01"
+        ]
+      }
+    }
+  },
+  "before": {
+    "p3.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E01"
+      ]
+    },
+    "receipt-0.pdf": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E04"
+      ]
+    },
+    "p4.pdf": {
+      "expected": 15,
+      "exact": 10,
+      "grounded": 10,
+      "unmatched": [
+        "line_items[0].name",
+        "line_items[0].quantity",
+        "line_items[1].name",
+        "line_items[1].quantity",
+        "total"
+      ],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 250,
+      "engines": [
+        "E09"
+      ]
+    }
+  },
+  "dpi": {
+    "out200": {
+      "expected": 15,
+      "exact": 14,
+      "grounded": 14,
+      "unmatched": [
+        "issue_date"
+      ],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E09"
+      ]
+    },
+    "out300": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 14,
+      "unmatched": [
+        "total"
+      ],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 300,
+      "engines": [
+        "E09"
+      ]
+    },
+    "outCN200": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E09"
+      ]
+    },
+    "outCN250": {
+      "expected": 15,
+      "exact": 10,
+      "grounded": 10,
+      "unmatched": [
+        "line_items[0].name",
+        "line_items[0].quantity",
+        "line_items[1].name",
+        "line_items[1].quantity",
+        "total"
+      ],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 250,
+      "engines": [
+        "E09"
+      ]
+    },
+    "outCN300": {
+      "expected": 15,
+      "exact": 14,
+      "grounded": 14,
+      "unmatched": [
+        "tax_rate"
+      ],
+      "wrong": [
+        "tax_rate"
+      ],
+      "unscored": [],
+      "dpi": 300,
+      "engines": [
+        "E09"
+      ]
+    }
+  },
+  "vertical_after": {
+    "expected": 21,
+    "exact": 9,
+    "grounded": 9,
+    "unmatched": [
+      "buyer_name",
+      "line_items[0].amount",
+      "line_items[0].name",
+      "line_items[0].quantity",
+      "line_items[1].amount",
+      "line_items[1].name",
+      "line_items[1].quantity",
+      "line_items[2].name",
+      "line_items[2].quantity",
+      "line_items[3].name",
+      "line_items[3].quantity",
+      "seller_name"
+    ],
+    "wrong": [],
+    "unscored": [],
+    "dpi": 200,
+    "engines": [
+      "E09"
+    ]
+  },
+  "after": {
+    "p3.pdf": {
+      "expected": 6,
+      "exact": 6,
+      "grounded": 6,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E01"
+      ]
+    },
+    "receipt-0.pdf": {
+      "expected": 19,
+      "exact": 19,
+      "grounded": 19,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E04"
+      ]
+    },
+    "p4.pdf": {
+      "expected": 15,
+      "exact": 15,
+      "grounded": 15,
+      "unmatched": [],
+      "wrong": [],
+      "unscored": [],
+      "dpi": 200,
+      "engines": [
+        "E09"
+      ]
+    }
+  }
+}

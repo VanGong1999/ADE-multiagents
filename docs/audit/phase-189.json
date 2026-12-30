@@ -1,0 +1,11 @@
+{
+  "phase": 189,
+  "mock": "PASS_TARGETED",
+  "offline_real": "SYNTHETIC_NATIVE_RECEIPT",
+  "authorized_live": "NOT_RUN",
+  "tests": {"passed": 376, "deselected": 22, "additional_derived_passed": 1, "web_passed": 113},
+  "browser": "evidence/phase-189/receipt.png",
+  "package": "evidence/phase-189/package.json",
+  "independent_accuracy": "NOT_RUN",
+  "release": "BLOCKED"
+}

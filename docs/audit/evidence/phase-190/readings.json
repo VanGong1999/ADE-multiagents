@@ -1,0 +1,80 @@
+{
+  "page_runs": [
+    {
+      "dpi": 200,
+      "lines": 33,
+      "attempts": 1,
+      "changes": 1,
+      "consistent": 1
+    },
+    {
+      "dpi": 250,
+      "lines": 36,
+      "attempts": 1,
+      "changes": 0,
+      "consistent": 0
+    },
+    {
+      "dpi": 200,
+      "lines": 27,
+      "attempts": 1,
+      "changes": 0,
+      "consistent": 0
+    },
+    {
+      "dpi": 250,
+      "lines": 27,
+      "attempts": 1,
+      "changes": 0,
+      "consistent": 0
+    }
+  ],
+  "cli": [
+    {
+      "status": "match",
+      "both": true,
+      "raw_unchanged": true,
+      "normalized": true,
+      "held": true
+    },
+    {
+      "status": "unreadable",
+      "both": true,
+      "raw_unchanged": true,
+      "normalized": false,
+      "held": true
+    }
+  ],
+  "synthetic": [
+    {
+      "dpi": 180,
+      "jpeg": 80,
+      "heads": 8,
+      "before": 0,
+      "after": 0,
+      "attempts": 0,
+      "changed": 0,
+      "regressions": 0
+    },
+    {
+      "dpi": 200,
+      "jpeg": 90,
+      "heads": 8,
+      "before": 8,
+      "after": 8,
+      "attempts": 1,
+      "changed": 0,
+      "regressions": 0
+    },
+    {
+      "dpi": 250,
+      "jpeg": 75,
+      "heads": 8,
+      "before": 0,
+      "after": 0,
+      "attempts": 0,
+      "changed": 0,
+      "regressions": 0
+    }
+  ]
+}

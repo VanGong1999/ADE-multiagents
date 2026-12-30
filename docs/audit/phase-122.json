@@ -1,0 +1,91 @@
+{
+  "phase": 122,
+  "code": "80acd57",
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED_AFTER_RETRY",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_contract_holdout.py tests/contract/test_operations.py",
+      "exit_code": 0,
+      "result": "22 passed, 3 pg skipped"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_{contract_holdout,field_review,crosscheck}.py tests/contract/test_operations.py -k 'not test_parse_creates_next_revision'",
+      "exit_code": 0,
+      "result": "47 passed, 3 pg skipped, 1 deselected"
+    },
+    {
+      "command": "python -m pytest -q tests/test_mineru4.py -k thumbnails",
+      "exit_code": 1,
+      "result": "before fix, new regression reproduced"
+    },
+    {
+      "command": "python -m pytest -q tests/test_mineru4.py tests/unit/test_mineru_memory.py",
+      "exit_code": 0,
+      "result": "14 passed"
+    },
+    {
+      "command": "python -m pytest -q tests/contract/test_operations.py -k compare",
+      "exit_code": 0,
+      "result": "2 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples && ruff format --check src tests tools examples && mypy",
+      "exit_code": 0,
+      "result": "554 formatted, 315 typed"
+    },
+    {
+      "command": "npm --prefix web run build && npm --prefix web test",
+      "exit_code": 0,
+      "result": "76 passed"
+    },
+    {
+      "command": "npm run e2e -- production-ui.spec.ts -g 'batch OCR|OCR cross-check opens|a mixed batch keeps|table review keeps'",
+      "exit_code": 0,
+      "result": "6 passed, isolated local Chrome"
+    },
+    {
+      "command": "bash var/phase122/run.sh",
+      "exit_code": 0,
+      "result": "private browser development batch completed with one partial job"
+    },
+    {
+      "command": "bash var/phase122/repro.sh wait",
+      "exit_code": 0,
+      "result": "captured one failed page, unsupported inline image in table"
+    },
+    {
+      "command": "bash var/phase122/repro.sh",
+      "exit_code": 0,
+      "result": "after fix: 22 observations"
+    },
+    {
+      "command": "bash var/phase122/fix.sh",
+      "exit_code": 1,
+      "result": "local-ocr on original returned HTTP 409"
+    },
+    {
+      "command": "bash var/phase122/fix.sh",
+      "exit_code": 0,
+      "result": "rerun of partial job succeeded, version 3"
+    },
+    {
+      "command": "PYTHONPATH=. .venv/bin/python var/phase122b/validate.py",
+      "exit_code": 0,
+      "result": "local aggregate, no independent labels"
+    },
+    {
+      "command": "bash var/phase122b/after.sh",
+      "exit_code": 0,
+      "result": "wheel, sdist, fresh installation, source and web comparison, HTTP 200"
+    },
+    {
+      "command": "bash var/phase122/readback.sh",
+      "exit_code": 0,
+      "result": "installed preview, two revision pairs opened in Chrome"
+    }
+  ]
+}

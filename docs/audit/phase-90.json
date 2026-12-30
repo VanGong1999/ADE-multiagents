@@ -1,0 +1,26 @@
+{
+  "phase": 90,
+  "mock": "PASS_TARGETED",
+  "offline_real": "CPU_SYNTHETIC_AND_PUBLIC_WITH_RECORDED_MISMATCH",
+  "authorized_live": "NOT_RUN",
+  "commands": [
+    {"command":"pytest -q tests/unit/test_template_route.py tests/unit/test_cny_written_first.py","scope":"before fixes","exit":1,"failed":2},
+    {"command":"pytest -q tests/unit/test_template_route.py tests/unit/test_cny_written_first.py","exit":0,"passed":37},
+    {"command":"pytest -q tests/test_paddle_mobile.py","exit":0,"passed":9},
+    {"command":"npm --prefix web test -- SplitRecords","scope":"before change","exit":1,"failed":1},
+    {"command":"npm --prefix web test","exit":0,"passed":63},
+    {"command":"npm --prefix web run build","exit":0},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase90-preview --report docs/audit/evidence/phase-90/package.json","exit":0},
+    {"command":"uv pip check --python var/phase90-env/bin/python","exit":0},
+    {"command":"omniocr parse --profile cpu --engine E04 --var $WORK --out $OUT --auto-template --native-text off --languages auto --dpi 200 nm.pdf sh.pdf","exit":0,"partial":1,"succeeded":1},
+    {"command":"python -m tools.check_form_batch --cli var/phase90-env/bin/omniocr --engine E04","exit":1,"grounded":33,"expected":34,"wrong":["red_header_notice.jpg:doc_no"]},
+    {"command":"python -m tools.check_form_batch --cli var/phase90-env/bin/omniocr --engine E01","exit":0,"grounded":34,"expected":34},
+    {"command":"python -m tools.check_mixed_batch --cli var/phase90-env/bin/omniocr","exit":0,"files":9,"pages":12},
+    {"command":"python tools/check_preview_package.py --out-dir var/phase90-release --report docs/audit/evidence/phase-90/preview.json","exit":0},
+    {"command":"ruff check src tests tools examples","exit":0},
+    {"command":"ruff format --check src tests tools examples","exit":0},
+    {"command":"mypy","exit":0},
+    {"command":"uv lock --check","exit":0},
+    {"command":"python tools/sbom.py --check","exit":0}
+  ]
+}

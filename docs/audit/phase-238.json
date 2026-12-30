@@ -1,0 +1,12 @@
+{
+  "phase": 238,
+  "mock": "PASS_NAMED_FIELD_AND_TRANSCRIPT_ROUTES",
+  "offline_real": "PASS_MAC_SSD_MIXED_WORKBOOK_CHROME_AND_LOCAL_REPLAY",
+  "cross_volume_move": "INTERRUPTED_SOURCE_CLEANUP",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"web":152,"python_first_pass":50,"python_first_fail":2,"python_rerun_pass":2,"warnings":1},
+  "workbook": {"fields":12,"references":12,"ocr_readings":32,"ocr_locations":16},
+  "replay": "evidence/phase-238/replay.json",
+  "package": "evidence/phase-238/package.json"
+}

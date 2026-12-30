@@ -1,0 +1,1091 @@
+{
+  "group": "synthetic_confirmation",
+  "options": {
+    "schema": {
+      "template": "purchase_contract"
+    },
+    "languages": "auto",
+    "engines": [
+      "E09"
+    ],
+    "native_text": "off",
+    "dpi": 250,
+    "scan_recovery": true
+  },
+  "engine": "tesseract 4.1.1",
+  "rules": "rules/4",
+  "counts": {
+    "exact": 60,
+    "abstain": 12
+  },
+  "rows": [
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "party_a",
+      "expected": "东方科技有限公司",
+      "observed": "东方科技有限公司",
+      "label": "甲方〈需方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "party_b",
+      "expected": "新星贸易有限公司",
+      "observed": "新星贸易有限公司",
+      "label": "乙方(供方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "signer",
+      "expected": "张明",
+      "observed": "张明",
+      "label": "甲方签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "contract_no",
+      "expected": "SC-2031-0931",
+      "observed": "SC-2031-0931",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-clean",
+      "sha256": "42fe9d12d42806fe0d9480c7ff664e2b4ac9827346be1341d692bd1e5e6147e8",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "party_a",
+      "expected": "东方科技有限公司",
+      "observed": "东方科技有限公司",
+      "label": "甲方〈需方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "party_b",
+      "expected": "新星贸易有限公司",
+      "observed": "新星贸易有限公司",
+      "label": "乙方(供方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "signer",
+      "expected": "张明",
+      "observed": "张明",
+      "label": "甲方签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "contract_no",
+      "expected": "SC-2031-0931",
+      "observed": "SC-2031-0931",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-motion",
+      "sha256": "596039bc3c310f67a38c89354baebbd19028c71ca4e184d92dff7b9c774ae7c9",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "party_a",
+      "expected": "东方科技有限公司",
+      "observed": "东方科技有限公司",
+      "label": "甲方〈需方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "party_b",
+      "expected": "新星贸易有限公司",
+      "observed": "新星贸易有限公司",
+      "label": "乙方(供方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "signer",
+      "expected": "张明",
+      "observed": "张明",
+      "label": "甲方签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "contract_no",
+      "expected": "SC-2031-0931",
+      "observed": "SC-2031-0931",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-stamp",
+      "sha256": "41264cb234852bf9624daff7321638b3d503e639238e3d1385687122247899e1",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "party_a",
+      "expected": "东方科技有限公司",
+      "observed": "东方科技有限公司",
+      "label": "甲方〈需方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "party_b",
+      "expected": "新星贸易有限公司",
+      "observed": "新星贸易有限公司",
+      "label": "乙方(供方)",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "signer",
+      "expected": "张明",
+      "observed": "张明",
+      "label": "甲方签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "contract_no",
+      "expected": "SC-2031-0931",
+      "observed": "SC-2031-0931",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "0-tilt",
+      "sha256": "4c3d0b60a798bc2b87a23e82a203cafb94aae8171f1dd3043bb823bf3257cce4",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "party_a",
+      "expected": "阳光科技有限公司",
+      "observed": "阳光科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "party_b",
+      "expected": "长江机械有限公司",
+      "observed": "长江机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "signer",
+      "expected": "王华",
+      "observed": "王华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "contract_no",
+      "expected": "SC-2031-0932",
+      "observed": "SC-2031-0932",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-clean",
+      "sha256": "ecac97f53c2e9b89158ace4559c85eaf4df85168393b57475f1df31782b906bf",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "party_a",
+      "expected": "阳光科技有限公司",
+      "observed": "阳光科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "party_b",
+      "expected": "长江机械有限公司",
+      "observed": "长江机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "signer",
+      "expected": "王华",
+      "observed": "王华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "contract_no",
+      "expected": "SC-2031-0932",
+      "observed": "SC-2031-0932",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-motion",
+      "sha256": "559fb62c40c1b2029ab4cc1d853d9c9e9e77f13819222dbd6a02fe2c1196b5da",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "party_a",
+      "expected": "阳光科技有限公司",
+      "observed": "阳光科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "party_b",
+      "expected": "长江机械有限公司",
+      "observed": "长江机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "signer",
+      "expected": "王华",
+      "observed": "王华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "contract_no",
+      "expected": "SC-2031-0932",
+      "observed": "SC-2031-0932",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-stamp",
+      "sha256": "729954be6d97136ca106c760c51978e07cd28f604d220978d62615b6e5d89c61",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "party_a",
+      "expected": "阳光科技有限公司",
+      "observed": "阳光科技有限公司",
+      "label": "甲方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "party_b",
+      "expected": "长江机械有限公司",
+      "observed": "长江机械有限公司",
+      "label": "乙方",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "signer",
+      "expected": "王华",
+      "observed": "王华",
+      "label": "签字人",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "contract_no",
+      "expected": "SC-2031-0932",
+      "observed": "SC-2031-0932",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "1-tilt",
+      "sha256": "df7729e71668570c59aaa91efaddf5a2e8cf8557117c6534b7c1166e62fe2f54",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "signer",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "contract_no",
+      "expected": "SC-2031-0933",
+      "observed": "SC-2031-0933",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-clean",
+      "sha256": "3a66011ccd29965f194a54c6ba4a2907fde995be49754b698ee36dda939ca9e6",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "signer",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "contract_no",
+      "expected": "SC-2031-0933",
+      "observed": "SC-2031-0933",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-motion",
+      "sha256": "2899dd7b02c04662453baa1313b42c542c8466c58dc8495e7e14135c57d4a257",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "signer",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "contract_no",
+      "expected": "SC-2031-0933",
+      "observed": "SC-2031-0933",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-stamp",
+      "sha256": "414f50738c245f9ebb446639cac290948e227a44e5cdd155d3d8b5c6512eee9d",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "party_a",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "party_b",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "signer",
+      "expected": null,
+      "observed": null,
+      "label": null,
+      "verified_pages": [],
+      "located": false,
+      "reasons": [
+        "FIELD_NOT_FOUND"
+      ],
+      "verdict": "abstain"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "contract_no",
+      "expected": "SC-2031-0933",
+      "observed": "SC-2031-0933",
+      "label": "合同编号",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "amount",
+      "expected": "18600.00",
+      "observed": "18600.00",
+      "label": "合同总金额",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [
+        "CRITICAL_FIELD_REQUIRES_REVIEW",
+        "LEADING_GLYPH_DROPPED"
+      ],
+      "verdict": "exact"
+    },
+    {
+      "case": "2-tilt",
+      "sha256": "57147c554076295f9117e3d68d1821be827845d55667e901bf749f62b5164701",
+      "field": "sign_date",
+      "expected": "2025-10-16",
+      "observed": "2025-10-16",
+      "label": "签订日期",
+      "verified_pages": [
+        1
+      ],
+      "located": true,
+      "reasons": [],
+      "verdict": "exact"
+    }
+  ]
+}

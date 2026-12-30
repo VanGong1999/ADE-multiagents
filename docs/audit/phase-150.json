@@ -1,0 +1,20 @@
+{
+  "phase": 150,
+  "code": ["186d544"],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_REVISION_PDF_ROUNDTRIP",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest_distinct_passed": 21,
+  "postgres_skipped": 1,
+  "chrome": 1,
+  "unique_contracts": 3,
+  "unique_pages": 9,
+  "readback_after_removing_whitespace": [
+    {"granularity":"line","pages":2,"found":65,"expected":65},
+    {"granularity":"block","pages":7,"found":68,"expected":68},
+    {"granularity":"line","pages":7,"found":154,"expected":154}
+  ],
+  "max_rgb_delta": 0,
+  "package": "evidence/phase-150/package.json"
+}

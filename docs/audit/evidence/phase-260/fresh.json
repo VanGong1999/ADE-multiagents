@@ -1,0 +1,163 @@
+{
+  "contract-0.jpg": {
+    "exact": 5,
+    "expected": 6,
+    "extra": [],
+    "grounded": 5,
+    "misplaced": [],
+    "missing": [
+      "sign_date"
+    ],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [
+      "sign_date"
+    ],
+    "wrong": []
+  },
+  "contract-1.pdf": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "contract-2.tiff": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "contract-3.png": {
+    "exact": 6,
+    "expected": 6,
+    "extra": [],
+    "grounded": 6,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-0.tiff": {
+    "exact": 12,
+    "expected": 12,
+    "extra": [],
+    "grounded": 12,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-1.jpg": {
+    "exact": 14,
+    "expected": 15,
+    "extra": [],
+    "grounded": 14,
+    "misplaced": [],
+    "missing": [
+      "issue_date"
+    ],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [
+      "issue_date"
+    ],
+    "wrong": []
+  },
+  "invoice-2.jpg": {
+    "exact": 18,
+    "expected": 18,
+    "extra": [],
+    "grounded": 18,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "invoice-3.jpg": {
+    "exact": 19,
+    "expected": 21,
+    "extra": [],
+    "grounded": 19,
+    "misplaced": [
+      "line_items[0].quantity",
+      "line_items[1].quantity"
+    ],
+    "missing": [
+      "line_items[0].quantity",
+      "line_items[1].quantity"
+    ],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [
+      "line_items[0].quantity",
+      "line_items[1].quantity"
+    ],
+    "wrong": []
+  },
+  "receipt-0.png": {
+    "exact": 23,
+    "expected": 23,
+    "extra": [],
+    "grounded": 23,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-1.png": {
+    "exact": 23,
+    "expected": 23,
+    "extra": [],
+    "grounded": 23,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-2.pdf": {
+    "exact": 23,
+    "expected": 23,
+    "extra": [],
+    "grounded": 23,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  },
+  "receipt-3.jpg": {
+    "exact": 23,
+    "expected": 23,
+    "extra": [],
+    "grounded": 23,
+    "misplaced": [],
+    "missing": [],
+    "route_correct": true,
+    "total_mismatch": false,
+    "unmatched": [],
+    "wrong": []
+  }
+}

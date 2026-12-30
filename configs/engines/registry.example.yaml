@@ -1,0 +1,67 @@
+# Engine capability registry (example, offline). No real endpoints, hosts or ports are recorded here.
+# endpoint_ref names a server-side secret/config entry that must be supplied by an approval; null = none.
+# status: unverified | disabled | observed_local | verified
+schema_version: 1
+engines:
+  - id: E01
+    name: MinerU 2.6.4
+    kind: http_external
+    status: unverified
+    endpoint_ref: null
+    capabilities: [layout, table, page_text]
+    contract: UNVERIFIED
+    approval_required: A1
+  - id: E02
+    name: GLM-OCR
+    kind: http_external
+    status: unverified
+    endpoint_ref: null
+    capabilities: [page_text, crop_reread]
+    contract: UNVERIFIED
+    approval_required: A1
+  - id: E03
+    name: PaddleOCR-VL-1.5-0.9B
+    kind: http_external
+    status: unverified
+    endpoint_ref: null
+    capabilities: [layout, table, formula]
+    contract: UNVERIFIED
+    approval_required: A1
+  - id: E04
+    name: PP-OCRv5 Mobile
+    kind: http_external
+    status: unverified
+    endpoint_ref: null
+    capabilities: [line_boxes, page_text]
+    contract: UNVERIFIED
+    approval_required: A1
+  - id: E05
+    name: aggregator
+    kind: http_external
+    status: unverified
+    endpoint_ref: null
+    capabilities: []
+    contract: UNVERIFIED
+    approval_required: A1
+    upstream_lineage_required: true
+  - {id: E06, name: HunyuanOCR, kind: cold_weights, status: disabled, endpoint_ref: null, capabilities: [], contract: UNVERIFIED}
+  - {id: E07, name: Unlimited-OCR, kind: cold_weights, status: disabled, endpoint_ref: null, capabilities: [], contract: UNVERIFIED}
+  - {id: E08, name: PP-OCRv5 Server, kind: cold_weights, status: disabled, endpoint_ref: null, capabilities: [], contract: UNVERIFIED}
+  - id: E09
+    name: Tesseract
+    kind: local_cli
+    status: observed_local
+    endpoint_ref: null
+    capabilities: [page_text, line_boxes, word_boxes]
+    contract: local argv `tesseract <img> stdout -l <langs> tsv`
+  - id: FIXTURE
+    name: Deterministic fixture provider
+    kind: fixture
+    status: verified
+    endpoint_ref: null
+    capabilities: [page_text, line_boxes, word_boxes]
+    contract: tests/fixtures (synthetic ground truth)
+deepseek:
+  - {id: DS-OCR, capability: ocr_sample_verify, status: disabled, endpoint_ref: null, approval_required: A4}
+  - {id: DS-CHAT, capability: structured_extract_sample, status: disabled, endpoint_ref: null, approval_required: A4}
+  - {id: DS-VISION, capability: image_sample_verify, status: disabled, endpoint_ref: null, approval_required: A4}

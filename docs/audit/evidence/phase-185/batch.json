@@ -1,0 +1,35 @@
+{
+  "invoice-0.pdf": {
+    "expected": 72,
+    "exact": 72,
+    "grounded": 72,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "misplaced": [],
+    "pages": 2
+  },
+  "invoice-1.pdf": {
+    "expected": 138,
+    "exact": 138,
+    "grounded": 138,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "misplaced": [],
+    "pages": 2
+  },
+  "invoice-2.pdf": {
+    "expected": 165,
+    "exact": 165,
+    "grounded": 165,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": true,
+    "misplaced": [],
+    "pages": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "phase": 153,
+  "code": ["be56ab5"],
+  "mock": "PASS_TARGETED",
+  "reproduced_before_fix": 2,
+  "pytest_passed": 63,
+  "vitest_passed": 5,
+  "chrome": 1,
+  "offline_real": "PASS_REPLAY_SYNTHETIC_PNG",
+  "source_images": 1,
+  "model_outputs": 3,
+  "pairwise_text_equal": 3,
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-153/package.json"
+}

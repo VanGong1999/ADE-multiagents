@@ -1,0 +1,24 @@
+{
+  "phase": 140,
+  "code": [
+    "f0ab295"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_LOCAL_RENDER_BINDINGS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "web_unit": 86,
+  "chrome_targeted": 6,
+  "package": "evidence/phase-140/package.json",
+  "bindings": {
+    "files": 11,
+    "pages": 81,
+    "extra_pages": 38,
+    "verified_pages": 77,
+    "queries": 77,
+    "displayed": 628,
+    "units": 628,
+    "no_matches": 28,
+    "native": 628
+  }
+}

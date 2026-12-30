@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "header": [["序号", "货物或应税劳务、服务名称", "数量", "金额（元）", ""], ["", "", "", "不含税", "税额"]],
+  "rows": [["1", "螺栓", "2", "10.00", "1.30"], ["2", "螺栓", "2", "10.00", "1.30"]],
+  "expect_items": 2,
+  "negative": "the two identical rows must stay two items, each cited at its own row"
+}

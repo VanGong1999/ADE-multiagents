@@ -1,0 +1,20 @@
+{
+  "scope": "two_private_development_documents",
+  "versions": [
+    3,
+    4
+  ],
+  "pages": 7,
+  "before_rows": 19,
+  "before_readings": 22,
+  "before_paired": 3,
+  "after_rows": 20,
+  "after_readings": 22,
+  "stamp_context_readings": 14,
+  "after_paired": 2,
+  "before_disjoint": 1,
+  "after_disjoint": 0,
+  "symbol_hints": {
+    "sign": 2
+  }
+}

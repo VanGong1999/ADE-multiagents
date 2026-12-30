@@ -1,0 +1,36 @@
+{
+  "nm": {
+    "sha256": "9e112d4a722cb256541c71a3c686e61e59ffd1fe768afe33a6ae894d45f9f0cf",
+    "pages": 4,
+    "engine": "E04",
+    "mode": "raster",
+    "automatic_grounded": 0,
+    "automatic_missing": 4,
+    "reason": "NO_SIGNAL",
+    "zip_verified": true,
+    "browser_confirmed": {
+      "counts_before_submit": [
+        4,
+        1,
+        4,
+        1
+      ],
+      "prior_revision": 1,
+      "new_revision": 2,
+      "grounded": 4,
+      "identical_text_and_candidates": true,
+      "cny_check": "match",
+      "build": "phase-90-cover-preview-before-local-5"
+    }
+  },
+  "sh": {
+    "sha256": "49433a5812e4794ff7b81a8449f89b97f9eb45ccd924f88deb647d27add15659",
+    "pages": 9,
+    "engine": "E04",
+    "mode": "raster",
+    "automatic_grounded": 4,
+    "automatic_missing": 0,
+    "reason": null,
+    "zip_verified": true
+  }
+}

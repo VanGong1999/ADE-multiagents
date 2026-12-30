@@ -1,0 +1,10 @@
+{
+  "phase": 231,
+  "mock": "PASS_CONTRACT_NUMBER_ROLE_AND_ROUTING",
+  "offline_real": "PASS_MAC_E04_AND_E04_E09_AMENDMENTS_AND_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "regression": {"unit":1677,"focused_with_overlap":64,"web_unit":135},
+  "reports": ["evidence/phase-231/before.json","evidence/phase-231/after.json","evidence/phase-231/dual.json","evidence/phase-231/replay.json"],
+  "package": "evidence/phase-231/package.json"
+}

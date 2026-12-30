@@ -1,0 +1,59 @@
+{
+  "phase": 126,
+  "code": [
+    "785c324",
+    "09882bd"
+  ],
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_REPLAY",
+  "authorized_live": "NOT_RUN",
+  "full_suite": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py -k 'stamp_only or unverified_table'",
+      "exit_code": 1,
+      "result": "two missing issue diagnostics before implementation"
+    },
+    {
+      "command": "python -m pytest -q tests/unit/test_crosscheck.py tests/unit/test_field_review.py tests/unit/test_cny*.py tests/unit/test_gross_cross_read.py",
+      "exit_code": 0,
+      "result": "121 passed"
+    },
+    {
+      "command": "ruff check src tests tools examples && mypy",
+      "exit_code": 0,
+      "result": "316 sources checked by mypy"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "78 passed"
+    },
+    {
+      "command": "bash var/phase126/check.sh",
+      "exit_code": 0,
+      "result": "8 targeted Chrome tests passed in isolated copy"
+    },
+    {
+      "command": "python var/phase126/validate.py",
+      "exit_code": 0,
+      "result": "7 page states preserved, issue counts and presence of locatable atoms verified"
+    },
+    {
+      "command": "bash var/phase126/buildverify.sh",
+      "exit_code": 0,
+      "result": "installed source and bundle match, workbench HTTP 200"
+    },
+    {
+      "command": "bash var/phase126/readback.sh",
+      "exit_code": 0,
+      "result": "Chrome batch filter and displayed revision cell and stamp region navigation"
+    }
+  ]
+}

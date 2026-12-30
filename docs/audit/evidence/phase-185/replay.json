@@ -1,0 +1,160 @@
+{
+  "input": "phase-184 E04 synthetic VAT transcripts",
+  "column_first": "simulated cell order",
+  "baseline": {
+    "observed": {
+      "2200": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "2500": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "3300": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "4000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "6000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "8000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      }
+    },
+    "column_first": {
+      "2200": {
+        "expected": 348,
+        "exact_cell": 97,
+        "over_target": 0,
+        "extra_fields": 242
+      },
+      "2500": {
+        "expected": 348,
+        "exact_cell": 116,
+        "over_target": 0,
+        "extra_fields": 216
+      },
+      "3300": {
+        "expected": 348,
+        "exact_cell": 244,
+        "over_target": 0,
+        "extra_fields": 137
+      },
+      "4000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "6000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "8000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      }
+    }
+  },
+  "current": {
+    "observed": {
+      "2200": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "2500": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "3300": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "4000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "6000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "8000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      }
+    },
+    "column_first": {
+      "2200": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "2500": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "3300": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "4000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "6000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      },
+      "8000": {
+        "expected": 348,
+        "exact_cell": 348,
+        "over_target": 0,
+        "extra_fields": 0
+      }
+    }
+  }
+}

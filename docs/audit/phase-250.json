@@ -1,0 +1,1 @@
+{"phase":250,"mock":"PASS_CHROME_MIXED_READINGS","offline_real":"PASS_MAC_E04_E09_BATCH_NAVIGATION","authorized_live":"NOT_RUN","release":"BLOCKED","tests":{"frontend":153,"chrome":3,"backend":19},"reports":["evidence/phase-250/receipt.json"],"package":"evidence/phase-250/package.json"}

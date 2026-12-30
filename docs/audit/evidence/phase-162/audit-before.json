@@ -1,0 +1,296 @@
+{
+  "counts": {
+    "answer_exact": 232,
+    "answer_regions": 375,
+    "chars": 6335,
+    "deletions": 321,
+    "exact": 427,
+    "header_exact": 7,
+    "header_regions": 10,
+    "insertions": 160,
+    "missing": 81,
+    "missing_with_overlapping_text": 60,
+    "other_exact": 43,
+    "other_regions": 102,
+    "question_exact": 145,
+    "question_regions": 214,
+    "regions": 701,
+    "split": 49,
+    "substitutions": 270,
+    "unassigned_chars": 339,
+    "unassigned_units": 91
+  },
+  "dataset": "XFUND v1 zh.val 0-9",
+  "labels_sha256": "b11140881255916a16670ea5006295d0185b8376287aa4aa76ae4e1107f61e3d",
+  "pages": {
+    "zh_val_0": {
+      "counts": {
+        "answer_exact": 12,
+        "answer_regions": 37,
+        "chars": 662,
+        "deletions": 111,
+        "exact": 26,
+        "header_exact": 2,
+        "header_regions": 2,
+        "insertions": 11,
+        "missing": 30,
+        "missing_with_overlapping_text": 22,
+        "other_exact": 2,
+        "other_regions": 11,
+        "question_exact": 10,
+        "question_regions": 21,
+        "regions": 71,
+        "split": 2,
+        "substitutions": 21,
+        "unassigned_chars": 126,
+        "unassigned_units": 31
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_1": {
+      "counts": {
+        "answer_exact": 69,
+        "answer_regions": 108,
+        "chars": 1640,
+        "deletions": 14,
+        "exact": 86,
+        "header_exact": 0,
+        "header_regions": 1,
+        "insertions": 1,
+        "missing": 3,
+        "missing_with_overlapping_text": 2,
+        "other_exact": 1,
+        "other_regions": 1,
+        "question_exact": 16,
+        "question_regions": 21,
+        "regions": 131,
+        "split": 5,
+        "substitutions": 108,
+        "unassigned_chars": 8,
+        "unassigned_units": 3
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_2": {
+      "counts": {
+        "answer_exact": 11,
+        "answer_regions": 26,
+        "chars": 610,
+        "deletions": 37,
+        "exact": 13,
+        "header_exact": 0,
+        "header_regions": 1,
+        "insertions": 21,
+        "missing": 8,
+        "missing_with_overlapping_text": 6,
+        "other_exact": 2,
+        "other_regions": 7,
+        "question_exact": 0,
+        "question_regions": 14,
+        "regions": 48,
+        "split": 1,
+        "substitutions": 37,
+        "unassigned_chars": 24,
+        "unassigned_units": 5
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_3": {
+      "counts": {
+        "answer_exact": 14,
+        "answer_regions": 21,
+        "chars": 450,
+        "deletions": 39,
+        "exact": 48,
+        "header_exact": 1,
+        "header_regions": 1,
+        "insertions": 6,
+        "missing": 9,
+        "missing_with_overlapping_text": 6,
+        "other_exact": 16,
+        "other_regions": 23,
+        "question_exact": 17,
+        "question_regions": 22,
+        "regions": 67,
+        "split": 7,
+        "substitutions": 15,
+        "unassigned_chars": 36,
+        "unassigned_units": 7
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_4": {
+      "counts": {
+        "answer_exact": 14,
+        "answer_regions": 25,
+        "chars": 264,
+        "deletions": 17,
+        "exact": 26,
+        "header_exact": 1,
+        "header_regions": 1,
+        "insertions": 17,
+        "missing": 5,
+        "missing_with_overlapping_text": 5,
+        "other_exact": 1,
+        "other_regions": 3,
+        "question_exact": 10,
+        "question_regions": 16,
+        "regions": 45,
+        "split": 1,
+        "substitutions": 6,
+        "unassigned_chars": 11,
+        "unassigned_units": 6
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_5": {
+      "counts": {
+        "answer_exact": 22,
+        "answer_regions": 25,
+        "chars": 332,
+        "deletions": 7,
+        "exact": 45,
+        "header_exact": 1,
+        "header_regions": 1,
+        "insertions": 10,
+        "missing": 3,
+        "missing_with_overlapping_text": 2,
+        "other_exact": 5,
+        "other_regions": 7,
+        "question_exact": 17,
+        "question_regions": 20,
+        "regions": 53,
+        "split": 11,
+        "substitutions": 4,
+        "unassigned_chars": 3,
+        "unassigned_units": 2
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_6": {
+      "counts": {
+        "answer_exact": 17,
+        "answer_regions": 32,
+        "chars": 583,
+        "deletions": 9,
+        "exact": 32,
+        "header_exact": 1,
+        "header_regions": 1,
+        "insertions": 0,
+        "missing": 0,
+        "missing_with_overlapping_text": 0,
+        "question_exact": 14,
+        "question_regions": 14,
+        "regions": 47,
+        "split": 1,
+        "substitutions": 24,
+        "unassigned_chars": 16,
+        "unassigned_units": 5
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_7": {
+      "counts": {
+        "answer_exact": 17,
+        "answer_regions": 27,
+        "chars": 390,
+        "deletions": 40,
+        "exact": 35,
+        "header_exact": 0,
+        "header_regions": 1,
+        "insertions": 29,
+        "missing": 8,
+        "missing_with_overlapping_text": 5,
+        "other_exact": 3,
+        "other_regions": 7,
+        "question_exact": 15,
+        "question_regions": 23,
+        "regions": 58,
+        "split": 14,
+        "substitutions": 21,
+        "unassigned_chars": 71,
+        "unassigned_units": 18
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_8": {
+      "counts": {
+        "answer_exact": 35,
+        "answer_regions": 47,
+        "chars": 601,
+        "deletions": 38,
+        "exact": 75,
+        "header_exact": 1,
+        "header_regions": 1,
+        "insertions": 5,
+        "missing": 13,
+        "missing_with_overlapping_text": 11,
+        "other_exact": 9,
+        "other_regions": 14,
+        "question_exact": 30,
+        "question_regions": 41,
+        "regions": 103,
+        "split": 3,
+        "substitutions": 24,
+        "unassigned_chars": 34,
+        "unassigned_units": 11
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    },
+    "zh_val_9": {
+      "counts": {
+        "answer_exact": 21,
+        "answer_regions": 27,
+        "chars": 803,
+        "deletions": 9,
+        "exact": 41,
+        "insertions": 60,
+        "missing": 2,
+        "missing_with_overlapping_text": 1,
+        "other_exact": 4,
+        "other_regions": 29,
+        "question_exact": 16,
+        "question_regions": 22,
+        "regions": 78,
+        "split": 4,
+        "substitutions": 10,
+        "unassigned_chars": 10,
+        "unassigned_units": 3
+      },
+      "engines": [
+        "E04",
+        "E09"
+      ]
+    }
+  },
+  "region_exact_rate": 0.609129814550642,
+  "spatial_cer": 0.17205998421468036,
+  "zip_sha256": "a30e6e5c274ea8236c9b00c46ab96d59829a5bcd08baee966fa433028b644456"
+}

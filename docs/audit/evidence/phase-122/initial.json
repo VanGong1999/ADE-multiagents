@@ -1,0 +1,26 @@
+{
+  "scope": "local_development_unlabeled",
+  "documents": 2,
+  "pages": 7,
+  "serial_jobs": 4,
+  "statuses": [
+    "succeeded",
+    "succeeded",
+    "partial",
+    "succeeded"
+  ],
+  "fields": {
+    "E04_filled": 6,
+    "E04_exact_quote": 6,
+    "E01_filled": 6,
+    "E01_exact_quote": 6,
+    "dual": 5,
+    "page": 1,
+    "empty": 6
+  },
+  "page_comparison": {
+    "digits": 4,
+    "missing": 2,
+    "different": 1
+  }
+}

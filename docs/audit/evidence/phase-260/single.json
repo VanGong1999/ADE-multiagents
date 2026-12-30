@@ -1,0 +1,162 @@
+{
+  "contract-0.jpg": {
+    "misplaced": [],
+    "expected": 6,
+    "exact": 4,
+    "grounded": 4,
+    "unmatched": [
+      "party_a",
+      "party_b"
+    ],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": [
+      "party_a",
+      "party_b"
+    ]
+  },
+  "invoice-0.tiff": {
+    "misplaced": [],
+    "expected": 12,
+    "exact": 12,
+    "grounded": 12,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "receipt-0.png": {
+    "misplaced": [],
+    "expected": 23,
+    "exact": 23,
+    "grounded": 23,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "contract-1.pdf": {
+    "misplaced": [],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "invoice-1.jpg": {
+    "misplaced": [],
+    "expected": 15,
+    "exact": 15,
+    "grounded": 15,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "receipt-1.png": {
+    "misplaced": [],
+    "expected": 23,
+    "exact": 23,
+    "grounded": 23,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "contract-2.tiff": {
+    "misplaced": [],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "invoice-2.jpg": {
+    "misplaced": [],
+    "expected": 18,
+    "exact": 16,
+    "grounded": 16,
+    "unmatched": [
+      "amount_ex_tax",
+      "buyer_name"
+    ],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": [
+      "amount_ex_tax",
+      "buyer_name"
+    ]
+  },
+  "receipt-2.pdf": {
+    "misplaced": [],
+    "expected": 23,
+    "exact": 23,
+    "grounded": 23,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "contract-3.png": {
+    "misplaced": [],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  },
+  "invoice-3.jpg": {
+    "misplaced": [],
+    "expected": 21,
+    "exact": 20,
+    "grounded": 20,
+    "unmatched": [
+      "buyer_name"
+    ],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": [
+      "buyer_name"
+    ]
+  },
+  "receipt-3.jpg": {
+    "misplaced": [],
+    "expected": 23,
+    "exact": 23,
+    "grounded": 23,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false,
+    "route_correct": true,
+    "missing": []
+  }
+}

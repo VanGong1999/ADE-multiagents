@@ -1,0 +1,45 @@
+{
+  "phase": 104,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "known_failures": "phase-101.json",
+  "commands": [
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "built"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "67 passed"
+    },
+    {
+      "command": "python -m pytest -q -p no:cacheprovider -m \"not pg and not live\" tests/unit tests/integration/test_cny_comparison.py tests/integration/test_record_split.py",
+      "exit_code": 0,
+      "result": "1014 passed"
+    },
+    {
+      "command": "python var/phase104/live.py final",
+      "exit_code": 0,
+      "result": "2 succeeded, 18 pages, 12 exported field rows"
+    },
+    {
+      "command": "python var/phase104/mineru.py mineru",
+      "exit_code": 1,
+      "result": "2 rate limited, no readings"
+    },
+    {
+      "command": "Playwright desktop suite phase104/verified",
+      "exit_code": 1,
+      "result": "65 passed, 1 timeout"
+    },
+    {
+      "command": "bash var/phase104/recheck.sh",
+      "exit_code": 0,
+      "result": "benchmark passed separately"
+    }
+  ]
+}

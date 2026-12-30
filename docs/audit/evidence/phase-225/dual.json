@@ -1,0 +1,86 @@
+{
+  "contract-0.pdf": {
+    "lines": [
+      8,
+      8
+    ],
+    "reports": [
+      {
+        "trials": 24,
+        "detected": 24,
+        "verified": 24,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      },
+      {
+        "trials": 24,
+        "detected": 24,
+        "verified": 24,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      }
+    ]
+  },
+  "receipt-2.pdf": {
+    "lines": [
+      24,
+      12
+    ],
+    "reports": [
+      {
+        "trials": 64,
+        "detected": 64,
+        "verified": 64,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      },
+      {
+        "trials": 64,
+        "detected": 64,
+        "verified": 64,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      }
+    ]
+  },
+  "invoice-1.pdf": {
+    "lines": [
+      26,
+      15
+    ],
+    "reports": [
+      {
+        "trials": 75,
+        "detected": 75,
+        "verified": 75,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      },
+      {
+        "trials": 75,
+        "detected": 75,
+        "verified": 75,
+        "status": "different",
+        "n": 0,
+        "verified_hits": 0,
+        "region": 0,
+        "limited": false
+      }
+    ]
+  }
+}

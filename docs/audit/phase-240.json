@@ -1,0 +1,10 @@
+{
+  "phase":240,
+  "mock":"PASS_CONTIGUOUS_INPUT_AND_PADDING",
+  "offline_real":"PASS_MAC_CPU_E04_PAIRED_OUTPUT_AND_DUAL_BATCH",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"passed":69,"warnings":1,"development_first_pages":11,"batches":8,"zip_verified":24},
+  "reports":["evidence/phase-240/tensors.json","evidence/phase-240/synthetic.json","evidence/phase-240/real.json","evidence/phase-240/dual.json","evidence/phase-240/batch.json"],
+  "package":"evidence/phase-240/package.json"
+}

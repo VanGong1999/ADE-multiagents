@@ -1,0 +1,16 @@
+{
+  "phase": 158,
+  "mock": "PASS",
+  "offline_real": "PASS_SYNTHETIC_BATCH",
+  "sample_files": 2,
+  "sample_pages": 3,
+  "matched_fields": {"FIXTURE": 6, "PDF_TEXT": 6, "E04": 6},
+  "fields_per_mode": 6,
+  "cli_test": 1,
+  "trust_and_pdf_api_tests": 13,
+  "chrome_offline": "PASS",
+  "source_archive": "PASS",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "package": "evidence/phase-158/package.json"
+}

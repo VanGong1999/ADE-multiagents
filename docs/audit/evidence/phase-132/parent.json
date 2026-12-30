@@ -1,0 +1,55 @@
+{
+ "packages": {
+  "(root)": 91.2,
+  "agent_runtime": 97.4,
+  "api": 94.0,
+  "calibration": 95.6,
+  "cli": 81.0,
+  "cv": 95.0,
+  "data_factory": 96.4,
+  "domain": 94.9,
+  "egress": 93.7,
+  "engines": 83.3,
+  "evaluation": 89.1,
+  "exports": 94.3,
+  "extraction": 94.0,
+  "fusion": 96.9,
+  "grounding": 96.7,
+  "identity": 88.3,
+  "intake": 47.1,
+  "layout": 98.0,
+  "memory": 91.5,
+  "observability": 91.3,
+  "operations": 95.1,
+  "pipeline": 93.1,
+  "relations": 93.9,
+  "repair": 95.6,
+  "review": 93.3,
+  "routing": 98.8,
+  "schema": 88.2,
+  "sdk": 84.8,
+  "storage": 98.3,
+  "validation": 95.3
+ },
+ "core": {
+  "packages": [
+   "domain",
+   "storage",
+   "pipeline",
+   "agent_runtime",
+   "identity",
+   "intake",
+   "egress",
+   "grounding",
+   "calibration"
+  ],
+  "percent": 86.19,
+  "target": 90.0,
+  "met": false
+ },
+ "global": {
+  "percent": 89.99,
+  "target": 80.0,
+  "met": true
+ }
+}

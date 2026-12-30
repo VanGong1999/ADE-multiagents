@@ -1,0 +1,73 @@
+{
+  "phase": 266,
+  "mock": "PASS",
+  "offline_real": "MAC_SYNTHETIC_E04_E09_INJECTED_RSS_LIMIT",
+  "authorized_live": "NOT_RUN",
+  "linux": "NOT_RUN",
+  "release": "BLOCKED",
+  "pytest": 67,
+  "chrome": 3,
+  "frontend": 157,
+  "dual": {
+    "worker_limit_first_call_bytes": 1,
+    "receipts": [
+      {
+        "report": {
+          "pages": 1,
+          "dual_ocr_pages": 0,
+          "engine_pages": {
+            "E09": 1
+          },
+          "failure_pages": {
+            "memory": 1
+          },
+          "issues": {
+            "affected": 1,
+            "failed": 1,
+            "empty": 0,
+            "unread": 0
+          }
+        },
+        "page": {
+          "page_index": 0,
+          "dual": false,
+          "readings": [
+            "E09"
+          ],
+          "failed": [
+            "E04"
+          ],
+          "failure_reasons": {
+            "E04": "memory"
+          },
+          "empty": []
+        }
+      },
+      {
+        "report": {
+          "pages": 1,
+          "dual_ocr_pages": 1,
+          "engine_pages": {
+            "E04": 1,
+            "E09": 1
+          }
+        },
+        "page": {
+          "page_index": 0,
+          "dual": true,
+          "readings": [
+            "E04",
+            "E09"
+          ],
+          "failed": [],
+          "empty": []
+        }
+      }
+    ],
+    "exported_failure_rows": 1
+  },
+  "reports": [
+    "evidence/phase-266/package.json",
+    "evidence/phase-266/failure.png"
+  ]
+}

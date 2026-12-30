@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic_clean",
+  "engine": "4.4.6/basic-onnx/e4fc880d61ed/regions-3",
+  "image_sha256": "2007abb8d320343d6933934fded1e097ec681a5d22c06fb5448ad64936b0cfc7",
+  "expected": 4,
+  "detected": 4,
+  "exact_at_center": 4
+}

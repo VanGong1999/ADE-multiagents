@@ -1,0 +1,9 @@
+{
+  "phase":237,
+  "mock":"PASS_WORKBOOK_SOURCE_ROUTES_AND_PASTE_VALIDATION",
+  "offline_real":"PASS_MAC_ZIP_SSD_CHROME_BATCH_RESTART_AND_LOCATE",
+  "authorized_live":"NOT_RUN",
+  "release":"BLOCKED",
+  "regression":{"web":147,"python":32,"warnings":1,"jobs":3,"readings":32,"locations":16,"selected_lines_verified":2,"port_changed":true},
+  "package":"evidence/phase-237/package.json"
+}

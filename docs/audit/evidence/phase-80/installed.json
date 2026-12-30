@@ -1,0 +1,41 @@
+{
+  "p3.pdf": {
+    "sha256": "8d4ebe7aaa31e716f9bb079d611200c8c30d77a0eb0a3d020cc296f5e43e162e",
+    "route": "purchase_contract",
+    "steps": 9,
+    "normalized_exact": 6,
+    "evidence": {
+      "estimated": 0,
+      "native": 6
+    },
+    "export_verified": true,
+    "standalone_rss_peak_bytes": 1031667712,
+    "standalone_s": 3.9
+  },
+  "receipt-0.pdf": {
+    "sha256": "a625103f219a86d4da83be096c579f59d6b6f3595f5e24d495ba7e9d496dd674",
+    "route": "purchase_receipt",
+    "steps": 9,
+    "normalized_exact": 19,
+    "evidence": {
+      "estimated": 12,
+      "native": 7
+    },
+    "export_verified": true,
+    "standalone_rss_peak_bytes": 1302478848,
+    "standalone_s": 7.01
+  },
+  "p4.pdf": {
+    "sha256": "79dfc919253bbab83a3cdae015671444051361f64e5df5d8e1517226327d4b64",
+    "route": "vat_invoice",
+    "steps": 9,
+    "normalized_exact": 15,
+    "evidence": {
+      "estimated": 6,
+      "native": 9
+    },
+    "export_verified": true,
+    "standalone_rss_peak_bytes": 1297334272,
+    "standalone_s": 5.87
+  }
+}

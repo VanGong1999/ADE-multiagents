@@ -1,0 +1,113 @@
+{
+  "files": {
+    "conflict.pdf": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "purchase_contract",
+      "reason": null,
+      "fields": 6,
+      "normalized": 1,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "contract.bmp": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "purchase_contract",
+      "reason": null,
+      "fields": 6,
+      "normalized": 6,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "invoice.png": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "vat_invoice",
+      "reason": null,
+      "fields": 15,
+      "normalized": 15,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "mismatch.webp": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "purchase_receipt",
+      "reason": null,
+      "fields": 19,
+      "normalized": 18,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "multipage.tiff": {
+      "status": "partial",
+      "pages": 2,
+      "template": null,
+      "reason": "MULTIPLE_RECORDS",
+      "fields": 0,
+      "normalized": 0,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "native-annex.pdf": {
+      "status": "succeeded",
+      "pages": 3,
+      "template": "purchase_contract",
+      "reason": null,
+      "fields": 6,
+      "normalized": 6,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    },
+    "receipt-scan.pdf": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "purchase_receipt",
+      "reason": null,
+      "fields": 19,
+      "normalized": 19,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "receipt.jpg": {
+      "status": "succeeded",
+      "pages": 1,
+      "template": "purchase_receipt",
+      "reason": null,
+      "fields": 19,
+      "normalized": 19,
+      "engines": [
+        "E04"
+      ],
+      "zip_verified": true
+    },
+    "table.pdf": {
+      "status": "partial",
+      "pages": 1,
+      "template": null,
+      "reason": "NO_SIGNAL",
+      "fields": 0,
+      "normalized": 0,
+      "engines": [
+        "PDF_TEXT"
+      ],
+      "zip_verified": true
+    }
+  },
+  "split_verified": true
+}

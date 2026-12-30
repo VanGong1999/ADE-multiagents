@@ -1,0 +1,13 @@
+{
+  "phase": 211,
+  "mock": "PASS_CV_INTAKE_SANDBOX_REGRESSION",
+  "offline_real": "PASS_MAC_E04_DEVELOPMENT_REPLAY_AND_PIXEL_EQUALITY",
+  "authorized_live": "NOT_RUN",
+  "release": "BLOCKED",
+  "G5": "FAIL",
+  "tests": {"passed": 526, "skipped": 1},
+  "development": {"contract_pages": 13, "rows": 252, "equal": true},
+  "measurements": "evidence/phase-211/decode.json",
+  "performance": "evidence/phase-211/performance.json",
+  "package": "evidence/phase-211/package.json"
+}

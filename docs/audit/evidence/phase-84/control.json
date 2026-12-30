@@ -1,0 +1,98 @@
+[
+  {
+    "type": "generate",
+    "seed": 846,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate_invoice",
+    "seed": 846,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "purchase_receipt",
+    "seed": 846,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate",
+    "seed": 847,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate_invoice",
+    "seed": 847,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "purchase_receipt",
+    "seed": 847,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate",
+    "seed": 848,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate_invoice",
+    "seed": 848,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "purchase_receipt",
+    "seed": 848,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate",
+    "seed": 849,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "generate_invoice",
+    "seed": 849,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  },
+  {
+    "type": "purchase_receipt",
+    "seed": 849,
+    "clockwise": 0,
+    "reason": "consensus",
+    "angle": 0,
+    "deskew": "straight"
+  }
+]

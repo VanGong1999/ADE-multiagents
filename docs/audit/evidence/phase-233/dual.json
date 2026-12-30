@@ -1,0 +1,44 @@
+{
+  "form-0.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "form-1.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  },
+  "form-2.pdf": {
+    "zip_verified": true,
+    "engines": [
+      "E04",
+      "E09"
+    ],
+    "expected": 6,
+    "exact": 6,
+    "grounded": 6,
+    "unmatched": [],
+    "wrong": [],
+    "extra": [],
+    "total_mismatch": false
+  }
+}

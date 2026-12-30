@@ -1,0 +1,94 @@
+{
+  "phase": 109,
+  "mock": "PASS_TARGETED",
+  "offline_real": "PASS_TARGETED",
+  "authorized_live": "NOT_RUN",
+  "release": "LOCAL_PREVIEW",
+  "commands": [
+    {
+      "command": "pytest tests/unit/test_ade_roundtrip.py",
+      "exit_code": 1,
+      "result": "4 failed, 2 passed with incomplete cell fixture"
+    },
+    {
+      "command": "pytest tests/unit/test_ade_roundtrip.py",
+      "exit_code": 1,
+      "result": "6 failed with populated cell fixture"
+    },
+    {
+      "command": "python var/phase109/real.py",
+      "exit_code": 0,
+      "result": "Existing MinerU revisions only. 68 blocks, 7 pages, 8 files"
+    },
+    {
+      "command": "pytest tests/unit/test_ade_roundtrip.py tests/unit/test_contract_holdout.py",
+      "exit_code": 0,
+      "result": "8 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 2,
+      "result": "duplicate translation key"
+    },
+    {
+      "command": "bash var/phase109/check.sh",
+      "exit_code": 1,
+      "result": "previous dist, 2 failed, 3 passed"
+    },
+    {
+      "command": "npm --prefix web run build",
+      "exit_code": 0,
+      "result": "typecheck and production bundle"
+    },
+    {
+      "command": "npm --prefix web test",
+      "exit_code": 0,
+      "result": "69 passed"
+    },
+    {
+      "command": "bash var/phase109/browser.sh",
+      "exit_code": 0,
+      "result": "5 Chrome tests, projection responses simulated"
+    },
+    {
+      "command": "python var/phase109/blind.py",
+      "exit_code": 0,
+      "result": "12 files, 182 pages, no model calls or human scores"
+    },
+    {
+      "command": "node var/phase109/testform.cjs",
+      "exit_code": 0,
+      "result": "12 links, 72 fields, draft saved and restored"
+    },
+    {
+      "command": "bash var/phase109/buildverify.sh",
+      "exit_code": 0,
+      "result": "HTTP 200, wheel contents verified, 3 engines dispatchable, E04 default"
+    },
+    {
+      "command": "mypy",
+      "exit_code": 0,
+      "result": "311 files after counter type annotation"
+    },
+    {
+      "command": "python tools/sbom.py --check",
+      "exit_code": 0,
+      "result": "manual reviews still apply"
+    },
+    {
+      "command": "bash var/phase109/regress.sh",
+      "exit_code": 0,
+      "result": "71 passed, 3 deselected, 1 warning"
+    },
+    {
+      "command": "bash var/phase109/media.sh",
+      "exit_code": 0,
+      "result": "6 mixed-format files, 7 pages, E04"
+    },
+    {
+      "command": "python var/phase109/checkmedia.py",
+      "exit_code": 0,
+      "result": "28/28 synthetic anchors, 6 ZIP archives"
+    }
+  ]
+}
